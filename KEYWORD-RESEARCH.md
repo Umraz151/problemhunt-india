@@ -91,7 +91,16 @@ AI-assistant visibility plan (beyond on-site changes):
 - Track AI referrals in GA4 (referrers: chatgpt.com, claude.ai, perplexity.ai, gemini.google.com, copilot.microsoft.com).
 - Do not use bots, fake reviews, fake traffic or paid incentivised sign-ups.
 
-## 5. Rebuild after changes
+## 5. GitHub distribution (added 1 Jan 2027)
+
+- Public MIT repo: https://github.com/Umraz151/problemhunt-india (full site source, problem dataset, guides, SEO generator, evidence pipeline, README, CONTRIBUTING, issue templates, v1.0.0 release, 18 discovery topics).
+- GitHub profile updated: bio + website link to https://problemhunt-in.web.app/, profile README repo `Umraz151/Umraz151` highlighting ProblemHunt India, and `problemhunt-india` pinned on the profile.
+- Website now links back to the source repo from `/about` (visible link + Organization `sameAs` in JSON-LD) and from `llms.txt`.
+- Why it helps traffic/AI discovery: GitHub repos are crawled by Google/Bing and AI assistants, get topic/search discovery, and the profile/repo links create real referral clicks; open source also gives E-E-A-T credibility. No bots, fake stars or paid sign-ups.
+- Secrets kept out of the repo: `.env` (API keys), `ADSENSE-SETUP.md` (payment/account details), `data/raw/` (raw Mindcase API cache) and stale artifacts are gitignored. All staged files were scanned before the first commit.
+- Next GitHub traffic steps: genuine contribution PRs to relevant awesome lists, Show HN / dev.to / Hashnode cross-posts with canonical links, and adding the repo link to Medium articles.
+
+## 6. Rebuild after changes
 
 ```powershell
 cd C:\Users\Umraz_Ansari\problemhunt
