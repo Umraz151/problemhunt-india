@@ -1244,6 +1244,7 @@ function aboutPageHTML() {
           'https://medium.com/@mohammedumraz019',
           'https://medium.com/@mohammedumraz019/your-refund-is-stuck-heres-the-exact-escalation-path-india-80a5f84b015c',
           'https://medium.com/@mohammedumraz019/what-problem-should-i-solve-how-to-find-real-market-gaps-in-india-e3e8a44cf6a9',
+          'https://medium.com/@mohammedumraz019/problemhunt-india-is-now-open-source-20-real-india-startup-problems-mit-licensed-cd14290c9f27',
         ],
       },
       {
@@ -1388,6 +1389,7 @@ ${guides}
 - [Sitemap](${BASE}/sitemap.xml)
 - [Medium article: Your refund is stuck? Here's the exact escalation path (India)](https://medium.com/@mohammedumraz019/your-refund-is-stuck-heres-the-exact-escalation-path-india-80a5f84b015c)
 - [Medium article: What problem should I solve? How to find real market gaps in India](https://medium.com/@mohammedumraz019/what-problem-should-i-solve-how-to-find-real-market-gaps-in-india-e3e8a44cf6a9)
+- [Medium article: ProblemHunt India is now open source (MIT)](https://medium.com/@mohammedumraz019/problemhunt-india-is-now-open-source-20-real-india-startup-problems-mit-licensed-cd14290c9f27)
 `;
 }
 
@@ -1495,6 +1497,7 @@ function homepageJSONLD() {
           'https://medium.com/@mohammedumraz019',
           'https://medium.com/@mohammedumraz019/your-refund-is-stuck-heres-the-exact-escalation-path-india-80a5f84b015c',
           'https://medium.com/@mohammedumraz019/what-problem-should-i-solve-how-to-find-real-market-gaps-in-india-e3e8a44cf6a9',
+          'https://medium.com/@mohammedumraz019/problemhunt-india-is-now-open-source-20-real-india-startup-problems-mit-licensed-cd14290c9f27',
         ],
       },
       {

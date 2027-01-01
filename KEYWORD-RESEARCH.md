@@ -99,6 +99,7 @@ AI-assistant visibility plan (beyond on-site changes):
 - Why it helps traffic/AI discovery: GitHub repos are crawled by Google/Bing and AI assistants, get topic/search discovery, and the profile/repo links create real referral clicks; open source also gives E-E-A-T credibility. No bots, fake stars or paid sign-ups.
 - Secrets kept out of the repo: `.env` (API keys), `ADSENSE-SETUP.md` (payment/account details), `data/raw/` (raw Mindcase API cache) and stale artifacts are gitignored. All staged files were scanned before the first commit.
 - Next GitHub traffic steps: genuine contribution PRs to relevant awesome lists, Show HN / dev.to / Hashnode cross-posts with canonical links, and adding the repo link to Medium articles.
+- Backlink published: Medium launch post "ProblemHunt India is now open source: 20 real India startup problems, MIT licensed" — https://medium.com/@mohammedumraz019/problemhunt-india-is-now-open-source-20-real-india-startup-problems-mit-licensed-cd14290c9f27 (topics: Open Source, Startup, India, Github, Entrepreneurship); added to Organization `sameAs` schema and `llms.txt`.
 
 ## 6. Rebuild after changes
 
