@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IRCTC Tatkal booking problem: startup idea | ProblemHunt</title>
+  <meta name="description" content="At 10:00 and 11:00 AM, IRCTC&#39;s servers freeze with &#39;high load&#39; while agents and scripts grab Tatkal seats.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#FFD43B">
+  <link rel="canonical" href="https://problemhunt-in.web.app/problems/irctc-tatkal-race">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ProblemHunt">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="IRCTC Tatkal booking problem: startup idea | ProblemHunt">
+  <meta property="og:description" content="At 10:00 and 11:00 AM, IRCTC&#39;s servers freeze with &#39;high load&#39; while agents and scripts grab Tatkal seats.">
+  <meta property="og:url" content="https://problemhunt-in.web.app/problems/irctc-tatkal-race">
+  <meta property="og:image" content="https://problemhunt-in.web.app/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ProblemHunt — real problems in India with real evidence and what to build">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IRCTC Tatkal booking problem: startup idea | ProblemHunt">
+  <meta name="twitter:description" content="At 10:00 and 11:00 AM, IRCTC&#39;s servers freeze with &#39;high load&#39; while agents and scripts grab Tatkal seats.">
+  <meta name="twitter:image" content="https://problemhunt-in.web.app/og.png">
+  <meta name="twitter:image:alt" content="ProblemHunt — real problems in India with real evidence and what to build">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <meta name="keywords" content="irctc tatkal, tatkal booking failed, irctc server down, tatkal agent, irctc refund failed payment, IRCTC, Tatkal, Travel, Railway">
+  <meta name="author" content="ProblemHunt">
+  <meta property="article:published_time" content="2026-12-28T10:31:17.982Z">
+  <meta property="article:modified_time" content="2027-01-01T07:03:13.704Z">
+  <meta property="article:section" content="Travel &amp; tickets">
+  <meta property="article:tag" content="IRCTC">
+  <meta property="article:tag" content="Tatkal">
+  <meta property="article:tag" content="Travel">
+  <meta property="article:tag" content="Railway">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://problemhunt-in.web.app/problems/irctc-tatkal-race#article","headline":"Tatkal is a lottery rigged for agents — and honest passengers lose every morning","description":"At 10:00 and 11:00 AM, IRCTC's servers freeze with 'high load' while agents and scripts grab Tatkal seats.","image":["https://problemhunt-in.web.app/og.png"],"datePublished":"2026-12-28T10:31:17.982Z","dateModified":"2027-01-01T07:03:13.704Z","inLanguage":"en-IN","articleSection":"Travel & tickets","keywords":"irctc tatkal, tatkal booking failed, irctc server down, tatkal agent, irctc refund failed payment, IRCTC, Tatkal, Travel, Railway","author":{"@type":"Organization","name":"ProblemHunt","url":"https://problemhunt-in.web.app/"},"publisher":{"@type":"Organization","name":"ProblemHunt","logo":{"@type":"ImageObject","url":"https://problemhunt-in.web.app/logo-512.png","width":512,"height":512}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://problemhunt-in.web.app/problems/irctc-tatkal-race"},"isPartOf":{"@type":"WebSite","name":"ProblemHunt","url":"https://problemhunt-in.web.app/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ProblemHunt","item":"https://problemhunt-in.web.app/"},{"@type":"ListItem","position":2,"name":"All problems","item":"https://problemhunt-in.web.app/problems"},{"@type":"ListItem","position":3,"name":"Tatkal is a lottery rigged for agents — and honest passengers lose every morning","item":"https://problemhunt-in.web.app/problems/irctc-tatkal-race"}]}]}</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NT3G9YZ8KY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NT3G9YZ8KY');
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3316820370145386" crossorigin="anonymous"></script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,500..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="sr-only" href="#view">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/#/" aria-label="ProblemHunt home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FFD43B" stroke-width="3.2" stroke-linecap="round">
+            <circle cx="10.5" cy="10.5" r="6.2"></circle>
+            <path d="M15.4 15.4 21 21"></path>
+            <path d="M10.5 7.6v5.8M7.6 10.5h5.8" stroke="#fff"></path>
+          </svg>
+        </span>
+        <span>PROBLEM<b>HUNT</b></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link" href="/#/">Hunt</a>
+        <a class="nav-link" href="/#/match"><span class="nav-txt-long">Match&nbsp;</span>Me</a>
+        <a class="nav-link active" href="/problems"><span class="nav-txt-long">All </span>Problems</a>
+        <a class="nav-cta" href="/#/match">⚡ Find my problems</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Real problems, not guesses <i>★</i> <em>1,300+</em> Play Store reviews mined <i>★</i> <em>450+</em> Indian job posts analysed <i>★</i> <em>20</em> deep problems + builds <i>★</i> India-first <i>★</i> real evidence <i>★</i></span>
+      <span>Real problems, not guesses <i>★</i> <em>1,300+</em> Play Store reviews mined <i>★</i> <em>450+</em> Indian job posts analysed <i>★</i> <em>20</em> deep problems + builds <i>★</i> India-first <i>★</i> real evidence <i>★</i></span>
+    </div>
+  </div>
+
+  <main id="view" class="wrap" tabindex="-1">
+    <article class="detail seo-page" itemscope itemtype="https://schema.org/Article">
+      <div class="crumbs">
+        <a class="btn btn-ghost btn-sm" href="/problems">← All problems</a>
+        <a class="btn btn-ghost btn-sm" href="/#/">ProblemHunt home</a>
+      </div>
+      <header class="detail-head">
+        <div class="badges">
+          <span class="badge-src online">📱 Online &amp; Software</span>
+          <span class="heat hot"><span class="flame">🔥</span> Hot right now</span>
+          <span class="tag">Travel &amp; tickets</span>
+          <span class="tag" style="background:var(--white)">📍 India (all-India rail)</span>
+        </div>
+        <h1 itemprop="headline">Tatkal is a lottery rigged for agents — and honest passengers lose every morning</h1>
+        <p class="lead" itemprop="description">At 10:00 and 11:00 AM, IRCTC&#39;s servers freeze with &#39;high load&#39; while agents and scripts grab Tatkal seats. Normal passengers refresh for 30 minutes — and some lose money after failed payments.</p>
+        <div class="detail-meta">
+          <span class="m-yel">🎯 Simple to build</span>
+          <span>⏱ 2–3 weeks</span>
+          <span class="m-pink">💰 Freemium — free core, ₹49/month Tatkal Pro for unlimited plans &amp; alerts</span>
+          <span class="m-ink">📊 37 of 100 newest IRCTC reviews are 1★ — almost all about Tatkal</span>
+        </div>
+        <div class="seo-cta-row">
+          <a class="btn btn-yel" href="/#/match">⚡ Find my problem in 10 seconds</a>
+          <a class="btn btn-ink" href="/#/p/irctc-tatkal-race">Open in app — save &amp; share →</a>
+        </div>
+        <p class="sr-only">Simple build · 2–3 weeks · India (all-India rail)</p>
+      </header>
+
+      <div class="detail-grid">
+        <div class="detail-main">
+          <section class="panel seo-guide-link">
+            <h2><span class="p-emoji">🛠️</span> Need help right now?</h2>
+            <p>Read the step-by-step guide: <a href="/guides/irctc-tatkal-money-deducted-ticket-not-booked"><b>IRCTC Tatkal money deducted but ticket not booked? Here’s what to do</b></a></p>
+          </section>
+          <section class="panel">
+            <div class="panel-title-row">
+              <h2><span class="p-emoji">🔍</span> The real evidence</h2>
+              <span class="kicker">5 of 100 Play Store reviews mined (Dec 2026)</span>
+            </div>
+            <div class="stat-grid"><div class="stat-tile"><b>37%</b><span>of IRCTC&#39;s 100 newest Play reviews are 1★</span></div><div class="stat-tile"><b>3.30★</b><span>average across the 100 newest IRCTC reviews (Dec 2026)</span></div><div class="stat-tile"><b>10:00 AM</b><span>&#39;Heavy Load&#39;, freezes and logouts reported daily at Tatkal time</span></div><div class="stat-tile"><b>10 days</b><span>one reviewer&#39;s losing streak trying to book a Tatkal ticket</span></div></div>
+            <div class="ev-list">
+        <div class="ev-item type-review">
+          <blockquote>edit: tatkal booking for vande bharat is next to impossible. the server can&#39;t even handle little bit of traffic and mostly tatkal tickets are hoarded by agents with the help of irctc. horrible experience lately"</blockquote>
+          <div class="ev-meta">
+            <span class="src-chip">📱 Play Store review</span>
+            <span>IRCTC Rail Connect</span>
+            <span class="stars" aria-label="1 out of 5 stars">★☆☆☆☆</span>
+            <span>1★ · Dec 2026</span>
+            <a href="https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&amp;reviewId=bf0ad047-c14c-4c93-8b81-beead5620fc0" target="_blank" rel="noopener noreferrer">Read original ↗</a>
+          </div>
+        </div>
+        <div class="ev-item type-review">
+          <blockquote>The App as well as The so called IRCTC server sucks. Exactly when tatkal booking time comes the server goes into maintenance may be to serve for t there agents privately. It only helps in advance booking. When it says tickets are available and after successfully paid it says server not available and don&#39;t know where the amount is.…"</blockquote>
+          <div class="ev-meta">
+            <span class="src-chip">📱 Play Store review</span>
+            <span>IRCTC Rail Connect</span>
+            <span class="stars" aria-label="1 out of 5 stars">★☆☆☆☆</span>
+            <span>1★ · Dec 2026</span>
+            <a href="https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&amp;reviewId=295e34ae-2fdb-4504-9c88-81ae18116c52" target="_blank" rel="noopener noreferrer">Read original ↗</a>
+          </div>
+        </div>
+        <div class="ev-item type-review">
+          <blockquote>1 Star – Very Poor Service. IRCTC&#39;s website is extremely unreliable during Tatkal booking. Repeated &quot;Heavy Load&quot; errors, slow loading and server failures waste passengers&#39; valuable time. By the time the website responds, tickets are already unavailable. Please improve your server infrastructure. Very disappointing experience!"</blockquote>
+          <div class="ev-meta">
+            <span class="src-chip">📱 Play Store review</span>
+            <span>IRCTC Rail Connect</span>
+            <span class="stars" aria-label="1 out of 5 stars">★☆☆☆☆</span>
+            <span>1★ · Dec 2026</span>
+            <a href="https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&amp;reviewId=dba69259-81d1-4684-a0d6-36c246a6c0d8" target="_blank" rel="noopener noreferrer">Read original ↗</a>
+          </div>
+        </div>
+        <div class="ev-item type-review">
+          <blockquote>still very bad experience. whenever I try to buy tatkal tickets the app freezes or says high load. What the heck. You should have enough capacity to handle takal bookings if you want to run the monetary side of Railways. Very sloppy in execution."</blockquote>
+          <div class="ev-meta">
+            <span class="src-chip">📱 Play Store review</span>
+            <span>IRCTC Rail Connect</span>
+            <span class="stars" aria-label="1 out of 5 stars">★☆☆☆☆</span>
+            <span>1★ · Dec 2026</span>
+            <a href="https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&amp;reviewId=31b57f12-d87f-4111-8e78-ab513498c74d" target="_blank" rel="noopener noreferrer">Read original ↗</a>
+          </div>
+        </div>
+        <div class="ev-item type-review">
+          <blockquote>Stop fooling the people. This application is meant only for agencies and not for the general public. If the government cannot even provide a single ticket to an ordinary citizen, then it has no right to remain in power.&quot; (-1000000000)"</blockquote>
+          <div class="ev-meta">
+            <span class="src-chip">📱 Play Store review</span>
+            <span>IRCTC Rail Connect</span>
+            <span class="stars" aria-label="1 out of 5 stars">★☆☆☆☆</span>
+            <span>1★ · Dec 2026</span>
+            <a href="https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&amp;reviewId=96c7e5bc-183a-4793-95ac-29037acde040" target="_blank" rel="noopener noreferrer">Read original ↗</a>
+          </div>
+        </div></div>
+            <p class="ev-note">Quotes are real user posts from public sources, lightly trimmed. Click any link to verify the original.</p>
+          </section>
+
+          <section class="panel">
+            <h2><span class="p-emoji">😤</span> Who suffers</h2>
+            <ul class="bullet-list" style="margin-top:12px"><li>Migrant workers and families travelling home for festivals</li><li>Students returning from college</li><li>Patients and attendants needing last-minute travel</li><li>Small-business owners on day trips</li></ul>
+            <div class="why-now-box">
+              <p class="mini-h">⏰ Why now</p>
+              <p>Tatkal demand spikes every festival season while IRCTC keeps adding convenience fees and its server still crashes at peak minutes. Reviews openly allege agents corner inventory with scripts — yet there is no fair, transparent preparation tool for individuals.</p>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h2><span class="p-emoji">🧩</span> The problem in depth</h2>
+            <div class="two-col-text" style="margin-top:14px">
+              <div>
+                <p class="mini-h">What's actually broken</p>
+                <p>Tatkal booking is a fixed-time, high-contention race. Ordinary users face OTP delays, repeated logouts, &#39;heavy load&#39; errors and payment failures on one overloaded portal, while organised agents with scripts and multiple identities corner inventory. There is no way for a normal traveller to pre-fill every detail, systematically try alternate stations/classes, or know whether a &#39;failed&#39; payment will be refunded.</p>
+              </div>
+              <div>
+                <p class="mini-h">Where the gap is</p>
+                <p>A legal &#39;Tatkal coach&#39; that removes every second of human latency before 10:00 AM — master passenger data, availability intel, alternate trains/boards, exact time-synced reminders, and an instant fallback plan (split tickets, cancellation queue, bus/flight compare). The gap is preparation and decision speed, not another booking bot.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel seo-topics">
+            <p class="mini-h">🏷️ Topics &amp; search terms</p>
+            <div class="stack-chips"><span class="stack-chip">IRCTC</span><span class="stack-chip">Tatkal</span><span class="stack-chip">Travel</span><span class="stack-chip">Railway</span><span class="stack-chip">irctc tatkal</span><span class="stack-chip">tatkal booking failed</span><span class="stack-chip">irctc server down</span><span class="stack-chip">tatkal agent</span><span class="stack-chip">irctc refund failed payment</span></div>
+          </section>
+        </div>
+
+        <aside class="detail-side">
+          <div class="build-panel">
+            <div class="build-head">
+              <h2>The build</h2>
+              <span class="sticker">💡 Your move</span>
+            </div>
+            <div class="build-body">
+              <div class="build-sec">
+                <p class="mini-h">🚀 What to build</p>
+                <p class="what">Tatkal War Room: save passenger profiles and travel plans once; at 09:58 it walks you to the booking page with every detail ready, shows a live alternate plan (next trains, split tickets, boarding-station swaps) and tracks refunds for failed payments.</p>
+              </div>
+              <div class="build-sec">
+                <p class="mini-h">🧱 MVP features</p>
+                <ul class="bullet-list check"><li>Pre-filled passenger &amp; journey master copied to clipboard (no credential storage)</li><li>Tatkal countdown + checklist that opens the booking flow at the right moment</li><li>Alternate-train, alternate-class and split-ticket plan generator</li><li>Failed-payment refund tracker with complaint templates</li><li>Community win/loss log showing which trains and classes are actually gettable</li></ul>
+              </div>
+              <div class="build-sec">
+                <p class="mini-h">🛠️ Stack</p>
+                <div class="stack-chips"><span class="stack-chip">PWA</span><span class="stack-chip">Firebase</span><span class="stack-chip">Serverless cron for alerts</span><span class="stack-chip">Rail data APIs</span><span class="stack-chip">WhatsApp notifications</span></div>
+              </div>
+              <div class="build-sec">
+                <p class="mini-h">💰 How it makes money</p>
+                <ul class="money-list"><li><b>Freemium</b> <span>free core, ₹49/month Tatkal Pro for unlimited plans &amp; alerts</span></li><li><b>Per-plan fee</b> <span>₹29 per festival travel plan</span></li><li><b>Affiliates</b> <span>hotels, buses and cabs for fallback journeys</span></li><li><b>B2B</b> <span>white-label for travel agencies</span></li></ul>
+              </div>
+              <div class="build-sec">
+                <p class="mini-h">🧪 Validate it this week</p>
+                <ul class="bullet-list num"><li>Run a free WhatsApp &#39;Tatkal plan&#39; service for 50 users across two booking windows and measure engagement</li><li>Survey 30 rail travellers on what they&#39;d pay for a prep tool</li><li>Check IRCTC API/ToS limits with a lawyer or forum before shipping any auto-fill</li></ul>
+              </div>
+              <div class="build-actions">
+                <a class="btn btn-yel btn-block" href="/#/p/irctc-tatkal-race">Save this idea in ProblemHunt →</a>
+                <div class="share-row">
+                  <a class="btn btn-ink btn-sm" href="https://twitter.com/intent/tweet?text=Tatkal%20is%20a%20lottery%20rigged%20for%20agents%20%E2%80%94%20and%20honest%20passengers%20lose%20every%20morning%20%E2%80%94%2037%20of%20100%20newest%20IRCTC%20reviews%20are%201%E2%98%85%20%E2%80%94%20almost%20all%20about%20Tatkal.%20Found%20on%20ProblemHunt%3A&url=https%3A%2F%2Fproblemhunt-in.web.app%2Fproblems%2Firctc-tatkal-race" target="_blank" rel="noopener noreferrer">𝕏 Share on X</a>
+                  <a class="btn btn-sm" href="/#/match">Find my match</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="related" aria-label="Related problems">
+        <div class="section-head" style="margin-top:10px">
+          <div><h2>Next <em>hunts</em></h2></div>
+        </div>
+        <div class="cards-grid">
+      <a class="card seo-card-link" href="/problems/prepaid-hotel-refund-trap" aria-label="Prepaid hotels that vanish and refunds stuck behind bots — read full breakdown">
+        <div class="card-top">
+          <span class="badge-src online">📱 Online &amp; Software</span>
+          <span class="card-top-right"><span class="heat rising">📈 Rising fast</span></span>
+        </div>
+        <h3>Prepaid hotels that vanish and refunds stuck behind bots</h3>
+        <p class="card-pitch">MakeMyTrip confirms a prepaid hotel booking, then the hotel is closed, overbooked or denies check-in. Refunds take weeks, customer care drops calls, and the AI bot just repeats old dates.</p>
+        <blockquote class="card-quote"><span class="q-clamp">“Terrible and scam app and worst Customer service providers. We booked a hotel in Ayodhya and paid in advance, got booking confirmation but later the day when we were suppose to arrive they cancelled our booking without informing us and hotel denied check in.…”<cite>— MakeMyTrip · 1★ · Dec 2026</cite></span></blockquote>
+        <div class="card-tags">
+          <span class="tag diff-medium">Medium build</span>
+          <span class="tag">⏱ 3–4 weeks</span>
+          <span class="tag money">💰 Per protected</span>
+        </div>
+        <div class="card-foot">
+          <span class="card-ev">📊 <b>52 of 100 newest MakeMyTrip reviews are 1★</b></span>
+          <span class="seo-read">Read →</span>
+        </div>
+      </a>
+      <a class="card seo-card-link" href="/problems/quick-commerce-refund-hell" aria-label="Quick-commerce refund hell: missing items, damaged goods and promo-code jail — read full breakdown">
+        <div class="card-top">
+          <span class="badge-src online">📱 Online &amp; Software</span>
+          <span class="card-top-right"><span class="heat hot"><span class="flame">🔥</span> Hot right now</span></span>
+        </div>
+        <h3>Quick-commerce refund hell: missing items, damaged goods and promo-code jail</h3>
+        <p class="card-pitch">Zepto, Blinkit, Swiggy and Zomato promise 10-minute delivery — then make refunds nearly impossible. Customers get promo codes instead of money, expired products, swapped brands, and support bots that close chats.</p>
+        <blockquote class="card-quote"><span class="q-clamp">“Terrible experience with Zepto. I ordered a branded Cosco racket, but they delivered a cheap local brand instead. When I reached out to customer support, they promised a return pickup within 30 minutes.…”<cite>— Zepto · 1★ · Dec 2026</cite></span></blockquote>
+        <div class="card-tags">
+          <span class="tag diff-medium">Medium build</span>
+          <span class="tag">⏱ 3–4 weeks</span>
+          <span class="tag money">💰 Success fee</span>
+        </div>
+        <div class="card-foot">
+          <span class="card-ev">📊 <b>95 one-star reviews out of 400 sampled across 4 delivery apps</b></span>
+          <span class="seo-read">Read →</span>
+        </div>
+      </a>
+      <a class="card seo-card-link" href="/problems/cab-fare-cancellation-roulette" aria-label="Cab fare roulette: fake cancellations, cash demands and ghost support — read full breakdown">
+        <div class="card-top">
+          <span class="badge-src online">📱 Online &amp; Software</span>
+          <span class="card-top-right"><span class="heat hot"><span class="flame">🔥</span> Hot right now</span></span>
+        </div>
+        <h3>Cab fare roulette: fake cancellations, cash demands and ghost support</h3>
+        <p class="card-pitch">Ola and Rapido drivers quote one fare in the app and demand another in person — or cancel late at night and leave riders stranded while support ghosts them. Riders even pay cancellation fees for rides that never arrive.</p>
+        <blockquote class="card-quote"><span class="q-clamp">“Writing Extremely Disappointing Experience with Ola Cabs in Mysuru The fares displayed by Ola at the time of booking are completely different from the amounts demanded by the drivers. Almost every driver asks for nearly double the quoted fare, giving various excuses such as having to return without a passenger, paying commission to Ola, and other reasons.…”<cite>— Ola Cabs · 1★ · Dec 2026</cite></span></blockquote>
+        <div class="card-tags">
+          <span class="tag diff-medium">Medium build</span>
+          <span class="tag">⏱ 3–4 weeks</span>
+          <span class="tag money">💰 Success fee</span>
+        </div>
+        <div class="card-foot">
+          <span class="card-ev">📊 <b>75 one-star reviews across 200 Ola &amp; Rapido reviews sampled</b></span>
+          <span class="seo-read">Read →</span>
+        </div>
+      </a></div>
+      </section>
+
+      <section class="seo-cta-bottom">
+        <div>
+          <h2>Have a different skill set?</h2>
+          <p>Take the 10-second matcher and get the India-first problems that best fit who you are and what you can build.</p>
+        </div>
+        <a class="btn btn-yel" href="/#/match">⚡ Find my problem in 10 seconds</a>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="/#/">
+            <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FFD43B" stroke-width="3.2" stroke-linecap="round">
+            <circle cx="10.5" cy="10.5" r="6.2"></circle>
+            <path d="M15.4 15.4 21 21"></path>
+            <path d="M10.5 7.6v5.8M7.6 10.5h5.8" stroke="#fff"></path>
+          </svg>
+        </span>
+            <span>PROBLEM<b>HUNT</b></span>
+          </a>
+          <p>Real complaints, reviews, job posts and news from India — turned into deep, buildable problems with evidence you can show anyone.</p>
+          <p style="font-size:12px;color:#9c9482">Evidence is collected from public sources via Mindcase APIs and analysed into problem ideas. Verify before you build.</p>
+          <p style="font-size:12px;color:#9c9482">Privacy: no accounts, and saved ideas stay on this device. The Mindcase badge stores a scrambled IP address and which button you used, only to count unique users.</p>
+        </div>
+        <div>
+          <h4>Hunt</h4>
+          <ul>
+            <li><a href="/#/">Problem feed</a></li>
+            <li><a href="/#/match">Find problems for me</a></li>
+            <li><a href="/problems">All problems</a></li>
+            <li><a href="/startup-problems-india">What problem should I solve?</a></li>
+            <li><a href="/guides">Help guides</a></li>
+            <li><a href="/share">Share &amp; invite friends</a></li>
+            <li><a href="/about">About ProblemHunt India</a></li>
+            <li><a href="/privacy">Privacy policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Sources we mine</h4>
+          <ul>
+            <li><a href="/#/?src=online">Online &amp; software</a></li>
+            <li><a href="/#/?src=offline">Offline &amp; local</a></li>
+            <li><a href="/#/?src=work">Work &amp; freelance</a></li>
+            <li><a href="/#/?src=world">World &amp; industry</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-problems">
+        <h4>All 20 problems</h4>
+        <ul class="footer-prob-list"><li><a href="/problems/quick-commerce-refund-hell">Quick-commerce refund hell</a></li><li><a href="/problems/cab-fare-cancellation-roulette">Cab fare &amp; cancellation roulette</a></li><li><a href="/problems/irctc-tatkal-race">IRCTC Tatkal race</a></li><li><a href="/problems/healthcare-appointment-ghosting">Doctor appointment ghosting</a></li><li><a href="/problems/prepaid-hotel-refund-trap">Prepaid hotel refund trap</a></li><li><a href="/problems/pg-deposit-fraud">PG deposit fraud</a></li><li><a href="/problems/car-repair-overcharging">Garage overcharging</a></li><li><a href="/problems/diagnostic-lab-report-chaos">Diagnostic lab report chaos</a></li><li><a href="/problems/laundry-lost-damaged">Laundry lost &amp; damaged</a></li><li><a href="/problems/gym-membership-gap">Gym membership gap</a></li><li><a href="/problems/smb-backoffice-grind">SMB back-office grind</a></li><li><a href="/problems/telecalling-whatsapp-lead-leak">WhatsApp lead leak</a></li><li><a href="/problems/gst-tally-micro-smb">GST &amp; Tally for micro-SMBs</a></li><li><a href="/problems/reels-sweatshop-local-brands">Reels sweatshop for local brands</a></li><li><a href="/problems/unpaid-internship-trap">Unpaid internship trap</a></li><li><a href="/problems/upi-fraud-recovery">UPI fraud recovery</a></li><li><a href="/problems/health-claim-rejection-appeal">Health claim appeal</a></li><li><a href="/problems/elderly-care-india">Elderly care in India</a></li><li><a href="/problems/ev-charging-apartments">EV charging in apartments</a></li><li><a href="/problems/rent-deposit-dispute">Rent deposit disputes</a></li></ul>
+        <a class="more-link" href="/problems">Browse all problems as pages →</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ProblemHunt · Built with <a href="https://mindcase.co/?ref=badge" target="_blank" rel="noopener noreferrer" style="color:var(--yel);font-weight:800">Mindcase</a> for <b>“Break the Feed”</b></span>
+        <span>Real problems. Real evidence. <span class="pill-dark">No login needed</span></span>
+      </div>
+    </div>
+  </footer>
+  <script src="https://api.mindcase.co/badge.js" data-key="a8982ebbcc564c0fa6ae04630d8f5c9f" defer></script>
+  <script>
+    (function () {
+      var fired = false, tries = 0;
+      var t = setInterval(function () {
+        if (fired) { clearInterval(t); return; }
+        if (window.mindcase && window.mindcase.badge && typeof window.mindcase.start === 'function') {
+          fired = true; clearInterval(t);
+          try { window.mindcase.start(); setTimeout(function () { try { window.mindcase.finish(); } catch (e) {} }, 500); } catch (e) {}
+        } else if (++tries > 40) { clearInterval(t); }
+      }, 250);
+    })();
+  </script>
+</body>
+</html>

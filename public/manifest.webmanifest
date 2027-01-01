@@ -1,0 +1,12 @@
+{
+  "name": "ProblemHunt — Real problems in India worth building",
+  "short_name": "ProblemHunt",
+  "description": "20 deep India-first problems with real evidence and build plans.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF6DD",
+  "theme_color": "#FFD43B",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

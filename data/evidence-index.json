@@ -1,0 +1,2370 @@
+{
+  "generatedAt": "2026-12-28T10:22:55.327Z",
+  "placesMeta": {
+    "car-repair": [
+      {
+        "name": "Matoshree Garage",
+        "rating": 4.6,
+        "reviews": 87,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJE2EBgtW35zsRhMTozzYA9E0"
+      },
+      {
+        "name": "KK Automobiles-car scanning and programming In Ghatkopar",
+        "rating": 4.7,
+        "reviews": 111,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJx5s6ykvH5zsR9k8nkoOivBk"
+      },
+      {
+        "name": "Sahara Motors",
+        "rating": 4.4,
+        "reviews": 49,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ805vQdTJ5zsRx5ZKW_q6VJ0"
+      }
+    ],
+    "coaching-classes": [
+      {
+        "name": "Dyna coaching Classes",
+        "rating": 4.9,
+        "reviews": 31,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ0W8cfxzJ5zsR0Tc6qfiTHPo"
+      },
+      {
+        "name": "V.R Coaching Classes",
+        "rating": 4.8,
+        "reviews": 78,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJk___v6PD5zsR5bHOGMsCV2I"
+      },
+      {
+        "name": "PATHFINDER COACHING CLASSES",
+        "rating": 4.8,
+        "reviews": 11,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJi0-m5jnB5zsRr0kfa9a54ho"
+      }
+    ],
+    "diagnostic-lab": [
+      {
+        "name": "Unique Diagnostic Centre",
+        "rating": 4.9,
+        "reviews": 231,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJd7sRoebD5zsRe20Gy-Dbnb4"
+      },
+      {
+        "name": "Global Diagnostic Lab",
+        "rating": 4.9,
+        "reviews": 50,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJRaBtGNm35zsRE3gHRTy9JYs"
+      },
+      {
+        "name": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+        "rating": 4.9,
+        "reviews": 2546,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJgTjhnRjP5zsR4t8xti5_MGQ"
+      }
+    ],
+    "gym": [
+      {
+        "name": "Inch Pinch Fitness Gym",
+        "rating": 4.4,
+        "reviews": 437,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJo3cUp8rJ5zsRfyAQEXQAsy4"
+      },
+      {
+        "name": "hardcore gym",
+        "rating": 4.7,
+        "reviews": 239,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJQzEcGhnJ5zsRkMINJV8XJjE"
+      },
+      {
+        "name": "POWER FITNESS GYM",
+        "rating": 4.9,
+        "reviews": 370,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ6-HSovLP5zsR7F3yqH6yrbs"
+      }
+    ],
+    "laundry": [
+      {
+        "name": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+        "rating": 4.6,
+        "reviews": 94,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ0whfT7TJ5zsRJAFxDe4o84E"
+      },
+      {
+        "name": "Go Fold Laundry and Dry Cleaning",
+        "rating": 5,
+        "reviews": 24,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJUSVJSi_J5zsR9sdrPjVBr7k"
+      },
+      {
+        "name": "Muqaddar laundry",
+        "rating": 4.9,
+        "reviews": 283,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJfY8NgJzJ5zsRguKl33QQTXY"
+      }
+    ],
+    "medical-store": [
+      {
+        "name": "Ashwin Medical & General Store",
+        "rating": 4.2,
+        "reviews": 18,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJX4mb8ubH5zsRCcFYMhSmq8o"
+      },
+      {
+        "name": "Care chemist and general stores/Best medical store in bandra/Best pharmacy in bandra/Best medical near me/Medical shop",
+        "rating": 5,
+        "reviews": 3,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJmUepXa7J5zsR-7BM-rSLf8w"
+      },
+      {
+        "name": "hollywoodmedicalstores",
+        "rating": 3,
+        "reviews": 1,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ1VvX6hDJ5zsRRTIhFxj0sRs"
+      }
+    ],
+    "packers-movers": [
+      {
+        "name": "Home Packers And Movers Mumbai",
+        "rating": 5,
+        "reviews": 21,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJtQ6XaqfJ5zsRzuYz96rLpTw"
+      },
+      {
+        "name": "Safe move Packers and Movers",
+        "rating": 5,
+        "reviews": 6,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJNfeh1g_P5zsRkBp7pthOG-4"
+      },
+      {
+        "name": "Mumbai Packers And Movers",
+        "rating": 4.9,
+        "reviews": 96,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJYfWG0uHJ5zsRTUBq93HLHzs"
+      }
+    ],
+    "pg-hostel": [
+      {
+        "name": "PG(Paying Guest/Hostel)Urban stay",
+        "rating": 5,
+        "reviews": 2,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJTevlhQ_J5zsRVPmZz1gvmNY"
+      },
+      {
+        "name": "SS PG house",
+        "rating": 4.9,
+        "reviews": 273,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ71sSJ_3B5zsRyzV-rg6U04A"
+      },
+      {
+        "name": "Lucky Beds PG and Hostel",
+        "rating": 4.7,
+        "reviews": 218,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJoa7y2-7J5zsR_n_GW_WwYMo"
+      }
+    ],
+    "salon": [
+      {
+        "name": "Look Good Unisex Salon",
+        "rating": 4.9,
+        "reviews": 1992,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJO8kxsFDJ5zsR_yBH8iQLAEQ"
+      },
+      {
+        "name": "The Salon",
+        "rating": 4.8,
+        "reviews": 657,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ5RhKEQDH5zsRLtJ1PzqTclI"
+      },
+      {
+        "name": "CB Salon & Academy - Carezza Beauty",
+        "rating": 4.8,
+        "reviews": 260,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJcfqnT8HJ5zsRlDlGmT8HHpQ"
+      }
+    ],
+    "tiffin-service": [
+      {
+        "name": "Meenakshi Tiffin Services",
+        "rating": 5,
+        "reviews": 19,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJF2MPzU_J5zsRgDiVScDLFPY"
+      },
+      {
+        "name": "Sunita Caterers And Tiffin Service Bandra",
+        "rating": 4.3,
+        "reviews": 118,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJycA10zzJ5zsRzkMCjigje0A"
+      },
+      {
+        "name": "Tasty Spoon Tiffin Service",
+        "rating": 4.6,
+        "reviews": 12,
+        "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJryYAIHnJ5zsRsdImzAn36sY"
+      }
+    ]
+  },
+  "index": {
+    "play-blinkit-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Blinkit",
+      "quote": "that is waste don't try blinkit that is very very waste why means there is not bodybuilding plate 5 kg plate no there is not one fruit juice waste very very waste don't try this don't try don't try I will give one star only",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=ff874d2a-b58e-4440-830f-b9de655b7f8c",
+      "date": "2026-12-27"
+    },
+    "play-blinkit-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Blinkit",
+      "quote": "Very bad experience. Deliver a product which expired more than a month ago. App does not allow to complain, only option is to write a mail. Still issue was not solved after mailing them.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=06987bd0-9947-4870-806d-973df097e3d2",
+      "date": "2026-12-27"
+    },
+    "play-blinkit-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Blinkit",
+      "quote": "worst app refund money comes to promocode and after that every thing got double price bad customer support not pickup call afterpickup I haven't recieved refund money",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=fc8cd546-6daa-45bc-a168-6f1564351c42",
+      "date": "2026-12-27"
+    },
+    "play-blinkit-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Blinkit",
+      "quote": "never allow them to convert your money into promo code if it's got expired then you want to be able to use your money and they will not help you in anything",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=06e4abe5-f838-414f-8608-b6b0e6e7906a",
+      "date": "2026-12-27"
+    },
+    "play-blinkit-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Blinkit",
+      "quote": "the amount of 241.00 has been debited from my account but no order confirmation received just now.what to do",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=9995ed05-1ce2-49ee-ace8-f7d6ea069c33",
+      "date": "2026-12-27"
+    },
+    "play-flipkart-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Flipkart",
+      "quote": "flipkart must urgently address this serious issue with its delivery partners' calling system. Calls from Swiggy delivery executives are frequently being blocked or flagged as spam by Airtel and Truecaller because their app-generated numbers are incorrectly classified as spam.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.flipkart.android&reviewId=3f66380c-2ef1-4b74-81e9-4776c7702586",
+      "date": "2026-12-27"
+    },
+    "play-flipkart-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Flipkart",
+      "quote": "\"Flipkart lo address save cheyadam chala kashtam ga undi. 'Your location not saved' ani error vastundi, map valla street name correct ga enter cheyalekapotunnam. Meesho lo laaga simple ga pincode, street name type chesi address save cheskune option iste baguntundi. Issue not fixed. Support didn't read my problem.\"",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.flipkart.android&reviewId=01e31623-a0ee-4956-9836-3f3de24878ca",
+      "date": "2026-12-27"
+    },
+    "play-flipkart-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Flipkart",
+      "quote": "Very poor delivery service. The delivery agent never came to deliver the parcel, took the OTP over the phone by lying, and cancelled my order without my consent. Strictly take action against this.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.flipkart.android&reviewId=d6bf72a1-0c65-4132-ac7b-bce0738f2965",
+      "date": "2026-12-27"
+    },
+    "play-flipkart-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Flipkart",
+      "quote": "Bhai handling fees dekho. mazak karta hai flipkart 430 ke cart mein 234 handling fees",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.flipkart.android&reviewId=f247a460-c34e-49d5-b0d3-8e7093464e1e",
+      "date": "2026-12-27"
+    },
+    "play-groww-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Groww",
+      "quote": "Worst service and app. If u call the customer care then u can't reach them. Even after waiting 30 min , no one responded.They don't reply u also worst app. Application crashes every time. Fraud application. Dear new customers don't open an account on Groww.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&reviewId=d3803243-6892-44ec-b8de-6738699e22eb",
+      "date": "2026-12-26"
+    },
+    "play-groww-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Groww",
+      "quote": "very bad app kuhi bi customer support services achi nahi hai stock mutual fund update nahi ho ta hai",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&reviewId=a1821bc3-77c0-488d-89ec-9d97f51ba64c",
+      "date": "2026-12-26"
+    },
+    "play-groww-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Groww",
+      "quote": "Earlier it was good just to realise that it is the most expensive discount trader. it is more expensive than normal broker. they charge straight 0.1 percent per trade on mtf plus their normal brokerage. also the app hangs and have weird policy of setting off intra day positions if a script reaches 16%",
+      "meta": "2★ · Dec 2026",
+      "rating": 2,
+      "url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&reviewId=07216e5c-51a2-4a2e-8663-912d23eb6f94",
+      "date": "2026-12-26"
+    },
+    "play-groww-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Groww",
+      "quote": "very bad service if you choose GROWW Prime. every user please don't choose GROWW Prime",
+      "meta": "2★ · Dec 2026",
+      "rating": 2,
+      "url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&reviewId=87c47b08-d814-44d9-8262-5e9e427e58f7",
+      "date": "2026-12-26"
+    },
+    "play-groww-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Groww",
+      "quote": "it shows wrong dates of amount deducted. sip and first installment ui is confusing.",
+      "meta": "2★ · Dec 2026",
+      "rating": 2,
+      "url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&reviewId=a0a96799-158e-41c4-a68f-c70b83fe4247",
+      "date": "2026-12-26"
+    },
+    "play-irctc-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "IRCTC Rail Connect",
+      "quote": "edit: tatkal booking for vande bharat is next to impossible. the server can't even handle little bit of traffic and mostly tatkal tickets are hoarded by agents with the help of irctc. horrible experience lately",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=bf0ad047-c14c-4c93-8b81-beead5620fc0",
+      "date": "2026-12-27"
+    },
+    "play-irctc-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "IRCTC Rail Connect",
+      "quote": "The App as well as The so called IRCTC server sucks. Exactly when tatkal booking time comes the server goes into maintenance may be to serve for t there agents privately. It only helps in advance booking. When it says tickets are available and after successfully paid it says server not available and don't know where the amount is.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=295e34ae-2fdb-4504-9c88-81ae18116c52",
+      "date": "2026-12-27"
+    },
+    "play-irctc-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "IRCTC Rail Connect",
+      "quote": "1 Star – Very Poor Service. IRCTC's website is extremely unreliable during Tatkal booking. Repeated \"Heavy Load\" errors, slow loading and server failures waste passengers' valuable time. By the time the website responds, tickets are already unavailable. Please improve your server infrastructure. Very disappointing experience!",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=dba69259-81d1-4684-a0d6-36c246a6c0d8",
+      "date": "2026-12-27"
+    },
+    "play-irctc-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "IRCTC Rail Connect",
+      "quote": "still very bad experience. whenever I try to buy tatkal tickets the app freezes or says high load. What the heck. You should have enough capacity to handle takal bookings if you want to run the monetary side of Railways. Very sloppy in execution.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=31b57f12-d87f-4111-8e78-ab513498c74d",
+      "date": "2026-12-27"
+    },
+    "play-irctc-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "IRCTC Rail Connect",
+      "quote": "Stop fooling the people. This application is meant only for agencies and not for the general public. If the government cannot even provide a single ticket to an ordinary citizen, then it has no right to remain in power.\" (-1000000000)",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=96c7e5bc-183a-4793-95ac-29037acde040",
+      "date": "2026-12-27"
+    },
+    "play-makemytrip-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "MakeMyTrip",
+      "quote": "I've tried calling back your toll free number several times with with regard to the waiving/refund of platform fee as advised/promised by your team, after receiving my refund from the airline ticket that was booked one way accidentally, but it is just too strange that the call keeps dropping off now after selecting the option of \"Talk to our Specialist\".…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=5d9348f9-119d-4397-ac18-4f5c84127dbf",
+      "date": "2026-12-27"
+    },
+    "play-makemytrip-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "MakeMyTrip",
+      "quote": "Disgusting behaviour from both travel staff and make my trip agents, customer service is an absolute scam and call goes straight to Myra who acts exactly like her name, The AI bot wouldn't take the call to an agent and she repeats the same thing again and again . I took 3 tickets worth 5000 rs. we arrived at the pickup one hour early!…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=0db7956f-c49c-41e3-9c87-16afe07cc094",
+      "date": "2026-12-25"
+    },
+    "play-makemytrip-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "MakeMyTrip",
+      "quote": "Terrible and scam app and worst Customer service providers. We booked a hotel in Ayodhya and paid in advance, got booking confirmation but later the day when we were suppose to arrive they cancelled our booking without informing us and hotel denied check in.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=f13920e1-a8aa-409a-9e12-f832bd1a53a6",
+      "date": "2026-12-26"
+    },
+    "play-makemytrip-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "MakeMyTrip",
+      "quote": "very very bad experience. as I booked through this app for Haridwar based hotel SHIV IN for 1 night paying 850/- through this app. and I got confirmation that your booking is successful, but when we reached there in evening about 6 p.m. Hotel was closed then I contact the owner and they only waste my time for 2 hrs. Then we decide to stay in another hotel.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=e22f9b5c-9ed1-4c94-9636-00064804b7ff",
+      "date": "2026-12-27"
+    },
+    "play-makemytrip-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "MakeMyTrip",
+      "quote": "STAY AWAY ! ONE OF THE WORST BOOKING WEBISYE SCAMS EVER MakeMyTrip takes your money instantly but makes getting refunds an absolute nightmare. multiple pending refunds, endless delays fake promises and silly AI CUSTOMER SERVICE that keeps give you dates of the reunds without solving the problem. im still chasing my money, absolutely disgraceful.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=4cfefd17-f4f0-4833-b03a-3bf4f3fbe31f",
+      "date": "2026-12-26"
+    },
+    "play-ola-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Ola Cabs",
+      "quote": "worst customer care service waited for cab for more than 15 minutes, called driver but his phone is switched off there i canceled it and was charged woth cancellation fees better to use other cab apps instead of ola",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.olacabs.customer&reviewId=0f3c4579-7ce6-4455-8cbb-65535fca520f",
+      "date": "2026-12-26"
+    },
+    "play-ola-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Ola Cabs",
+      "quote": "Writing Extremely Disappointing Experience with Ola Cabs in Mysuru The fares displayed by Ola at the time of booking are completely different from the amounts demanded by the drivers. Almost every driver asks for nearly double the quoted fare, giving various excuses such as having to return without a passenger, paying commission to Ola, and other reasons.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.olacabs.customer&reviewId=1e8184f3-872f-4d2b-940a-6a911db7bd83",
+      "date": "2026-12-27"
+    },
+    "play-ola-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Ola Cabs",
+      "quote": "Absolutely disgraceful service by Ola! Your Postpaid service is a complete joke. Your driver arrogantly refused to accept Ola Postpaid despite it being displayed as an available payment option. Yet, you have the audacity to bombard customers with payment reminders for a service your own driver refused to honour!…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.olacabs.customer&reviewId=2d8ff6a1-b66c-42b9-9b67-cd2c31ea2e54",
+      "date": "2026-12-27"
+    },
+    "play-ola-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Ola Cabs",
+      "quote": "I had an extremely poor experience with Ola. On multiple occasions, drivers accepted my booking but then never responded to calls or chats, and did not arrive for pickup. I booked during an emergency situation. If a driver is not willing to complete the trip, they should not accept the request in the first place.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.olacabs.customer&reviewId=be65be4f-c48b-4d53-84fd-f7f42996c031",
+      "date": "2026-12-26"
+    },
+    "play-ola-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Ola Cabs",
+      "quote": "the customer service is absolute trash the complaint gets generated and a number is given they take our email id \"to update\" then nothing happens no further updates about the complaint ,they just ghost you.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.olacabs.customer&reviewId=2ec43556-9ec0-4969-acc6-3ebffb42c8d6",
+      "date": "2026-12-25"
+    },
+    "play-paytm-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Paytm",
+      "quote": "I booked a flight ticket for 2 person through paytm travel and due to some reason one person had not travelled and after few days akasa air has initiated a refund of 1505 rs reason of no show refund .…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=net.one97.paytm&reviewId=eb24b41b-7b1c-417d-a7e6-3ca8f44799a2",
+      "date": "2026-12-27"
+    },
+    "play-paytm-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Paytm",
+      "quote": "I have uninstalled just because it used to send me daily nonsense notifications , ads, which was totally useless, and the notification also used to not clear from notification panel , and the whole phone was hanging, so I have directly uninstalled it, so worst service",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=net.one97.paytm&reviewId=fc0501a4-3745-45de-9c4a-9964fb2fc3b6",
+      "date": "2026-12-27"
+    },
+    "play-paytm-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Paytm",
+      "quote": "I work in rapido but from yesterday most of the payment i received are not showing in it. how should I know that person had made the payment or not. payment is not showing in paytm history. should is check me balance every time but sometimes is take time to update balance should I keep my customer waiting please do something about it fast.…",
+      "meta": "2★ · Dec 2026",
+      "rating": 2,
+      "url": "https://play.google.com/store/apps/details?id=net.one97.paytm&reviewId=36cc842c-55e3-4d41-8fb1-86e3f0518260",
+      "date": "2026-12-27"
+    },
+    "play-phonepe-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "PhonePe",
+      "quote": "Beware! They Ignore, harass and abuse the customers who want to delete phone pe account! I urge everyone to try deleting their phonepe accounts. I've been trying to delete my account for more than 90 days now and all they do is harass me or ignore me. end of the day! THEY STILL ARE NOT LETTING ME DELETE PHONEPE ACCOUNT!!!!!…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.phonepe.app&reviewId=1ed957d8-6bfb-4817-8cf0-3f07d5baf4c0",
+      "date": "2026-12-27"
+    },
+    "play-phonepe-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "PhonePe",
+      "quote": "only while doing transfer by phone pe amount does not get credited to reciver and phone pe says that is not our responsibility so please stop using phone pe",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.phonepe.app&reviewId=7b96e97a-e3a8-47f8-8577-8af362fd285f",
+      "date": "2026-12-27"
+    },
+    "play-phonepe-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "PhonePe",
+      "quote": "starting it was good to use but now this app isn't opening or isn't responding like before",
+      "meta": "2★ · Dec 2026",
+      "rating": 2,
+      "url": "https://play.google.com/store/apps/details?id=com.phonepe.app&reviewId=3986e719-ecb2-4c0b-80e5-6f5595601331",
+      "date": "2026-12-27"
+    },
+    "play-practo-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Practo",
+      "quote": "chat support is wastage of time and does not respond. I booked in person consultation and went to clinic and found that doctor was not available at clinic at all. When tried to discuss issue with practo chat support, they didn't respond on time and they didn't call me as well. So customer care team is not responsive.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=b75fa083-cd17-42f8-bbae-f3a682e5070f",
+      "date": "2026-12-13"
+    },
+    "play-practo-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Practo",
+      "quote": "booked 4 appointments so far. All came with some issues or the other- incorrect map, wrong address, different Dr, no value for patient time, payment issues... would have given 1 star but added another cz atleast Practo refunded the payment upon complaint.. such a disappointment every single time. pathetic App and the team behind its business model",
+      "meta": "1★ · Nov 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=28c16d6f-ac7a-4b13-9654-fff79b237e5c",
+      "date": "2026-11-24"
+    },
+    "play-practo-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Practo",
+      "quote": "Thyrocare and Practo are a match made in hell. I am booking tests a full day in advance and when it is time for pickup I see that my order has not been confirmed. When people's lives depend on this service for timely test results and the service can't even confirm an appointment in due time then what is the point of this idiotic service.…",
+      "meta": "1★ · Nov 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=66c507ad-9ad8-490f-b3b5-a06ec6845e2e",
+      "date": "2026-11-11"
+    },
+    "play-practo-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Practo",
+      "quote": "\"Very disappointed with the service. My money was deducted three times, yet my doctor consultation never happened. The support team has not resolved my issue, and there is no proper response regarding my refund. Please look into this urgently and refund my deducted amount.\"",
+      "meta": "1★ · Nov 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=5e542e2e-97fe-40cf-bdf7-2723163b6b8e",
+      "date": "2026-11-19"
+    },
+    "play-practo-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Practo",
+      "quote": "worst.. many place service is not available. if I call customer care executive they telling to go another location.. if health checkup they wil come and collect sample our door step . but they are telling to go another location and visit and take service like that. my suggestion is do not take any service from this app",
+      "meta": "1★ · Nov 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=33f7f4bd-e8c4-42f3-b3eb-2e1467102652",
+      "date": "2026-11-28"
+    },
+    "play-rapido-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Rapido",
+      "quote": "got into an accident, the driver didn't even have a license nor the vehicle was the same one as the one listed, thankfully I didn't have much injures, my phone broke in the accident. When i reached out to the support they mentioned that they cant help with this issue.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.rapido.passenger&reviewId=4a3f86b3-d065-4fdc-a3ec-a0463ac0c144",
+      "date": "2026-12-27"
+    },
+    "play-rapido-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Rapido",
+      "quote": "3 day ago I was book a parcel but captain didn't deleverd my parcel either he is gone his home and threating me that first make an online payment of rupees 2000 then he give me my parcel then I go to his nearest police station then I get my parcel and I also paid the fair of rupees 152 and got my parcel from police station.I waste my time and money for no re…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.rapido.passenger&reviewId=27e1c0d7-d343-4583-b29b-434662bc23a4",
+      "date": "2026-12-27"
+    },
+    "play-rapido-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Rapido",
+      "quote": "very worst app i had ever seen....I booked 7 seater in Howrah railway station to Baruipur puraton bazar and they accept it...then they canceled in the very last moment of arrival...simultaneity 6-8 people did this to us and also hold us on the platform 10:30pm to 12pm so we booked yatri sathi which is far better than this app...my worst experience ever!",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.rapido.passenger&reviewId=c8625d81-7997-42dc-91ee-196f454b478f",
+      "date": "2026-12-27"
+    },
+    "play-rapido-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Rapido",
+      "quote": "A useless app driver never understands our problem and their communication is not good and cancel ride always all time , I'm uninstalling rapido app. Uber's driver never argues they respect it and understand also. Uber is better than rapido.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.rapido.passenger&reviewId=22d618e5-5ceb-4930-b091-e26a7a938c3e",
+      "date": "2026-12-27"
+    },
+    "play-rapido-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Rapido",
+      "quote": "Trying to hail an auto for 50 rupees is an absolute nightmare—it’s like all hell breaks loose—but the moment I book one for 100 rupees, everything suddenly goes perfectly fine. Why is it such a living hell just to get an auto for 50 rupees?",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.rapido.passenger&reviewId=cd87eeb8-cc2e-462f-a078-07d53d013895",
+      "date": "2026-12-27"
+    },
+    "play-swiggy-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Swiggy",
+      "quote": "Swiggy committed fraud to me. I ordered a burger on 26 dec 2026 night. First the order was not delivered. when I called the delivery partner he informed me that he couldn't come as he got involved in an accident.Then I informed Swiggy and asked for a refund.First I did not receive any support from Swiggy at night despite multiple attempts.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=in.swiggy.android&reviewId=5e82d781-11f5-47f1-81ff-407e40fdb0c6",
+      "date": "2026-12-27"
+    },
+    "play-swiggy-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Swiggy",
+      "quote": "Swiggy must urgently address this serious issue with its delivery partners' calling system. Calls from Swiggy delivery executives are frequently being blocked or flagged as spam by Airtel and Truecaller because their app-generated numbers are incorrectly classified as spam.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=in.swiggy.android&reviewId=6040327f-0166-4fca-a2af-54466f3722a6",
+      "date": "2026-12-27"
+    },
+    "play-swiggy-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Swiggy",
+      "quote": "scam I had lost my money and help zero I had order things my money deducted from my account and then first said it's failed and order gets confirmed automatically when delivery person arrived he said your order is cod when I said my money it's already deduct how is possible that you are asking money customer care call me he was just threading me to pay money…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=in.swiggy.android&reviewId=58a2aab9-1ad2-444a-bf55-4298eac68a29",
+      "date": "2026-12-27"
+    },
+    "play-swiggy-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Swiggy",
+      "quote": "this is very bad app in Narkatiaganj hamesha dikhata hai ki vah kahin Saman dene Biji Hain balki kabhi khula Hi nahin rahata Hai swiggy na hi kabhi order lagta hai Tum 10:00 se bhi khulata hai na tum 10:00 app khologe fir bhi 10:00 mein 1 minut kam rahega to dikhaega khulne mein 1 minut kam hai theek hai aur uske bad Se dikhaega ki vah kahin aur chale gaye o…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=in.swiggy.android&reviewId=d5dc0f9c-c364-45b4-a7ef-2a8c3c25c39c",
+      "date": "2026-12-27"
+    },
+    "play-swiggy-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Swiggy",
+      "quote": "1st I received order which has spillage issues I still faught for it and after ages they asked to share new images. what a nonsense that someone after week will keep that spilled item package in their kitchen becoz they are not getting clear pics now 2nd wrong order delivered from mcdonald they are very careless and didn't check order id and name now asking…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=in.swiggy.android&reviewId=fe321c06-e3a6-4e35-ad33-425c5457cf56",
+      "date": "2026-12-27"
+    },
+    "play-zepto-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zepto",
+      "quote": "Extremely disappointing experience with Zepto. Ordered Clovia stockings on 24th December. The packaging was intact, but the product inside was damaged, terribly crumpled and appeared previously used. I reported it within minutes by emai, yet Zepto dismissed my complaint based on delivery images.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.zeptoconsumerapp&reviewId=22191dfa-b8e0-4bde-a2e1-54d07a86088c",
+      "date": "2026-12-26"
+    },
+    "play-zepto-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zepto",
+      "quote": "Never order from this app. never at all. they are a scam . I ordered a coffee and it was completely spoiled. fully had wax taste in it . and you could even see the wax floating on top. how was I supposed to drink this so I complained and asked for a refund or exchange for the product. but they did not give me any. they said only 50% is possible.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.zeptoconsumerapp&reviewId=7028e0ad-9445-4696-b3ce-e3080bda3ca9",
+      "date": "2026-12-27"
+    },
+    "play-zepto-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zepto",
+      "quote": "Terrible experience with Zepto. I ordered a branded Cosco racket, but they delivered a cheap local brand instead. When I reached out to customer support, they promised a return pickup within 30 minutes.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.zeptoconsumerapp&reviewId=235feb1b-80aa-4928-8373-cc62d6124c6c",
+      "date": "2026-12-26"
+    },
+    "play-zepto-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zepto",
+      "quote": "such a stupid service, my order is almost 1 hour delay, support team is not refunded my money, at least I can buy my itams out side shop, I haven't eat my food because of this delay, and it is effected planed works, I lost my working client because of zepto, shame on you, doing forceful business, no value for customer",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.zeptoconsumerapp&reviewId=fda6b9d2-fac8-403d-979c-7555e1e9b7e2",
+      "date": "2026-12-27"
+    },
+    "play-zepto-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zepto",
+      "quote": "I ordered two items but received only one item,because my order was incomplete, I ended up paying deli very and handling charges twice on top of already high charges.and also please verify stock availability before accepting the oders instead of marking the items out of stock afterwards and i can't even get refund.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.zeptoconsumerapp&reviewId=4fc50879-db25-415a-b8ee-e6eb29241fa0",
+      "date": "2026-12-26"
+    },
+    "play-zomato-01": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zomato",
+      "quote": "Worst Service They won't refund if the item is missing in the order nor they attempt to arrange the missing item from the restaurant. They only say sorry for the inconvenience and take our feedback.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.application.zomato&reviewId=fec810dd-33eb-4128-af88-d048e344040a",
+      "date": "2026-12-27"
+    },
+    "play-zomato-02": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zomato",
+      "quote": "ALL THE ORDERS ARE GETTING DELAYED. Support is a joke on this application. Better to use other platforms. High prices than mrp on items and highly unreliable.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.application.zomato&reviewId=aec79af9-e8e7-4d59-86f4-1c8c03d839ac",
+      "date": "2026-12-27"
+    },
+    "play-zomato-03": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zomato",
+      "quote": "worst service I have ever experienced I have ordered for something and received something and no response from the zomato team and the your customer support agent closed the chat without my consent worst service",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.application.zomato&reviewId=028b8e55-aa2b-41df-8638-13f03ff08c71",
+      "date": "2026-12-27"
+    },
+    "play-zomato-04": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zomato",
+      "quote": "Payments getting cancelled immediately after ordering with online payment and we have to opt for pay on delivery with extra charges and no offers are there even after buying gold membership",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.application.zomato&reviewId=9827af76-0c15-4044-8a98-1c09118521af",
+      "date": "2026-12-27"
+    },
+    "play-zomato-05": {
+      "kind": "review",
+      "type": "Play Store review",
+      "source": "Zomato",
+      "quote": "its been 1 hour I ordered my food and I still didn't receive my order and I payed online there's been glitch in placing order I am so disappointed",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://play.google.com/store/apps/details?id=com.application.zomato&reviewId=37f3bcf0-5e5a-4cd2-ba0e-4269dd923c9d",
+      "date": "2026-12-27"
+    },
+    "maps-car-repair-1-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Matoshree Garage",
+      "quote": "I came here to get an issue with my bike resolved, but unfortunately, the service experience was very disappointing. The bike was being handled by inexperienced staff who seemed unsure about how to properly diagnose and resolve the issue. Overall, the service was quite unsatisfactory and needs significant improvement.",
+      "meta": "1★ · Aug 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pReVlXRTBSakJ0VFdOR2FEWnFNR1ZZVVdsQ05XYxAB!2m1!1s0x0:0x4df40036cfe8c484!3m1!1s2@1:CAIQACodChtycF9oOjQyYWE0RjBtTWNGaDZqMGVYUWlCNWc%7C%7C?hl=en-US",
+      "date": "2026-08-24"
+    },
+    "maps-car-repair-1-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Matoshree Garage",
+      "quote": "Failed to Provide solution and diagnosed exact issue. He insisted to change parts which were not required to change. Charges are way high than other Garages.",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WdVNrOTNOVWxIVGs5V09VeFdVM1V3T0drM1VXYxAB!2m1!1s0x0:0x4df40036cfe8c484!3m1!1s2@1:CAIQACodChtycF9oOnVuSk93NUlHTk9WOUxWU3UwOGk3UWc%7C%7C?hl=en-US",
+      "date": "2026-12-09"
+    },
+    "maps-car-repair-1-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Matoshree Garage",
+      "quote": "Came here for some work , overcharged me also took away the petrol from my vehicle , wouldn't recommend to visit...",
+      "meta": "1★ · Sept 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkSlZrZEdZM281TkZkMk5IY3RVbTVzZVhaZmJGRRAB!2m1!1s0x0:0x4df40036cfe8c484!3m1!1s2@1:CAIQACodChtycF9oOkdJVkdGY3o5NFd2NHctUm5seXZfbFE%7C%7C?hl=en-US",
+      "date": "2025-09-07"
+    },
+    "maps-car-repair-3-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Sahara Motors",
+      "quote": "August 2023 Update: Just found out that my car has Rs. 8,000 total challans on it! Turns out that this was from the time that the car was with Sahara motors! Initial review: I was looking for a garage for my E60 BMW 530d and found Sahara motors garage on the net.…",
+      "meta": "1★ · Sept 2023",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUN4XzYtTmF3EAE!2m1!1s0x0:0x9d54bafa5b4a96c7!3m1!1s2@1:CIHM0ogKEICAgICx_6-Naw%7C%7C?hl=en-US",
+      "date": "2023-09-24"
+    },
+    "maps-car-repair-3-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Sahara Motors",
+      "quote": "Please avoid taking any kind of repair services from this man. He is a fraud, he is a con. Will promise you the world and will deliver you nothing. I had given him my car for service, there was no battery issues with my car before I gave him for service. Now my car does not start before trying for almost 15/20 times.…",
+      "meta": "1★ · Oct 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkeVJUaExSbDgyU1hsNlJHcE1Sa1ozVldSZmVIYxAB!2m1!1s0x0:0x9d54bafa5b4a96c7!3m1!1s2@1:CAIQACodChtycF9oOjdyRThLRl82SXl6RGpMRkZ3VWRfeHc%7C%7C?hl=en-US",
+      "date": "2026-10-07"
+    },
+    "maps-car-repair-3-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Sahara Motors",
+      "quote": "Please don't go here, unless you want to spend more than what he quotes. Took my BMW there recently, it had problems with shock absorbers. He quoted a certain price. The next day, he diagnoses some other problem and then quotes an even more obscene price. Don't go here unless you want a hole in your wallet.",
+      "meta": "1★ · Aug 2022",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR1NlotR05REAE!2m1!1s0x0:0x9d54bafa5b4a96c7!3m1!1s2@1:CIHM0ogKEICAgIDu6Z-GNQ%7C%7C?hl=en-US",
+      "date": "2022-08-24"
+    },
+    "maps-car-repair-3-4": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Sahara Motors",
+      "quote": "I Gave My BMW 320D For Service He Changed 1 Front Brake Sensor From his end ( Market Price 1200-1500 INR - Sahara Price 5200 INR ) ( Rest Other Item oil, and all Filter i Provided ) Car Delivered After 30 hours Labour Scanning Washing Total Cost Me : 10,000 INR ( If it is Worth Please Visit )",
+      "meta": "1★ · Sept 2021",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2N3JTMjJnRRAB!2m1!1s0x0:0x9d54bafa5b4a96c7!3m1!1s2@1:CIHM0ogKEICAgIC67rS22gE%7C%7C?hl=en-US",
+      "date": "2021-09-04"
+    },
+    "maps-car-repair-3-5": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Sahara Motors",
+      "quote": "Bakwas Service hai I booked for comprehensive Servicing from Hoora but this guys just make oil change nothing else. As per photo many work to be done in servicing but not done anything",
+      "meta": "1★ · Oct 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sek5tWnVPSEZCYW1GalpVRTNNVUpwUmxCS1puYxAB!2m1!1s0x0:0x9d54bafa5b4a96c7!3m1!1s2@1:CAIQACodChtycF9oOnlzNmZuOHFBamFjZUE3MUJpRlBKZnc%7C%7C?hl=en-US",
+      "date": "2026-10-16"
+    },
+    "maps-coaching-classes-2-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "V.R Coaching Classes",
+      "quote": "Very disappointing experience. The teaching quality was nowhere near what was promised. Despite charging fees, the classes lacked proper explanations, structured teaching, and practical learning.…",
+      "meta": "1★ · Nov 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT210dVZUaHVjMWxNYWkxa2FXeHJZazFDVG05cVkxRRAB!2m1!1s0x0:0x625702cb18ceb1e5!3m1!1s2@1:CAIQACodChtycF9oOmtuVThuc1lMai1kaWxrYk1CTm9qY1E%7C%7C?hl=en-US",
+      "date": "2026-11-16"
+    },
+    "maps-coaching-classes-2-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "V.R Coaching Classes",
+      "quote": "Worst classes no professional teachers and no proper time table of exams don't waste your money in this classes",
+      "meta": "1★ · Mar 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tnMVNYZFVWRzh5WWtGcE4wWTRhM0ZyWVROQ2QzYxAB!2m1!1s0x0:0x625702cb18ceb1e5!3m1!1s2@1:CAIQACodChtycF9oOkg1SXdUVG8yYkFpN0Y4a3FrYTNCd3c%7C%7C?hl=en-US",
+      "date": "2026-03-22"
+    },
+    "maps-diagnostic-lab-3-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+      "quote": "I expected a much higher standard of professionalism from this clinic, especially since it was recommended by my gynaecologist for my husband’s semen analysis. The experience was extremely disappointing.…",
+      "meta": "1★ · Sept 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5UmEwdEpVRXd0VmkxYWVtTjFhMTlHTFRSWk9VRRAB!2m1!1s0x0:0x64307f2eb631dfe2!3m1!1s2@1:CAIQACodChtycF9oOk9Ra0tJUEwtVi1aemN1a19GLTRZOUE%7C%7C?hl=en-US",
+      "date": "2026-09-07"
+    },
+    "maps-diagnostic-lab-3-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+      "quote": "Online booking of test they are doing fraud with clients by not giving informations of tests properly and doing wrong test ! Moreover , they are not returning money or schedule repeat a test for wrong test ! Furthermore they are telling by default we are doing this test !…",
+      "meta": "1★ · Sept 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psMmFHUkZXRm80VEU5TVdWVktVMjkwZVdwSmVGRRAB!2m1!1s0x0:0x64307f2eb631dfe2!3m1!1s2@1:CAIQACodChtycF9oOjl2aGRFWFo4TE9MWVVKU290eWpJeFE%7C%7C?hl=en-US",
+      "date": "2026-09-09"
+    },
+    "maps-diagnostic-lab-3-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+      "quote": "Contacted multiple agilus staff on the given contact number from Google but no one gave us the right information..first we searched SRL in Santacruz east on Google it was showing it is there but it was not available..then we visited in Santacruz West over there they said it is only collection centre .later on we made approx made…",
+      "meta": "1★ · Dec 2023",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUMxbFBHOFpREAE!2m1!1s0x0:0x64307f2eb631dfe2!3m1!1s2@1:CIHM0ogKEICAgIC1lPG8ZQ%7C%7C?hl=en-US",
+      "date": "2023-12-23"
+    },
+    "maps-diagnostic-lab-3-4": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+      "quote": "**Very Bad Experience with Histopathology Report Service** I had a very bad experience with your service. I submitted the Histopathology sample/report request on **25/07/2026**, but I have still not received the report.…",
+      "meta": "1★ · Aug 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SRFIyNXRSV1pSYm0xNE1XbExWWGhxT1U5eE1VRRAB!2m1!1s0x0:0x64307f2eb631dfe2!3m1!1s2@1:CAIQACodChtycF9oOmRDR25tRWZRbm14MWlLVXhqOU9xMUE%7C%7C?hl=en-US",
+      "date": "2026-08-08"
+    },
+    "maps-diagnostic-lab-3-5": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+      "quote": "Hello … so we had got my 4 year old niece for blood test and she was taken alone in a room for blood test. As a parent and guardian I am not okay with this. There is nothing against any person or your esteemed centre. But as a parent living in the world we live in a parent has to be present when the blood sample is taken.…",
+      "meta": "1★ · Sept 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWVmEwMWZVVlZuVVUweFpFbExWRFpXVTB4UlZuYxAB!2m1!1s0x0:0x64307f2eb631dfe2!3m1!1s2@1:CAIQACodChtycF9oOlVVa01fUVVnUU0xZElLVDZWU0xRVnc%7C%7C?hl=en-US",
+      "date": "2026-09-16"
+    },
+    "maps-gym-1-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Inch Pinch Fitness Gym",
+      "quote": "Gym trainers don't guiding me properly, in spite of knowing the fact that i am a new member. trainer who are present refuse to guide new comers for the reasons best known to them and inch pinch non existent management. On the first day itself i was told that any trainer will guide me but sadly that's not the fact.…",
+      "meta": "1★ · Mar 2019",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURvOElyZVpnEAE!2m1!1s0x0:0x2eb300741110207f!3m1!1s2@1:CIHM0ogKEICAgIDo8IreZg%7C%7C?hl=en-US",
+      "date": "2019-03-09"
+    },
+    "maps-gym-1-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Inch Pinch Fitness Gym",
+      "quote": "The management has been falling short in providing good service. The air conditioners haven't worked for a month, and it seems like they couldn't care less. The gym's weight bars and dumbbells are rusty, and the place isn't being cleaned properly. They take the money but fail to deliver quality service.…",
+      "meta": "1★ · Oct 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21kbU0xVk5iREExZFVobE4xRldaMmszVlZGU05sRRAB!2m1!1s0x0:0x2eb300741110207f!3m1!1s2@1:CAIQACodChtycF9oOmdmM1VNbDA1dUhlN1FWZ2k3VVFSNlE%7C%7C?hl=en-US",
+      "date": "2025-10-26"
+    },
+    "maps-gym-1-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Inch Pinch Fitness Gym",
+      "quote": "This gym has given me great memories but, since new inch pinch has opened - the old gym is being neglected - airconditioner not in working condition - repairs & maintenance is done once in blue moon after complaints are being raised by users - cleaning staff is rude & lazy enough - once a machine is broken it will take 2 decades…",
+      "meta": "1★ · Oct 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xObFFsWlpkMWRLYzNwblUyaHVWM1ZMVHpnMU1YYxAB!2m1!1s0x0:0x2eb300741110207f!3m1!1s2@1:CAIQACodChtycF9oOlNlQlZZd1dKc3pnU2huV3VLTzg1MXc%7C%7C?hl=en-US",
+      "date": "2025-10-10"
+    },
+    "maps-gym-1-4": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Inch Pinch Fitness Gym",
+      "quote": "Poor management! On the occasion of 1 year anniversary they are playing extremely loud music unbearable to ears! Even after requesting from multiple members to lower the volume, they do not seem to consider members requests! A business cannot FORCE its members to celebrate and instead leave them annoying!",
+      "meta": "1★ · Feb 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTURBMTQ3UjJBRRAB!2m1!1s0x0:0x2eb300741110207f!3m1!1s2@1:CIHM0ogKEICAgMDA147R2AE%7C%7C?hl=en-US",
+      "date": "2025-02-12"
+    },
+    "maps-gym-1-5": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Inch Pinch Fitness Gym",
+      "quote": "Bad Infra, Rusted and Damaged Equipments and Rude, Egoistical, and Money Hungry Staff They will promise you this and that at the time of joining but after that it's all gone.",
+      "meta": "1★ · Jun 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21vMlZ6UnFXbWw2ZFdkVWNraENXbFp6VVdGdmRVRRAB!2m1!1s0x0:0x2eb300741110207f!3m1!1s2@1:CAIQACodChtycF9oOmo2VzRqWml6dWdUckhCWlZzUWFvdUE%7C%7C?hl=en-US",
+      "date": "2026-06-16"
+    },
+    "maps-gym-2-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "hardcore gym",
+      "quote": "Someone says it's the biggest gym in Khar lol Dont join guys Bad behaviour of staffs and lots of crowd u have to wait to for your every Set N Even so called Satish sir will come in between n say \"kya kar rha h 1 ghante se full time pass h tu\" in front to everyone which is really hurtfull Conclusion:\"GO WATCH THE GYM U WILL UNDER…",
+      "meta": "1★ · Sept 2022",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNlM19YZTR3RRAB!2m1!1s0x0:0x3126175f250dc290!3m1!1s2@1:CIHM0ogKEICAgICe3_Xe4wE%7C%7C?hl=en-US",
+      "date": "2022-09-28"
+    },
+    "maps-gym-2-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "hardcore gym",
+      "quote": "RUDE BEHAVIOUR BY THE MAIN TRAINER SO CALLED \"SATISH SIR\" AND THE MAIN THING THE BELOW REVIEWS ARE TOTALLY FAKE THE TRAINER JUST PERSONALLY TELLS TO GIVE 5 STARS I WILL NOT SAY MUCH \"JUST VISIT BY YOURSELF U WILL GET VERY POSITIVE VIBES\"LOL",
+      "meta": "1★ · Sept 2022",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNlMzgySjFRRRAB!2m1!1s0x0:0x3126175f250dc290!3m1!1s2@1:CIHM0ogKEICAgICe382J1QE%7C%7C?hl=en-US",
+      "date": "2022-09-28"
+    },
+    "maps-gym-2-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "hardcore gym",
+      "quote": "This So called Gym is made underground with poor ventilation plus sweat and metallic smell, not to mention overcrowded and does not meet Gym standards at all. Only people who cant afford too much money on this so called gym can join.",
+      "meta": "1★ · Jan 2024",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQxd2FfbU5BEAE!2m1!1s0x0:0x3126175f250dc290!3m1!1s2@1:CIHM0ogKEICAgID1wa_mNA%7C%7C?hl=en-US",
+      "date": "2024-01-07"
+    },
+    "maps-gym-3-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "POWER FITNESS GYM",
+      "quote": "Worst gym ever. Don't ever think of going in your worst times",
+      "meta": "1★ · Aug 2024",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURick5TbzVBRRAB!2m1!1s0x0:0xbbadb27ea8f25dec!3m1!1s2@1:CIHM0ogKEICAgIDbrNSo5AE%7C%7C?hl=en-US",
+      "date": "2024-08-02"
+    },
+    "maps-laundry-1-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+      "quote": "LATE DELIVERY… MISSING SHIRT!!! Extremely disappointed! Gave clothes on Friday and they committed to deliver on Sunday Today is Monday! I went to their store in the evening and it still wasn’t ready Finally, they delivered at 10 PM! Not just that, one shirt is missing. They said it is sent for rewash!…",
+      "meta": "1★ · Aug 2024",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUM3eEotYlp3EAE!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CIHM0ogKEICAgIC7xJ-bZw%7C%7C?hl=en-US",
+      "date": "2024-08-15"
+    },
+    "maps-laundry-1-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+      "quote": "Would give zero stars if I could. After two attempts and an escalation, they returned my jacket with the exact same stains it started with. They eventually waived the fee because they admitted they couldn't handle basic stain removal. On top of that the cloth came back with unknown additional stains.…",
+      "meta": "1★ · Feb 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pBNVJ6bFVRbmcyTkhjMGNUZFlaREpXY0RaeWVuYxAB!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CAIQACodChtycF9oOjA5RzlUQng2NHc0cTdYZDJWcDZyenc%7C%7C?hl=en-US",
+      "date": "2026-02-15"
+    },
+    "maps-laundry-1-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+      "quote": "First of all, they gave my clothes 1 month late and they ruined my expensive clothes and did not even pay me back. Please dont even think of giving your clothes to them.",
+      "meta": "1★ · Sept 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SalMzcGlhRGRWWkd4RGRtSkhURkJvWWxCemRGRRAB!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CAIQACodChtycF9oOmRjS3piaDdVZGxDdmJHTFBoYlBzdFE%7C%7C?hl=en-US",
+      "date": "2025-09-28"
+    },
+    "maps-laundry-1-4": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+      "quote": "Pathetic service. Promised a date and didn’t deliver. Didn’t pick up phone even after promising a new date. Very unprofessional",
+      "meta": "1★ · Jan 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsSmEyVm5UMlp1UkhkQ2IzQk5MVGQzTTBZeE9XYxAB!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CAIQACodChtycF9oOllJa2VnT2ZuRHdCb3BNLTd3M0YxOWc%7C%7C?hl=en-US",
+      "date": "2026-01-03"
+    },
+    "maps-laundry-1-5": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+      "quote": "The service is very bad. They stole my saree worth Rs 10,000 and delivered it secretly so that I did not even get to know.",
+      "meta": "1★ · Dec 2024",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR2eFBQV1F3EAE!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CIHM0ogKEICAgIDvxPPWQw%7C%7C?hl=en-US",
+      "date": "2024-12-17"
+    },
+    "maps-medical-store-1-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Ashwin Medical & General Store",
+      "quote": "Don't trust this person to source medicines. He promised and did not get or even answer calls later.",
+      "meta": "1★ · Nov 2022",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUMtLWU3RzhnRRAB!2m1!1s0x0:0xcaaba6143258c109!3m1!1s2@1:CIHM0ogKEICAgIC--e7G8gE%7C%7C?hl=en-US",
+      "date": "2022-11-08"
+    },
+    "maps-packers-movers-3-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Mumbai Packers And Movers",
+      "quote": "Not satisfactory at all. Men who had come were in a rush throughout. Did not give time to pack stuff properly. Did not pack the glass stuff properly at all. My glass cups got broken. Few liquid food items got leaked. Were not at all professional in interactions.",
+      "meta": "1★ · Nov 2023",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNsbTlLak53EAE!2m1!1s0x0:0x3b1fcb71f76a404d!3m1!1s2@1:CIHM0ogKEICAgIClm9KjNw%7C%7C?hl=en-US",
+      "date": "2023-11-27"
+    },
+    "maps-pg-hostel-2-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "SS PG house",
+      "quote": "Cannot understand people giving 5 star..very pathetic place,while booking the guy name Abbas will treat you very nicely,but at the time of leaving he will scammed you in your deposit amount, reluctant to pay back...plz think b4 booking,you can get nice places in same amount at Belapur or Kharghar...also electricity bill is not s…",
+      "meta": "1★ · Aug 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25NdGRsWkJlRGh1T0hOeU9FTkVhRlZOTlhSWU4zYxAB!2m1!1s0x0:0x80d3940eae7e35cb!3m1!1s2@1:CAIQACodChtycF9oOnMtdlZBeDhuOHNyOENEaFVNNXRYN3c%7C%7C?hl=en-US",
+      "date": "2025-08-07"
+    },
+    "maps-pg-hostel-2-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "SS PG house",
+      "quote": "The contact number provided is wrong and misleading. The person I contacted is frustrated because of this mistake.",
+      "meta": "1★ · Mar 2024",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNELUlLU1Z3EAE!2m1!1s0x0:0x80d3940eae7e35cb!3m1!1s2@1:CIHM0ogKEICAgICD-IKSVw%7C%7C?hl=en-US",
+      "date": "2024-03-24"
+    },
+    "maps-pg-hostel-2-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "SS PG house",
+      "quote": "Asking for booking money only for visiting which does not sound reasonable",
+      "meta": "1★ · Aug 2023",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURwc291R0dREAE!2m1!1s0x0:0x80d3940eae7e35cb!3m1!1s2@1:CIHM0ogKEICAgIDpsouGGQ%7C%7C?hl=en-US",
+      "date": "2023-08-19"
+    },
+    "maps-pg-hostel-3-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Lucky Beds PG and Hostel",
+      "quote": "WARNING: Girls, please stay away from this PG! My experience here was extremely disturbing and unsafe. The location, photos and even the name shown online were completely different from the actual property. The people managing it were misleading and dishonest. The biggest concern was safety and privacy.…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21aR1pqaHRRemxLUVRrdFNuRlRkMnROU3pSelNFRRAB!2m1!1s0x0:0xca60b0f55bc67ffe!3m1!1s2@1:CAIQACodChtycF9oOmZGZjhtQzlKQTktSnFTd2tNSzRzSEE%7C%7C?hl=en-US",
+      "date": "2026-12-19"
+    },
+    "maps-pg-hostel-3-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Lucky Beds PG and Hostel",
+      "quote": "One of the worst PG experiences in Chandivali, Mumbai. If you want to risk losing your deposit, you can choose their Dormitory Lucky PG and Orchid Apartment in B and D block. * False promises: The owner and broker, Alam, use sweet words while collecting the deposit, promising to resolve any issues.…",
+      "meta": "1★ · Nov 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21veGNFSnpSSGRrVkdkVlNIQXpTM1JTUTNSaExVRRAB!2m1!1s0x0:0xca60b0f55bc67ffe!3m1!1s2@1:CAIQACodChtycF9oOmoxcEJzRHdkVGdVSHAzS3RSQ3RhLUE%7C%7C?hl=en-US",
+      "date": "2026-11-05"
+    },
+    "maps-pg-hostel-3-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Lucky Beds PG and Hostel",
+      "quote": "It is not the place as Google map is showing. If you are taking ladies with you, please find something else other than this. I paid advance money and it was also not returned. Don't pay advance if they ask just go there directly and if you are fine with the room then pay If you are coming as a tour, try to book hotel in Bombay s…",
+      "meta": "1★ · Dec 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOSGJIZE1URXN3Ykdkd2NWaEtXSGd5VmxaM2RIYxAB!2m1!1s0x0:0xca60b0f55bc67ffe!3m1!1s2@1:CAIQACodChtycF9oOjNHbHdMTEswbGdwcVhKWHgyVlZ3dHc%7C%7C?hl=en-US",
+      "date": "2026-12-26"
+    },
+    "maps-pg-hostel-3-4": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Lucky Beds PG and Hostel",
+      "quote": "Worst expreince ever . The staff insisted on giving a 5-star review in front of them, which felt forced and uncomfortable. There was no proper bed allotment system—my bed was given to someone else as soon as I stepped out. The room conditions were also poor. There was no AC or fan, making it extremely suffocating.…",
+      "meta": "1★ · Apr 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsWFNGUmhjbWhVVjJKQlNrMDRZbkZyY0c0elYxRRAB!2m1!1s0x0:0xca60b0f55bc67ffe!3m1!1s2@1:CAIQACodChtycF9oOklXSFRhcmhUV2JBSk04YnFrcG4zV1E%7C%7C?hl=en-US",
+      "date": "2026-04-19"
+    },
+    "maps-pg-hostel-3-5": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Lucky Beds PG and Hostel",
+      "quote": "The rooms are absolutely filthy. The staff don’t know how to speak to guests, there are no amenities, and there’s an issue with the water supply. There is no privacy, and the doors don’t even have locks. I have never seen such a dirty room; even the bed wasn’t clean.",
+      "meta": "1★ · Nov 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1aWVHdHRja1JmY0RaYWVpMUllbkp0U25saVdtYxAB!2m1!1s0x0:0xca60b0f55bc67ffe!3m1!1s2@1:CAIQACodChtycF9oOk5ieGttckRfcDZaei1IenJtSnliWmc%7C%7C?hl=en-US",
+      "date": "2026-11-18"
+    },
+    "maps-salon-1-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Look Good Unisex Salon",
+      "quote": "I'm disappointed with the service I received yesterday. Before visiting the salon I called and checked if I am come over for the hair cut and been told will take 10 to 15 mins max time.Upon entering, I was told to wait for 45 mins and when told about call came down to 30 mins.…",
+      "meta": "1★ · Dec 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OYVFWZEdlbEp6ZURGcFRVMDRVbU41V1hKd05rRRAB!2m1!1s0x0:0x44000b24f24720ff!3m1!1s2@1:CAIQACodChtycF9oOmNaQVdGelJzeDFpTU04UmN5WXJwNkE%7C%7C?hl=en-US",
+      "date": "2025-12-25"
+    },
+    "maps-salon-1-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Look Good Unisex Salon",
+      "quote": "Third class pathetic service. They have no humanity and no educated staff. All are ill-mannered. Not recommended at all. These people have no time value. They think the world is free and jobless here so they quote a waiting time of 20-30 min and it goes up to 1.5 hours.…",
+      "meta": "1★ · Feb 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1ZlMySjRiSGgwUkdkME5WbzVSWGhCUzNGeE4zYxAB!2m1!1s0x0:0x44000b24f24720ff!3m1!1s2@1:CAIQACodChtycF9oOk5fS2J4bHh0RGd0NVo5RXhBS3FxN3c%7C%7C?hl=en-US",
+      "date": "2026-02-08"
+    },
+    "maps-salon-1-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Look Good Unisex Salon",
+      "quote": "Pathetic saloon. The prices firstly they charge is bomb.. Forget about pricing even after charging this bomb you expect something better will be done but no they don't have experienced professionals.. Normal d tan they charge you 1000 and apply cream one's and steam is given only 2 mins..…",
+      "meta": "1★ · Jul 2026",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21KTGRHOXRXa2syYkRkd1JUQlJlVU5zWm1Wb00zYxAB!2m1!1s0x0:0x44000b24f24720ff!3m1!1s2@1:CAIQACodChtycF9oOmJLdG9tWkk2bDdwRTBReUNsZmVoM3c%7C%7C?hl=en-US",
+      "date": "2026-07-05"
+    },
+    "maps-salon-1-4": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Look Good Unisex Salon",
+      "quote": "[30/11, 21:26] vikrantvijaysonawane: Every day I sit in a simple salon, my mind told me, let's go to a hi-fi salon and see how they cut hair. If you look at the salon from the outside, I thought it was hi-fi, so I went to the salon for the first time.…",
+      "meta": "1★ · Nov 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21GcFpXSkhSbGhuZWpsMmMyaFJOalJhYTFod04wRRAB!2m1!1s0x0:0x44000b24f24720ff!3m1!1s2@1:CAIQACodChtycF9oOmFpZWJHRlhnejl2c2hRNjRaa1hwN0E%7C%7C?hl=en-US",
+      "date": "2025-11-30"
+    },
+    "maps-salon-1-5": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Look Good Unisex Salon",
+      "quote": "I'm disappointed with the service I received today. I chose this salon specifically because of its high ratings, hoping for a great haircut and beard trim. Upon entering, I was told to wait, which I did patiently for over 10 minutes. However, to my surprise, another customer who arrived after me was taken ahead for service.…",
+      "meta": "1★ · Jun 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sNmNIVnRlazlyTWpVelJUUkdkRGhDWVdGdFVtYxAB!2m1!1s0x0:0x44000b24f24720ff!3m1!1s2@1:CAIQACodChtycF9oOml6cHVtek9rMjUzRTRGdDhCYWFtUmc%7C%7C?hl=en-US",
+      "date": "2025-06-29"
+    },
+    "maps-salon-3-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "CB Salon & Academy - Carezza Beauty",
+      "quote": "I recently visited this salon after seeing their advertisement, expecting professional and polite service. Unfortunately, my experience was very disappointing. The receptionist and the staff were extremely rude and money-minded. Based on the ad, I expected to be welcomed properly and to get the service at the advertised price.…",
+      "meta": "1★ · Oct 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2paWFRITkNSMVZFVkhOUVowSTRkbVU1UTBsc2RFRRAB!2m1!1s0x0:0x941e073f99463994!3m1!1s2@1:CAIQACodChtycF9oOjZXTHNCR1VEVHNQZ0I4dmU5Q0lsdEE%7C%7C?hl=en-US",
+      "date": "2025-10-07"
+    },
+    "maps-salon-3-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "CB Salon & Academy - Carezza Beauty",
+      "quote": "There is no greeting from the staff here, no one talks properly...No cleaning in the salon,everyone is busy with himself,Exceeding the charge already shows the discount,There is not even a manager there,So much time left in order to give review because I had sent my friend here, she had a misbehavior and she is angry with me.…",
+      "meta": "1★ · Mar 2022",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNXeDhUdVd3EAE!2m1!1s0x0:0x941e073f99463994!3m1!1s2@1:CIHM0ogKEICAgICWx8TuWw%7C%7C?hl=en-US",
+      "date": "2022-03-08"
+    },
+    "maps-salon-3-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "CB Salon & Academy - Carezza Beauty",
+      "quote": "Had a terrible experience, my aunt also has a bad experience, new staff always changes in the parlour, the service is getting affected, new incapable staff who dosent know things, will end up getting injured, would never recommend this parlour recently to anyone",
+      "meta": "1★ · Sept 2022",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNlaElLcmN3EAE!2m1!1s0x0:0x941e073f99463994!3m1!1s2@1:CIHM0ogKEICAgICehIKrcw%7C%7C?hl=en-US",
+      "date": "2022-09-06"
+    },
+    "maps-salon-3-4": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "CB Salon & Academy - Carezza Beauty",
+      "quote": "The worst haircut of my life .The lady at the counter was rude and unapologetic when I told her about the haircut",
+      "meta": "1★ · Aug 2023",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURwNGJQT09BEAE!2m1!1s0x0:0x941e073f99463994!3m1!1s2@1:CIHM0ogKEICAgIDp4bPOOA%7C%7C?hl=en-US",
+      "date": "2023-08-23"
+    },
+    "maps-tiffin-service-2-1": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Sunita Caterers And Tiffin Service Bandra",
+      "quote": "Very unprofessional ,they don't Eve know the client have received tiffin or no, I dint received tiffin when I informed them they r replied was very rude, very disappointed with they r services",
+      "meta": "1★ · Aug 2022",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUR1a01QZG1RRRAB!2m1!1s0x0:0x407b23288e0243ce!3m1!1s2@1:CIHM0ogKEICAgIDukMPdmQE%7C%7C?hl=en-US",
+      "date": "2022-08-11"
+    },
+    "maps-tiffin-service-2-2": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Sunita Caterers And Tiffin Service Bandra",
+      "quote": "Koi khas nahi rehta hai tiffin Dal sabjiya chicken me namak bhi jada hota hai Test bhi nahi hota hai Star Nahi de sakta",
+      "meta": "1★ · Mar 2024",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNEd1lxYXlBRRAB!2m1!1s0x0:0x407b23288e0243ce!3m1!1s2@1:CIHM0ogKEICAgICDwYqayAE%7C%7C?hl=en-US",
+      "date": "2024-03-29"
+    },
+    "maps-tiffin-service-2-3": {
+      "kind": "maps",
+      "type": "Google Maps review",
+      "source": "Sunita Caterers And Tiffin Service Bandra",
+      "quote": "Very bad taste not understand what I ordered and what they speak very bad attitude never suggested",
+      "meta": "1★ · May 2025",
+      "rating": 1,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VNVHZyS19KLXJXWHZRRRAB!2m1!1s0x0:0x407b23288e0243ce!3m1!1s2@1:CIHM0ogKEMTvrK_J-rWXvQE%7C%7C?hl=en-US",
+      "date": "2025-05-15"
+    },
+    "indeed-back-office-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Bengal Distilleries Private Limited",
+      "quote": "* Enter daily data into company software, databases, and spreadsheets. * Maintain and update records, files, and documents. * Verify the accuracy of data before submission. * Prepare and maintain reports using MS Excel and MS Word. * Collect, organize, and process information from various sources.…",
+      "meta": "Data Entry Operator (DEO) · West Bengal · ₹11,000 - ₹25,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=8130760888076382",
+      "date": "2026-12-01"
+    },
+    "indeed-back-office-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Velotio Technologies",
+      "quote": "*data entry operator* inputs, updates, verifies, and maintains accurate information in company databases, spreadsheets, and digital systems. Their main goal is to keep organizational records accurate, organized, and accessible.…",
+      "meta": "Data Entry Operator (DEO) · Karnataka · ₹11,000 - ₹35,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=6be9ba4e35d89b01",
+      "date": "2026-12-11"
+    },
+    "indeed-back-office-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "REVTUNE TECHNOLOGY OPC PRIVATE LIMITED",
+      "quote": "*Job Type:* Part-Time *Department:* Data Entry Operations *Qualification:* 12th Pass / Graduate *Experience:* Fresher and Experienced Candidates Can Apply *Location:* Office-Based Job Summary We are looking for a detail-oriented and responsible Data Entry Operator to enter, update, verify, and maint…",
+      "meta": "Data Entry Operator/Computer Operator · Odisha · ₹13,000 - ₹25,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=2be012e0b79da5c8",
+      "date": "2026-10-28"
+    },
+    "indeed-billing-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "North East Bulding Construction Company",
+      "quote": "*Job Vacancy: Tally Operator* We are looking for a responsible and punctual Tally Operator to handle day-to-day accounting and billing activities. *Job Location:* Hatigaon, Sankar Path, Guwahati, Assam.…",
+      "meta": "Tally Operator · Assam · ₹9,100 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=47e1ce9ebf60c7c4",
+      "date": "2026-12-05"
+    },
+    "indeed-billing-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "OTS LIMITED",
+      "quote": "* *Invoice Generation:* Prepare, verify, and issue accurate bills, sales invoices, or fee notes based on orders, contracts, and applicable tax or rate rules. * *Record & Data Management:* Log daily billing transactions, update client or pricing details, and maintain organized digital and physical bi…",
+      "meta": "Billing Assistant · West Bengal · ₹10,000 - ₹25,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=dc2ab8fecddc0494",
+      "date": "2026-12-10"
+    },
+    "indeed-billing-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Aastha Hospital",
+      "quote": "* Prepare and generate IPD (In-Patient Department) bills accurately. * Maintain daily billing records and patient payment details. * Coordinate with nursing stations, doctors, pharmacy, and diagnostic departments for charge entries.…",
+      "meta": "IPD Billing Executive · Delhi · ₹15,000 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=903669463d867627",
+      "date": "2026-12-14"
+    },
+    "indeed-customer-support-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "FreeElective Network",
+      "quote": "TL;DR VERSION: FreeElective Network Pvt. Ltd., based in Chennai, introduced and operates Jodi365.com-a premium, personalized matchmaking service for elite singles. We understand that elite singles may be at different stages of their lives and careers, with different time frames for getting married.…",
+      "meta": "Customer Support Executive - Freshers welcome · Tamil Nadu · ₹1,50,000 - ₹3,00,000 a year",
+      "url": "https://in.indeed.com/viewjob?jk=9502142209862b4b",
+      "date": "2026-02-16"
+    },
+    "indeed-customer-support-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "pablora solution pvt ltd",
+      "quote": "*Join an MNC – one of the fastest-growing international BPOs in Hyderabad. Immediate joining!* Pablora Solution Pvt Ltd, Madhapur, is hiring *Customer Service & Sales Executives* for our International Voice Process (U.S. customers).…",
+      "meta": "Customer Service & Sales Executive – International Voice Process (Night Shift) · Telangana · ₹2,00,000 - ₹5,00,000 a year",
+      "url": "https://in.indeed.com/viewjob?jk=8f78a947cd3ad27d",
+      "date": "2026-12-03"
+    },
+    "indeed-customer-support-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "OBOX HR Solutions",
+      "quote": "*We're Hiring | Customer Support Executive* Location: Vadodara, Gujarat Experience: 1–5 Years Working Days: Monday to Friday Shifts: Early / General / Night Shift Notice Period: 30 Days Maximum Qualification: HSC (12th Pass) or above We're looking for customer-focused professionals with experience i…",
+      "meta": "Customer Support Specialist · Gujarat · ₹2,50,000 - ₹6,00,000 a year",
+      "url": "https://in.indeed.com/viewjob?jk=f3293c3764abf69f",
+      "date": "2026-12-16"
+    },
+    "indeed-data-entry-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Lakshmi TVS",
+      "quote": "*Job Description – Back Office Executive* *Department:* Operations / Administration *Job Role:* Back Office Executive *Experience:* 0–2 Years (Freshers can apply) *Job Type:* Full-Time *Job Responsibilities:* * Handle daily office documentation and data entry work.…",
+      "meta": "Back Office Executive · Tamil Nadu · ₹10,000 - ₹32,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=4dfeeed8ce25fd81",
+      "date": "2026-12-02"
+    },
+    "indeed-data-entry-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Ennexa Technologies",
+      "quote": "Ennexa Technologies Pvt. Ltd is a fast growing IT service provider based in Kerala. Our prime focus is web-based customer service and engagement software. We have a well-established track record and our services have always exceeded customer satisfaction.…",
+      "meta": "Data Entry Operator · Kerala · ₹10,000 - ₹15,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=2873ca1d6cca4b72",
+      "date": "2023-04-13"
+    },
+    "indeed-data-entry-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "KMC ISPAT PVT. LTD.",
+      "quote": "We are looking for a detailed oriented and responsible Data Entry Operator to join our team. The candidate should have good computer knowledge, good typing skills, and proficiency in MS office applications.…",
+      "meta": "Data Entry Operator/Computer Operator · West Bengal · ₹10,000 - ₹12,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=1b8fc20e4b346d1a",
+      "date": "2026-11-28"
+    },
+    "indeed-digital-marketing-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Digi You",
+      "quote": "Job Description: We are looking for a results-driven Performance Marketer who can manage end-to-end digital campaigns across multiple paid channels. The ideal candidate will be responsible for planning, executing, optimizing, and scaling performance campaigns to drive measurable business outcomes su…",
+      "meta": "Junior Digital Marketing Executive · Andhra Pradesh · ₹15,000.00 - ₹33,808.40 a month",
+      "url": "https://in.indeed.com/viewjob?jk=0372a68176131e6f",
+      "date": "2026-09-03"
+    },
+    "indeed-digital-marketing-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Capace Software Private Limited",
+      "quote": "*Job Description – Digital Marketing Executive* *Job Title: Digital Marketing Executive* *Location: Bhopal & Bangalore* *Job Type: Full-time, Permanent* *Schedule: Day Shift* About the Role We are looking for a passionate and results-driven Digital Marketing Exective to join our dynamic team.…",
+      "meta": "Digital Marketing Executive · Karnataka · ₹20,000 - ₹35,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=8e5451bcbb1325a1",
+      "date": "2026-12-10"
+    },
+    "indeed-digital-marketing-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Smarkupp Studios",
+      "quote": "We are looking for a creative, proactive, and results-driven Digital Marketing Executive who is passionate about marketing, understands digital trends, and can contribute to the growth of multiple brands.…",
+      "meta": "Digital Marketing Executive · Uttar Pradesh · ₹20,000 - ₹40,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=e2c36a2d295bf28a",
+      "date": "2026-12-01"
+    },
+    "indeed-dispatch-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Perfect Medicare Products Pvt Ltd",
+      "quote": "MATERIAL PACKING HELPING IN DISPATCH HELP IN MARKING HELP IN LABLING Pay: ₹8,200.00 - ₹120,000.00 per month Benefits: * Provident Fund Work Location: In person",
+      "meta": "Dispatch cum Packing Executive · Gujarat · ₹8,200 - ₹1,20,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=36313265fa806d53",
+      "date": "2026-12-12"
+    },
+    "indeed-dispatch-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Navata Group",
+      "quote": "POD Executive (Proof of Delivery) * Handling POD collection, verification, documentation, scanning and record maintenance. * Coordinating with drivers, transporters and vendors for pending POD follow-ups. * Verifying customer signatures, delivery details, LR and invoice documents.…",
+      "meta": "POD (Proof of Delivery In charge) · Andhra Pradesh · ₹17,000 - ₹23,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=c225c0c3f7cccad1",
+      "date": "2026-12-21"
+    },
+    "indeed-dispatch-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "New way Solutions",
+      "quote": "*Job Title: Dispatch Executive* *Company:* Genie HR Solutions Pvt. Ltd. *Industry:* Ductile Iron Pipe Manufacturing *Location:* Bommanahal, Andhra Pradesh *Department:* Dispatch / Logistics *Experience:* 2–5 Years (Relevant Experience Preferred) Job Summary We are looking for a responsible and detai…",
+      "meta": "Dispatch Executive · Andhra Pradesh · ₹19,000 - ₹42,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=9b69e0292beb2ce8",
+      "date": "2026-11-02"
+    },
+    "indeed-excel-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "BTen Technos",
+      "quote": "*Administration & HR ExecutiveJob Summary* We are looking for a responsible, well-organized, and proactive *Administration & HR Executive* to manage day-to-day office administration, HR activities, and internal operational coordination.…",
+      "meta": "Office Administrator · Kerala · ₹18,000 - ₹35,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=af44451c117b5f59",
+      "date": "2026-12-18"
+    },
+    "indeed-excel-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Industrial Growth Analytik Info Techniqs",
+      "quote": "*Job Title: *Office Administrator/Assistant phase 2 *Experience:* 15 Years (Required) *Job Description:* We are looking for a highly organized and responsible Office Administrator to manage daily office operations and provide administrative support to ensure the smooth and efficient functioning of t…",
+      "meta": "Office Administrator& Office Assistant 18.12.26 · Remote · ₹20,000 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=af82e0c93ef60ae8",
+      "date": "2026-12-18"
+    },
+    "indeed-excel-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Cautio",
+      "quote": "Role OverviewWe are looking for a proactive, detail-oriented, and responsible Command Centre Executive to manage day-to-day monitoring activities, identify and report unusual events, maintain accurate incident records, and coordinate with internal teams and clients for timely resolution.…",
+      "meta": "Customer Care Executive · Telangana · ₹30,000 - ₹3,50,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=78367a97b5c264de",
+      "date": "2026-10-22"
+    },
+    "indeed-graphic-designer-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Artjuna GOA (Artnico Handcrafts & Designs Pvt. Ltd)",
+      "quote": "We’re looking for a creative, detail-oriented Senior Graphic Designer to support multiple brands and outlets under one company, bringing each brand’s identity to life through strong, consistent visuals. What you’ll do: * Create campaign, promotional, and marketing materials across multiple brands.…",
+      "meta": "Graphic Designer · Goa · ₹18,000 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=704899868663d9e1",
+      "date": "2026-10-24"
+    },
+    "indeed-graphic-designer-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Team24 Foods & Beverages Pvt.Ltd",
+      "quote": "*Job Summary* We are looking for a creative and detail-oriented Graphic Designer to join our Food & Beverage brand. The candidate will be responsible for creating visually appealing designs for branding, packaging, social media, menus, advertisements, and marketing materials that align with the comp…",
+      "meta": "Graphic Designer · Goa · ₹20,000 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=34bd171c6120f7f9",
+      "date": "2026-10-19"
+    },
+    "indeed-graphic-designer-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "SANJAY ELECTRICALS (JIVAH)",
+      "quote": "1.Create engaging social media creatives, reels, and digital marketing content. 2.Use AI tools to generate creative designs, images, videos, and visual concepts. 3.Work on CorelDRAW for designing and editing marketing materials.…",
+      "meta": "Graphic Designer · West Bengal · ₹20,000 - ₹35,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=33d6f58cb4b30e7c",
+      "date": "2026-12-16"
+    },
+    "indeed-gst-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "MAA SHAKTI INFRASTRUCTURE",
+      "quote": "*Job Overview* MAA SHAKTI INFRASTRUCTURE is looking for a responsible, detail-oriented and experienced Part-Time Accountant to manage the company's day-to-day accounting operations, financial records, GST compliance, taxation documentation and project-related financial transactions.…",
+      "meta": "Part Time Accountant · Chandigarh · ₹3,000 - ₹5,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=2b75e15b191f3a02",
+      "date": "2026-12-27"
+    },
+    "indeed-gst-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Shailesh G Jain & Co.",
+      "quote": "*About the Role* We are looking for a GST & Accounts Executive to handle accounting and GST return filing for multiple clients. You should be comfortable working in Tally and Excel and able to meet filing due dates.…",
+      "meta": "GST & Accounts Executive · Rajasthan · ₹10,000 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=c6d475118137e1de",
+      "date": "2026-12-17"
+    },
+    "indeed-gst-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "SLAR SAFETY GLASS & INDUSTRIES",
+      "quote": "*SLAR Safety Glass & Industries* is hiring an Accountant to handle day-to-day data entry, billing, accounting records, and payment follow-ups for our toughened safety glass manufacturing plant in Sivasagar.…",
+      "meta": "Accountant (Tally Prime) · Assam · ₹14,000 - ₹21,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=735cadebf5067071",
+      "date": "2026-12-25"
+    },
+    "indeed-inventory-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "HINDUSTAN FOAM",
+      "quote": "*Hammonds Flycatcher | Kolkata, West Bengal* About Hammonds Flycatcher Hammonds Flycatcher is a growing Indian leather goods brand specializing in premium leather bags, laptop bags, wallets, belts, backpacks, briefcases, and travel accessories.…",
+      "meta": "Inventory & Warehouse Executive · West Bengal · ₹15,000 - ₹33,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=b8337f44a2b81ce4",
+      "date": "2026-12-26"
+    },
+    "indeed-inventory-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Agronic Foods Pvt. Ltd.",
+      "quote": "*Job Description - Stock Executive /Supervisor* *Role Purpose* The Stock Executive is the frontline operator responsible for the physical day-to-day running of Agronic Food's warehouse and stores.…",
+      "meta": "Stock Supervisor · Rajasthan · ₹18,000 - ₹25,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=9d17e2421b7dbbba",
+      "date": "2026-09-02"
+    },
+    "indeed-inventory-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Toolsvilla",
+      "quote": "*About Toolsvilla* Toolsvilla is India’s leading B2B e-commerce marketplace for agricultural machinery, industrial tools, and food processing equipment. We connect small businesses, farmers, and workshops across India with vetted manufacturers and suppliers, ensuring fast, reliable nationwide fulfil…",
+      "meta": "Supply Chain Executive · West Bengal · ₹20,000 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=24423c9a42275fc4",
+      "date": "2026-11-27"
+    },
+    "indeed-personal-assistant-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Wealth Wise",
+      "quote": "We are seeking a proactive, detail-oriented, and resourceful *Remote Personal Assistant* to support a seasoned entrepreneur and personal wealth management consultant. This role is ideal for someone who thrives in a fast-paced environment, enjoys helping people, and has strong organizational and comm…",
+      "meta": "Personal Assistant · Remote · ₹15,000 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=57595b3664433a6f",
+      "date": "2026-12-10"
+    },
+    "indeed-personal-assistant-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Wealth Wise",
+      "quote": "*Job title:* Personal Assistant (Remote, India) *Company:* Qatar-based management consultancy *Job type:* Full-time | Remote (India) *About us* We are a management consultancy based in Doha, Qatar.…",
+      "meta": "Personal Assistant · Remote · ₹15,000 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=5b574b015ac4021b",
+      "date": "2026-12-10"
+    },
+    "indeed-personal-assistant-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Škoda",
+      "quote": "We are looking for a highly professional, trustworthy, detail-oriented, and financially aware Personal Assistant to the Managing Director (MD). The candidate will provide executive and administrative support while assisting in financial monitoring, expense tracking, payment coordination, financial r…",
+      "meta": "Personal Assistant · Assam · ₹25,000 - ₹35,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=d6810a0a6590e197",
+      "date": "2026-12-26"
+    },
+    "indeed-social-media-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "The CreatorEdits",
+      "quote": "About The CreatorEdits The CreatorEdits is a fast-growing talent management and influencer marketing agency that connects brands with creators across Instagram, YouTube, and emerging digital platforms.…",
+      "meta": "Social Media Executive · Delhi · ₹10,000 - ₹30,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=6c6e199c3f6d6a57",
+      "date": "2026-12-17"
+    },
+    "indeed-social-media-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Arihant Publications (I) Ltd.",
+      "quote": "*Job Responsibilities:* * Manage and maintain the company's social media accounts across Instagram, Facebook, YouTube, and LinkedIn. * Plan, schedule, and publish regular social media posts, reels, stories, and other content.…",
+      "meta": "Social Media Executive · Uttar Pradesh · ₹20,000 - ₹35,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=bf4c53acec5006ed",
+      "date": "2026-12-12"
+    },
+    "indeed-social-media-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Interiors by Rajat Ajmeraa",
+      "quote": "*Designation : Social Media Executive* *Company:* Interiors by Rajat Ajmeraa *Location:* Nandan Pro Biz, Balewadi, Pune *Job Type:* Full-time *Experience:* 0-1 Years *About the Company* Rajat Ajmeraa Interiors is a premium residential interior design firm based in Pune, specializing in luxury homes…",
+      "meta": "Social Media Executive · Maharashtra · ₹20,000 - ₹35,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=674025d40c44da15",
+      "date": "2026-09-03"
+    },
+    "indeed-tally-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Society Edge",
+      "quote": "Job Opportunity – Society Accountant *Position:* Society Accountant *Company:* SocietyPulse *Location:* Thane / Mumbai / Kalyan/ Navi Mumbai *Experience:* 2–5 years in Housing Society Accounting *Employment Type:* Full-time About the Role We are looking for an experienced *Society Accountant* who is…",
+      "meta": "Society Accountant · Maharashtra · ₹8,500 - ₹42,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=18b3b317ab8d3d37",
+      "date": "2026-11-17"
+    },
+    "indeed-tally-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "SLAR SAFETY GLASS & INDUSTRIES",
+      "quote": "*SLAR Safety Glass & Industries* is hiring an Accountant to handle day-to-day data entry, billing, accounting records, and payment follow-ups for our toughened safety glass manufacturing plant in Sivasagar.…",
+      "meta": "Accountant (Tally Prime) · Assam · ₹14,000 - ₹21,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=735cadebf5067071",
+      "date": "2026-12-25"
+    },
+    "indeed-tally-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Universal Cargo & Equipments",
+      "quote": "*Accountant – Universal Cargo & Equipments* Universal Cargo & Equipments (UCE) is looking for a responsible and detail-oriented Accountant to manage day-to-day accounting operations, financial records, and documentation at our Deoghar office.…",
+      "meta": "Accountant · Jharkhand · ₹15,000 - ₹21,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=242e41cc1c495fa6",
+      "date": "2026-12-06"
+    },
+    "indeed-telecalling-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "studwise international valanchery",
+      "quote": "*Job Summary:* We are looking for enthusiastic and confident Telecallers cum Admission Counselors to join our team. The candidate should have good communication skills and the ability to interact with students, explain study-abroad opportunities and generate potential student leads.…",
+      "meta": "Tellecaller{WFH} · Kerala · ₹5,000 - ₹6,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=80f4b0f877873e49",
+      "date": "2026-12-09"
+    },
+    "indeed-telecalling-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Option Rangers",
+      "quote": "Make outbound and inbound calls to prospective clients, introduce the company's stock market research and advisory services, understand their trading or investment goals, and convert qualified leads into subscribed plans through structured follow-ups.…",
+      "meta": "Tele Caller Executive · Madhya Pradesh · ₹8,700 - ₹32,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=02bc8456b5e0b75c",
+      "date": "2026-11-29"
+    },
+    "indeed-telecalling-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "ACME SCHOOL",
+      "quote": "*Job Title:* Telecaller – Admissions *Languages Required:* English and Telugu (Fluency in both languages is mandatory) *1. Job Purpose* The Telecaller will be responsible for generating admission enquiries and converting prospective parents into school visits and admission applications through syste…",
+      "meta": "Tele Caller Executive · Andhra Pradesh · ₹8,700 - ₹1,40,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=1bf76a367e4a52d2",
+      "date": "2026-12-07"
+    },
+    "indeed-video-editing-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "YMGrad Associates",
+      "quote": "*Freelance Video Editor (Study Abroad Niche)* We are looking for a creative, independent *Freelance Video Editor* to help us scale our YouTube presence. You will be responsible for transforming raw footage into high-retention, polished videos that help students navigate their global education journe…",
+      "meta": "Freelance Video Editor · Remote · ₹1,500 - ₹2,300 a week",
+      "url": "https://in.indeed.com/viewjob?jk=5ce4ee2e1dea6c5d",
+      "date": "2026-12-05"
+    },
+    "indeed-video-editing-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "KLYVEN SOCIALSECT LLP",
+      "quote": "Professional Video Editor *Location:* Remote *Job type:* Full-time About the role We’re looking for a skilled video editor to shape raw footage into clear, engaging videos for our audience.…",
+      "meta": "CREATIVE VIDEO EDITOR · Remote · ₹10,000 - ₹20,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=f23b7c8f2bc05eb7",
+      "date": "2026-12-11"
+    },
+    "indeed-video-editing-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "TKS Infotech (Youth Darpan)",
+      "quote": "*We're Hiring: Video Editor* *Youth Darpan | Part/Full-Time | Remote* Youth Darpan is looking for a creative, passionate, and detail-oriented *Video Editor* to join our digital media team.…",
+      "meta": "Video Editor · Remote · ₹12,000 - ₹20,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=b2727690c2c4aad0",
+      "date": "2026-11-28"
+    },
+    "indeed-whatsapp-01": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Amogham Cafe",
+      "quote": "Part-Time Cashier – Amogham Cafe Location: Narasaraopet, Andhra PradeshJob Type: Part-Time (1-2 Days per Week)Salary: ₹500 per dayShift Timing: 6:00 AM – 9:00 PMBreak: 1.5 Hours (Lunch/Rest) Job Description Amogham Cafe is looking for a responsible, friendly, and detail-oriented Part-Time Cashier to…",
+      "meta": "Cashier (Part-time) · Andhra Pradesh · ₹450 - ₹500 a day",
+      "url": "https://in.indeed.com/viewjob?jk=c452277e9f522ce6",
+      "date": "2026-12-15"
+    },
+    "indeed-whatsapp-02": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Exam Lift",
+      "quote": "*Job Description* We are looking for enthusiastic and communication-oriented Admission Counsellors to promote ExamLift, an online learning platform for Kerala Higher Secondary (+1 and +2) Commerce and Humanities students.…",
+      "meta": "Customer Care Executive · Kerala · ₹9,900 - ₹29,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=59fe69d1ff6fa98f",
+      "date": "2026-11-29"
+    },
+    "indeed-whatsapp-03": {
+      "kind": "job",
+      "type": "Indeed job post",
+      "source": "Rajlakshmi Jewellers",
+      "quote": "*Jewellery Sales* *Company:* Rajlakshmi Jewellers *Location:* Gariahat, Kolkata *Job Type:* Full-time, On-site, Permanent *Job Responsibilities* * *Counter Sales:* Attend walk-in customers, show silver jewellery designs, explain product details and prices, and help them make purchases.…",
+      "meta": "Jewellery sales · West Bengal · ₹10,000 - ₹20,000 a month",
+      "url": "https://in.indeed.com/viewjob?jk=94b3c5a9d32bc298",
+      "date": "2026-11-30"
+    },
+    "intern-social-media-01": {
+      "kind": "job",
+      "type": "Internshala listing",
+      "source": "Yourchitt",
+      "quote": "Yourchitt is seeking a social media manager intern to help plan, create, and evaluate engaging",
+      "meta": "Social Media Manager · Delhi · ₹ 5,000 /month · 3 Months",
+      "url": "https://internshala.com/internship/detail/social-media-manager-internship-in-delhi-at-yourchitt1796378929",
+      "date": "3 weeks ag"
+    },
+    "intern-social-media-02": {
+      "kind": "job",
+      "type": "Internshala listing",
+      "source": "Grec Infra",
+      "quote": "1. Managing and updating the company's social media accounts (Instagram, Facebook, LinkedIn).",
+      "meta": "Social Media Marketing · Gurgaon · ₹ 5,000 - 10,000 /month · 6 Months",
+      "url": "https://internshala.com/internship/detail/social-media-marketing-internship-in-gurgaon-at-grec-infra1798103989",
+      "date": "4 days ago"
+    },
+    "intern-social-media-03": {
+      "kind": "job",
+      "type": "Internshala listing",
+      "source": "AlignDL",
+      "quote": "1. Research and build target lists of architects, developers, and landowners across priority m",
+      "meta": "Social Media Marketing · Ahmedabad · ₹ 5,000 - 12,500 /month · 6 Months",
+      "url": "https://internshala.com/internship/detail/social-media-marketing-internship-in-ahmedabad-at-aligndl1797332356",
+      "date": "1 week ago"
+    },
+    "intern-video-editing-01": {
+      "kind": "job",
+      "type": "Internshala listing",
+      "source": "Creatosaurus",
+      "quote": "1. Editing long and short form videos 2. Work on video editing with Adobe Premiere Pro, Adobe",
+      "meta": "Video Editing/Making · Work from home · ₹ 3,000 - 5,000 /month · 3 Months",
+      "url": "https://internshala.com/internship/detail/work-from-home-video-editing-making-internship-at-creatosaurus1798438535",
+      "date": "Just now"
+    },
+    "intern-video-editing-02": {
+      "kind": "job",
+      "type": "Internshala listing",
+      "source": "AlignedLabs",
+      "quote": "As a Video Editing/Making Intern at AlignedLabs, you’ll help turn raw footage and creative bri",
+      "meta": "Video Editing/Making · Mumbai · ₹ 4,000 - 15,000 /month · 3 Months",
+      "url": "https://internshala.com/internship/detail/video-editing-making-internship-in-mumbai-at-alignedlabs1797935351",
+      "date": "5 days ago"
+    },
+    "intern-video-editing-03": {
+      "kind": "job",
+      "type": "Internshala listing",
+      "source": "Sensora Private Limited",
+      "quote": "As a video editing/making intern at Sensora Private Limited, you’ll help turn ideas and raw fo",
+      "meta": "Video Editing/Making · Mumbai · ₹ 7,000 - 10,000 /month · 6 Months",
+      "url": "https://internshala.com/internship/detail/video-editing-making-internship-in-mumbai-at-sensora-private-limited1796186401",
+      "date": "3 weeks ag"
+    },
+    "upwork-excel-vba-01": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "I need a developer to build a product configurator for a standard 3.4x6.8m prefab module that supports a housing system. The tool should let customers design their own home in multiple configurations and up to 3 levels high.…",
+      "meta": "Product Configurator for Prefab Housing · budget open",
+      "url": "https://www.upwork.com/jobs/~022137356751697546958",
+      "date": "2026-12-28"
+    },
+    "upwork-excel-vba-02": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "I’m hiring someone to implement a Google sheet planner and a health tracker. I already have 2026 versions I used. but I need new ones for 2027. so you'll be just adapting the dates for new year This is not a “figure it out” project. I already know exactly what I want.…",
+      "meta": "Google Sheets Expert Needed to Build Planner + Health Tracker (ASAP) · $5 fixed",
+      "url": "https://www.upwork.com/jobs/~022137309916509830282",
+      "date": "2026-12-27"
+    },
+    "upwork-excel-vba-03": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "I need a clean, one-page dashboard built in Excel from Meta Ads data. WHAT YOU GET An Excel file (attached) with three tabs: - Data: about 6,500 rows of sample Meta Ads data, one row per day, ad and country.…",
+      "meta": "Excel Dashboard for Meta Ads Data (Spend, Revenue, ROAS by Country, Campaign and Ad) · $25 fixed",
+      "url": "https://www.upwork.com/jobs/~022136780281112553513",
+      "date": "2026-12-26"
+    },
+    "upwork-shopify-store-01": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "i am looking for an experienced Replo expert to set up product bundles on our Shopify store. You should have hands-on experience with Replo, Shopify, and product bundle integration.…",
+      "meta": "Replo Expert Needed – Shopify Product Bundle Help · $10 fixed",
+      "url": "https://www.upwork.com/jobs/~022137490535451036540",
+      "date": "2026-12-28"
+    },
+    "upwork-shopify-store-02": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "We’re seeking a reliable virtual assistant to support our Shopify jewellery brand with customer service and order fulfillment. You’ll handle customer inquiries, respond to emails, manage order details, and help keep operations running smoothly.…",
+      "meta": "Shopify Virtual Assistant for Jewellery Brand · $10–15/hr",
+      "url": "https://www.upwork.com/jobs/~022137490116103175306",
+      "date": "2026-12-28"
+    },
+    "upwork-shopify-store-03": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "I’m seeking a reliable team to support a Shopify-based clothing brand across development, marketing, social media, inventory, IT, and email/SMS campaigns. Immediate priorities include building a premium brand website, creating a separate flash sale section for inventory liquidati…",
+      "meta": "Shopify Team for Clothing Brand · $10–30/hr",
+      "url": "https://www.upwork.com/jobs/~022137487334776912146",
+      "date": "2026-12-28"
+    },
+    "upwork-web-scraping-01": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "Could you please help me enrich an Excel database of approximately 520 target companies? Currently, I have an Excel sheet containing only the Company Name and Website for each company.…",
+      "meta": "Lead Generation · $20 fixed",
+      "url": "https://www.upwork.com/jobs/~022137456482315548946",
+      "date": "2026-12-28"
+    },
+    "upwork-web-scraping-02": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "Looking for a data / Python freelancer to pull public for-sale house listings from Rightmove .co. uk across specific London Boroughs, and turn them into a clean, reusable comparison tool (Google Sheets ideally although not mandatory) The goal is to compare for sale prices for dif…",
+      "meta": "UK Property Price Comparison Dataset & Tool · $300 fixed",
+      "url": "https://www.upwork.com/jobs/~022137455731417087114",
+      "date": "2026-12-28"
+    },
+    "upwork-web-scraping-03": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "We own more than 500 domains and want to build them out as simple static sites. We are looking for a developer who regularly uses AI tools like Claude Code or Cursor and works fast.…",
+      "meta": "AI-Savvy Developer for Simple Static Websites · $60 fixed",
+      "url": "https://www.upwork.com/jobs/~022137344494795654283",
+      "date": "2026-12-28"
+    },
+    "upwork-whatsapp-automation-01": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "Mobile App Developer – AI-Powered Equipment Service Reminder App (iOS & Android) Please view the mockup idea attached. I'm looking for an experienced mobile app developer or small development team to build a subscription-based mobile application for iOS and Android.…",
+      "meta": "AI-Powered Equipment Service Reminder App (iOS & Android) · budget open",
+      "url": "https://www.upwork.com/jobs/~022137480784763784060",
+      "date": "2026-12-28"
+    },
+    "upwork-whatsapp-automation-02": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "Job Title: Meta Ads Specialist Needed for Smart Home & Commercial Automation Lead Generation (Lahore) Job Description: We are seeking an experienced Meta Ads (Facebook & Instagram) Specialist to set up, manage, and optimize lead-generation campaigns for One touch automation a new…",
+      "meta": "Meta Ads Specialist for Lahore Business · $80 fixed",
+      "url": "https://www.upwork.com/jobs/~022137469788237478162",
+      "date": "2026-12-28"
+    },
+    "upwork-whatsapp-automation-03": {
+      "kind": "job",
+      "type": "Upwork job post",
+      "source": "Upwork client",
+      "quote": "About us Finnovus Consulting builds AI automation and digital systems for startups, SMEs and enterprises. We are looking for a full-cycle B2B sales rep who can find, qualify AND close deals with decision makers in the US and UK.…",
+      "meta": "Full-Cycle B2B Sales Closer: AI Automation & Web Services (US & UK Market) · $3–3/hr",
+      "url": "https://www.upwork.com/jobs/~022137444618538683260",
+      "date": "2026-12-28"
+    },
+    "news-elderly-care-india-01": {
+      "kind": "news",
+      "type": "News",
+      "source": "Frontline Magazine",
+      "quote": "India’s Elderly Boom: Care Gaps and Policy Failures",
+      "meta": "Frontline Magazine · Apr 2026",
+      "url": "https://frontline.thehindu.com/the-nation/india-ageing-crisis-elderly-care/article70775306.ece",
+      "date": "2026-04-15"
+    },
+    "news-elderly-care-india-02": {
+      "kind": "news",
+      "type": "News",
+      "source": "Vision IAS",
+      "quote": "Union Budget pushes Elderly Care in India",
+      "meta": "Vision IAS · Feb 2026",
+      "url": "https://visionias.in/current-affairs/news-today/2026-02-05/society/union-budget-pushes-elderly-care-in-india",
+      "date": "2026-02-05"
+    },
+    "news-elderly-care-india-03": {
+      "kind": "news",
+      "type": "News",
+      "source": "Business Standard",
+      "quote": "India's ageing population fuels demand for organised elder care ecosystem",
+      "meta": "Business Standard · Jul 2026",
+      "url": "https://www.business-standard.com/industry/news/india-ageing-population-demand-organised-elder-care-ecosystem-126071400785_1.html",
+      "date": "2026-07-14"
+    },
+    "news-elderly-care-india-04": {
+      "kind": "news",
+      "type": "News",
+      "source": "IBEF",
+      "quote": "India’s Growing Senior Care Needs: New Businesses and Services",
+      "meta": "IBEF · Oct 2026",
+      "url": "https://www.ibef.org/research/case-study/india-s-growing-senior-care-needs-new-businesses-and-services",
+      "date": "2026-10-30"
+    },
+    "news-elderly-care-india-05": {
+      "kind": "news",
+      "type": "News",
+      "source": "TheWire.in",
+      "quote": "With an Elderly Population of Nearly 150 Million, India Has No Coordinated Plan to Care For Them",
+      "meta": "TheWire.in · Dec 2026",
+      "url": "https://m.thewire.in/article/government/with-an-elderly-population-of-nearly-150-million-india-has-no-coordinated-plan-to-care-for-them",
+      "date": "2026-12-14"
+    },
+    "news-elderly-care-india-06": {
+      "kind": "news",
+      "type": "News",
+      "source": "Press Information Bureau",
+      "quote": "Government Strengthens Welfare, Healthcare and Social Security Measures for Senior Citizens",
+      "meta": "Press Information Bureau · Aug 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2299181&reg=20&lang=1",
+      "date": "2026-08-13"
+    },
+    "news-ev-charging-india-01": {
+      "kind": "news",
+      "type": "News",
+      "source": "Team-BHP",
+      "quote": "Living with an EV in apartments: Real charging experiences from owners",
+      "meta": "Team-BHP · Apr 2026",
+      "url": "https://www.team-bhp.com/news/living-ev-apartments-real-charging-experiences-owners",
+      "date": "2026-04-23"
+    },
+    "news-ev-charging-india-02": {
+      "kind": "news",
+      "type": "News",
+      "source": "The Hindu",
+      "quote": "EV charging in apartment communities: shared infrastructure or individual charging points?",
+      "meta": "The Hindu · Jul 2026",
+      "url": "https://www.thehindu.com/news/cities/chennai/ev-charging-in-apartment-communities-shared-infrastructure-or-individual-charging-points/article71209363.ece",
+      "date": "2026-07-11"
+    },
+    "news-ev-charging-india-03": {
+      "kind": "news",
+      "type": "News",
+      "source": "CarAndBike",
+      "quote": "Banned in the Basement? Why Indian Housing Societies Are Blocking Private EV Home Chargers",
+      "meta": "CarAndBike · Jun 2026",
+      "url": "https://www.carandbike.com/articles/banned-in-the-basement-why-indian-housing-societies-are-blocking-private-ev-home-chargers-3220723",
+      "date": "2026-06-18"
+    },
+    "news-ev-charging-india-04": {
+      "kind": "news",
+      "type": "News",
+      "source": "Deccan Herald",
+      "quote": "Bengaluru apartments, RWAs tread with caution on EV charging",
+      "meta": "Deccan Herald · May 2026",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-apartments-rwas-tread-with-caution-on-ev-charging-4002297",
+      "date": "2026-05-14"
+    },
+    "news-ev-charging-india-05": {
+      "kind": "news",
+      "type": "News",
+      "source": "Down To Earth",
+      "quote": "Beyond the Courts: Why India needs a statutory “Right to Charge” to fuel its EV revolution",
+      "meta": "Down To Earth · Jun 2026",
+      "url": "https://www.downtoearth.org.in/air/beyond-the-courts-why-india-needs-a-statutory-right-to-charge-to-fuel-its-ev-revolution",
+      "date": "2026-06-27"
+    },
+    "news-ev-charging-india-06": {
+      "kind": "news",
+      "type": "News",
+      "source": "https://www.metroindia.net/",
+      "quote": "EV charging to go mandatory in apartments",
+      "meta": "https://www.metroindia.net/ · Apr 2026",
+      "url": "https://www.metroindia.net/news/articlenews/ev-charging-to-go-mandatory-in-apartments-38343",
+      "date": "2026-04-21"
+    },
+    "news-health-insurance-claim-rejected-india-01": {
+      "kind": "news",
+      "type": "News",
+      "source": "The Ken",
+      "quote": "Your health insurer rejected your claim. The cash-strapped hospital may have nudged it",
+      "meta": "The Ken · Feb 2026",
+      "url": "https://the-ken.com/newsletter/make-india-competitive-again/your-health-insurer-rejected-your-claim-the-cash-strapped-hospital-may-have-nudged-it/",
+      "date": "2026-02-23"
+    },
+    "news-health-insurance-claim-rejected-india-02": {
+      "kind": "news",
+      "type": "News",
+      "source": "LocalCircles",
+      "quote": "India is paying more for less when it comes to Health Insurance",
+      "meta": "LocalCircles · Mar 2026",
+      "url": "https://www.localcircles.com/a/press/page/health-insurance-claim-survey",
+      "date": "2026-03-07"
+    },
+    "news-health-insurance-claim-rejected-india-03": {
+      "kind": "news",
+      "type": "News",
+      "source": "Value Research",
+      "quote": "Does this fix India’s claim-rejection mess?",
+      "meta": "Value Research · Jun 2026",
+      "url": "https://www.valueresearchonline.com/stories/228817/health-insurance-cashless-claim-rejection-managed-care-model/",
+      "date": "2026-06-18"
+    },
+    "news-health-insurance-claim-rejected-india-04": {
+      "kind": "news",
+      "type": "News",
+      "source": "Cafemutual",
+      "quote": "Which general or health companies settle highest health claims?",
+      "meta": "Cafemutual · Apr 2026",
+      "url": "https://cafemutual.com/news/insurance/37434-which-general-or-health-companies-settle-highest-health-claims",
+      "date": "2026-04-10"
+    },
+    "news-health-insurance-claim-rejected-india-05": {
+      "kind": "news",
+      "type": "News",
+      "source": "ET HealthWorld",
+      "quote": "IRDAI Moves to Make Health Claims More Transparent, Enable Real-time Tracking",
+      "meta": "ET HealthWorld · Nov 2026",
+      "url": "https://health.economictimes.indiatimes.com/news/insurance/irdai-moves-to-make-health-claims-more-transparent-enable-real-time-tracking/136152017",
+      "date": "2026-11-28"
+    },
+    "news-health-insurance-claim-rejected-india-06": {
+      "kind": "news",
+      "type": "News",
+      "source": "Business Standard",
+      "quote": "Health insurance claim rejections: Check coverage, exclusions first",
+      "meta": "Business Standard · Apr 2026",
+      "url": "https://www.business-standard.com/finance/personal-finance/health-insurance-claim-rejections-check-coverage-exclusions-first-126040600675_1.html",
+      "date": "2026-04-06"
+    },
+    "news-rent-deposit-dispute-india-01": {
+      "kind": "news",
+      "type": "News",
+      "source": "Business Standard",
+      "quote": "Security deposit not refunded by landlord? Experts explain tenants' options",
+      "meta": "Business Standard · May 2026",
+      "url": "https://www.business-standard.com/finance/personal-finance/security-deposit-not-refunded-by-landlord-experts-explain-tenants-options-126051100815_1.html",
+      "date": "2026-05-11"
+    },
+    "news-rent-deposit-dispute-india-02": {
+      "kind": "news",
+      "type": "News",
+      "source": "The Indian Express",
+      "quote": "Bengaluru landlord deducts Rs 52,000 from deposit citing ‘lift usage’ and ‘AC service’; tenant’s viral ordeal sparks debate",
+      "meta": "The Indian Express · Mar 2026",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/bengaluru-tenant-landlord-security-52000-deposit-dispute-viral-video-10592578/",
+      "date": "2026-03-20"
+    },
+    "news-rent-deposit-dispute-india-03": {
+      "kind": "news",
+      "type": "News",
+      "source": "Legal 500",
+      "quote": "From Informal Tenancies To Digital Compliance: How India’s Model Tenancy Framework Is Reshaping Rental Housing And Commercial Leasing",
+      "meta": "Legal 500 · Jan 1970",
+      "url": "https://www.legal500.com/intelligence/india/real-estate-and-construction/from-informal-tenancies-to-digital-compliance-how-indias-model-tenancy-framework-is-reshaping-rental-housing-and-commercial-leasing",
+      "date": ""
+    },
+    "news-rent-deposit-dispute-india-04": {
+      "kind": "news",
+      "type": "News",
+      "source": "Swarajya",
+      "quote": "Why India's Rental Market Runs On An Eleven-Month Hack",
+      "meta": "Swarajya · Apr 2026",
+      "url": "https://swarajyamag.com/legal/why-every-rental-agreement-in-india-is-eleven-months-long",
+      "date": "2026-04-01"
+    },
+    "news-rent-deposit-dispute-india-05": {
+      "kind": "news",
+      "type": "News",
+      "source": "The Times of India",
+      "quote": "A Los Angeles tenant paid a $19,500 deposit on a $9,750-a-month rental home, but landlords kept it after",
+      "meta": "The Times of India · Nov 2026",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-los-angeles-tenant-paid-a-19500-deposit-on-a-9750-a-month-rental-home-but-landlords-kept-it-after-he-left-an-appeals-court-upheld-a-61801-67-judgment-and-struck-down-a-1000-cap-on-court-costs/articleshow/135505611.cms",
+      "date": "2026-11-28"
+    },
+    "news-rent-deposit-dispute-india-06": {
+      "kind": "news",
+      "type": "News",
+      "source": "Moneycontrol.com",
+      "quote": "Security deposit disputes: What landlords can legally deduct and when tenants can take action",
+      "meta": "Moneycontrol.com · May 2026",
+      "url": "https://www.moneycontrol.com/news/business/personal-finance/security-deposit-disputes-what-landlords-can-legally-deduct-and-when-tenants-can-take-action-13915105.html",
+      "date": "2026-05-11"
+    },
+    "news-unpaid-internships-india-01": {
+      "kind": "news",
+      "type": "News",
+      "source": "Education Times",
+      "quote": "Unpaid internships turn work experience into a financial burden for students",
+      "meta": "Education Times · Oct 2026",
+      "url": "https://www.educationtimes.com/news/unpaid-internships-turn-work-experience-into-a-financial-burden-for-students/articleshow/134964782.cms",
+      "date": "2026-10-15"
+    },
+    "news-unpaid-internships-india-02": {
+      "kind": "news",
+      "type": "News",
+      "source": "ET Education",
+      "quote": "The internship paradox: Learning opportunity or low-cost labour?",
+      "meta": "ET Education · Jun 2026",
+      "url": "https://education.economictimes.indiatimes.com/news/higher-education/the-dark-side-of-internships-exploitation-or-opportunity-in-bengalurus-startup-scene/131926670",
+      "date": "2026-06-23"
+    },
+    "news-unpaid-internships-india-03": {
+      "kind": "news",
+      "type": "News",
+      "source": "Livemint",
+      "quote": "Forget unpaid internships: This company is paying interns ₹30 lakh a month. Here's why",
+      "meta": "Livemint · Aug 2026",
+      "url": "https://www.livemint.com/companies/news/forget-unpaid-internships-this-company-is-paying-interns-rs-30-lakh-a-month-heres-why-11787722824297.html",
+      "date": "2026-08-26"
+    },
+    "news-unpaid-internships-india-04": {
+      "kind": "news",
+      "type": "News",
+      "source": "Hindustan Times",
+      "quote": "Israel Embassy seeks unpaid interns in India for six months, internet reacts | Trending",
+      "meta": "Hindustan Times · Jul 2026",
+      "url": "https://www.hindustantimes.com/trending/israel-embassy-seeks-unpaid-interns-in-india-for-six-months-internet-reacts-101782972666445.html",
+      "date": "2026-07-02"
+    },
+    "news-unpaid-internships-india-05": {
+      "kind": "news",
+      "type": "News",
+      "source": "LawBeat",
+      "quote": "Question From A Law Student: Have Legal Internships Become An Unregulated System Of Free Labour?",
+      "meta": "LawBeat · Jun 2026",
+      "url": "https://lawbeat.in/event-corner/question-from-a-law-student-have-legal-internships-become-an-unregulated-system-of-free-labour-1605441",
+      "date": "2026-06-24"
+    },
+    "news-unpaid-internships-india-06": {
+      "kind": "news",
+      "type": "News",
+      "source": "The Economic Times",
+      "quote": "Unpaid intern says company fired them for refusing to do ‘three jobs’; netizens react",
+      "meta": "The Economic Times · Oct 2026",
+      "url": "https://m.economictimes.com/news/new-updates/unpaid-intern-says-company-fired-them-for-refusing-to-do-three-jobs-netizens-react/articleshow/135071175.cms",
+      "date": "2026-10-20"
+    },
+    "news-upi-fraud-refund-01": {
+      "kind": "news",
+      "type": "News",
+      "source": "The Financial Express",
+      "quote": "Man loses over Rs 99,000 in UPI fraud; bank told to refund Rs 1.5 lakh after 5 years",
+      "meta": "The Financial Express · Nov 2026",
+      "url": "https://www.financialexpress.com/legal/man-loses-over-rs-99000-in-upi-fraud-bank-told-to-refund-rs-1-5-lakh-after-five-years-legal-fight/4374339/",
+      "date": "2026-11-01"
+    },
+    "news-upi-fraud-refund-02": {
+      "kind": "news",
+      "type": "News",
+      "source": "The Economic Times",
+      "quote": "Lost money to a UPI scam? The first 3 days could decide how much you can recover",
+      "meta": "The Economic Times · Nov 2026",
+      "url": "https://m.economictimes.com/wealth/save/lost-money-to-a-upi-scam-the-first-3-days-could-decide-how-much-you-can-recover/articleshow/135537164.cms",
+      "date": "2026-11-28"
+    },
+    "news-upi-fraud-refund-03": {
+      "kind": "news",
+      "type": "News",
+      "source": "NDTV Profit",
+      "quote": "Lost Money To Cyber Fraud? Here’s What RBI’s New Jan 1 Rules Mean For Your Refund: Check UPI, ATM Norms",
+      "meta": "NDTV Profit · Dec 2026",
+      "url": "https://www.ndtvprofit.com/business/lost-money-to-cyber-fraud-here-s-what-rbi-s-new-jan-1-rules-mean-for-your-refund-check-upi-atm-norms-12512204",
+      "date": "2026-12-26"
+    },
+    "news-upi-fraud-refund-04": {
+      "kind": "news",
+      "type": "News",
+      "source": "The Indian Express",
+      "quote": "Wrong parcel, Rs 99,000 UPI fraud: Chandigarh man wins Rs 1.5 lakh from SBI",
+      "meta": "The Indian Express · Oct 2026",
+      "url": "https://indianexpress.com/article/legal-news/parcel-rs-99940-upi-fraud-sbi-pay-man-rs-1-5-lakh-5-years-10943795/",
+      "date": "2026-10-31"
+    },
+    "news-upi-fraud-refund-05": {
+      "kind": "news",
+      "type": "News",
+      "source": "The Times of India",
+      "quote": "Police refund Rs 1L to UPI fraud victims",
+      "meta": "The Times of India · Dec 2026",
+      "url": "https://timesofindia.indiatimes.com/city/allahabad/police-refund-rs-1l-to-upi-fraud-victims/articleshow/136537780.cms",
+      "date": "2026-12-07"
+    },
+    "news-upi-fraud-refund-06": {
+      "kind": "news",
+      "type": "News",
+      "source": "Livemint",
+      "quote": "UPI PIN alone doesn't prove transaction consent: Telangana consumer commission orders SBI to pay ₹85,000- key details",
+      "meta": "Livemint · Nov 2026",
+      "url": "https://www.livemint.com/money/upi-pin-alone-doesnt-prove-transaction-consent-telangana-consumer-commission-orders-sbi-to-pay-85-000-key-details-11795023315198.html",
+      "date": "2026-11-28"
+    },
+    "reddit-elderly-parents-care-01": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/eldercare",
+      "quote": "Caring for elderly parents has completely changed my life… anyone else feel like they’re drowning sometimes?",
+      "meta": "187 upvotes · 145 comments · May 2025",
+      "url": "https://www.reddit.com/r/eldercare/comments/1kvn2c8/caring_for_elderly_parents_has_completely_changed/",
+      "date": "2025-05-26"
+    },
+    "reddit-elderly-parents-care-02": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/AgingParents",
+      "quote": "So tired of elderly parents",
+      "meta": "131 upvotes · 40 comments · Dec 2026",
+      "url": "https://www.reddit.com/r/AgingParents/comments/1ys8oh8/so_tired_of_elderly_parents/",
+      "date": "2026-12-24"
+    },
+    "reddit-elderly-parents-care-03": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/GenX",
+      "quote": "How are all you Gen X’ers managing caring for elderly parents who are..hmmm..how can I say this..self absorbed, selfish assholes?",
+      "meta": "1939 upvotes · 873 comments · Oct 2025",
+      "url": "https://www.reddit.com/r/GenX/comments/1nvyuq4/how_are_all_you_gen_xers_managing_caring_for/",
+      "date": "2025-10-02"
+    },
+    "reddit-rent-deposit-not-refunded-01": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/dubairentals",
+      "quote": "Landlord doesn’t refund deposit. What are my options?",
+      "meta": "7 upvotes · 14 comments · Aug 2026",
+      "url": "https://www.reddit.com/r/dubairentals/comments/1vueg2r/landlord_doesnt_refund_deposit_what_are_my_options/",
+      "date": "2026-08-21"
+    },
+    "reddit-rent-deposit-not-refunded-02": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/dubairealestate",
+      "quote": "How I got my rental deposit back",
+      "meta": "24 upvotes · 14 comments · Dec 2026",
+      "url": "https://www.reddit.com/r/dubairealestate/comments/1ysvunl/how_i_got_my_rental_deposit_back/",
+      "date": "2026-12-24"
+    },
+    "reddit-rent-deposit-not-refunded-03": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/Tenant",
+      "quote": "Landlord isnt giving me my deposit back",
+      "meta": "4 upvotes · 45 comments · Dec 2026",
+      "url": "https://www.reddit.com/r/Tenant/comments/1yt9pvz/landlord_isnt_giving_me_my_deposit_back/",
+      "date": "2026-12-25"
+    },
+    "reddit-rent-deposit-not-refunded-04": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/Landlord",
+      "quote": "[General US-NY] How do you prove what happened months later in a deposit dispute?",
+      "meta": "0 upvotes · 10 comments · Dec 2026",
+      "url": "https://www.reddit.com/r/Landlord/comments/1ytzxiz/general_usny_how_do_you_prove_what_happened/",
+      "date": "2026-12-26"
+    },
+    "reddit-unpaid-internship-01": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/cscareerquestionsOCE",
+      "quote": "Are unpaid Internships worth it?",
+      "meta": "23 upvotes · 31 comments · Nov 2026",
+      "url": "https://www.reddit.com/r/cscareerquestionsOCE/comments/1y7jvmt/are_unpaid_internships_worth_it/",
+      "date": "2026-11-28"
+    },
+    "reddit-unpaid-internship-02": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/internships",
+      "quote": "Do not take any unpaid internships",
+      "meta": "163 upvotes · 51 comments · May 2026",
+      "url": "https://www.reddit.com/r/internships/comments/1t6jbdj/do_not_take_any_unpaid_internships/",
+      "date": "2026-05-07"
+    },
+    "reddit-unpaid-internship-03": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/ITCareerQuestions",
+      "quote": "Should I do unpaid internship?",
+      "meta": "10 upvotes · 29 comments · Sept 2026",
+      "url": "https://www.reddit.com/r/ITCareerQuestions/comments/1wt5znp/should_i_do_unpaid_internship/",
+      "date": "2026-09-29"
+    },
+    "reddit-unpaid-internship-04": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/AskReddit",
+      "quote": "How seriously should a person take unpaid internship?",
+      "meta": "3 upvotes · 12 comments · Oct 2026",
+      "url": "https://www.reddit.com/r/AskReddit/comments/1wvwyli/how_seriously_should_a_person_take_unpaid/",
+      "date": "2026-10-02"
+    },
+    "reddit-upi-fraud-refund-01": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/LegalAdviceIndia",
+      "quote": "UPI fraud of ₹14,600 reported to cybercrime cell. Beneficiary is asking me to remove the account hold before refunding",
+      "meta": "61 upvotes · 17 comments · Oct 2026",
+      "url": "https://www.reddit.com/r/LegalAdviceIndia/comments/1xi7muf/upi_fraud_of_14600_reported_to_cybercrime_cell/",
+      "date": "2026-10-29"
+    },
+    "reddit-upi-fraud-refund-02": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/IndianCyberHub",
+      "quote": "₹25,000 Lost in UPI Fraud – Beneficiary Account Reportedly Frozen. How Can I Get My Money Back?",
+      "meta": "3 upvotes · 17 comments · Dec 2026",
+      "url": "https://www.reddit.com/r/IndianCyberHub/comments/1yn2ytp/25000_lost_in_upi_fraud_beneficiary_account/",
+      "date": "2026-12-17"
+    },
+    "reddit-upi-fraud-refund-03": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/IndianCyberHub",
+      "quote": "Lost ₹34,500 in a UPI scam today. Reported it to 1930 — what legal steps should I take next?",
+      "meta": "8 upvotes · 17 comments · Nov 2026",
+      "url": "https://www.reddit.com/r/IndianCyberHub/comments/1xsmdpj/lost_34500_in_a_upi_scam_today_reported_it_to/",
+      "date": "2026-11-10"
+    },
+    "reddit-upi-fraud-refund-04": {
+      "kind": "forum",
+      "type": "Reddit",
+      "source": "r/IndiaDealsExchange",
+      "quote": "How I Recovered My Money After Being Scammed via UPI",
+      "meta": "155 upvotes · 61 comments · Dec 2025",
+      "url": "https://www.reddit.com/r/IndiaDealsExchange/comments/1pnb9ej/how_i_recovered_my_money_after_being_scammed_via/",
+      "date": "2025-12-15"
+    }
+  }
+}

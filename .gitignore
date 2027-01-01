@@ -1,0 +1,25 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Private account / payment notes (not part of the open-source project)
+ADSENSE-SETUP.md
+
+# Dependencies & tooling
+node_modules/
+.firebase/
+firebase-debug.log
+*.log
+scripts/__pycache__/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Raw harvested API cache (platform data; re-fetch with Mindcase APIs if you need it)
+data/raw/
+
+# Stale local artifacts in public/
+public/app.js.new
+public/ui-fixes-summary.png

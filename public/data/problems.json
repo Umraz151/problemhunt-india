@@ -1,0 +1,3366 @@
+{
+  "meta": {
+    "title": "ProblemHunt",
+    "generatedAt": "2026-12-28T10:31:17.982Z",
+    "problemCount": 20,
+    "evidenceCount": 2254,
+    "reviewsMined": 1301,
+    "sources": 11,
+    "bySource": {
+      "online": 5,
+      "offline": 5,
+      "work": 5,
+      "world": 5
+    },
+    "note": "Evidence collected from public India sources via Mindcase APIs, Dec 2026. Quotes are lightly trimmed; click through to verify original posts."
+  },
+  "problems": [
+    {
+      "id": "quick-commerce-refund-hell",
+      "title": "Quick-commerce refund hell: missing items, damaged goods and promo-code jail",
+      "pitch": "Zepto, Blinkit, Swiggy and Zomato promise 10-minute delivery — then make refunds nearly impossible. Customers get promo codes instead of money, expired products, swapped brands, and support bots that close chats.",
+      "sourceType": "online",
+      "category": "Consumer apps & refunds",
+      "scope": "India (metros & Tier-1)",
+      "difficulty": "Medium",
+      "buildTime": "3–4 weeks",
+      "heat": "hot",
+      "statLine": "95 one-star reviews out of 400 sampled across 4 delivery apps",
+      "evidenceCount": 400,
+      "stats": [
+        {
+          "value": "95 / 400",
+          "label": "newest Play Store reviews we mined across Zepto, Blinkit, Swiggy & Zomato are 1★"
+        },
+        {
+          "value": "44%",
+          "label": "of Zepto's 100 newest reviews are 1★ (avg 3.13★)"
+        },
+        {
+          "value": "3.59★",
+          "label": "Swiggy's average across its 100 newest reviews (29 are 1★)"
+        },
+        {
+          "value": "₹0",
+          "label": "cash back when support converts a refund into an expiring promo code"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Zepto",
+          "quote": "Terrible experience with Zepto. I ordered a branded Cosco racket, but they delivered a cheap local brand instead. When I reached out to customer support, they promised a return pickup within 30 minutes.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.zeptoconsumerapp&reviewId=235feb1b-80aa-4928-8373-cc62d6124c6c",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Zepto",
+          "quote": "Never order from this app. never at all. they are a scam . I ordered a coffee and it was completely spoiled. fully had wax taste in it . and you could even see the wax floating on top. how was I supposed to drink this so I complained and asked for a refund or exchange for the product. but they did not give me any. they said only 50% is possible.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.zeptoconsumerapp&reviewId=7028e0ad-9445-4696-b3ce-e3080bda3ca9",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Zepto",
+          "quote": "I ordered two items but received only one item,because my order was incomplete, I ended up paying deli very and handling charges twice on top of already high charges.and also please verify stock availability before accepting the oders instead of marking the items out of stock afterwards and i can't even get refund.",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.zeptoconsumerapp&reviewId=4fc50879-db25-415a-b8ee-e6eb29241fa0",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Blinkit",
+          "quote": "Very bad experience. Deliver a product which expired more than a month ago. App does not allow to complain, only option is to write a mail. Still issue was not solved after mailing them.",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=06987bd0-9947-4870-806d-973df097e3d2",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Blinkit",
+          "quote": "worst app refund money comes to promocode and after that every thing got double price bad customer support not pickup call afterpickup I haven't recieved refund money",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp&reviewId=fc8cd546-6daa-45bc-a168-6f1564351c42",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Zomato",
+          "quote": "Worst Service They won't refund if the item is missing in the order nor they attempt to arrange the missing item from the restaurant. They only say sorry for the inconvenience and take our feedback.",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.application.zomato&reviewId=fec810dd-33eb-4128-af88-d048e344040a",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Swiggy",
+          "quote": "1st I received order which has spillage issues I still faught for it and after ages they asked to share new images. what a nonsense that someone after week will keep that spilled item package in their kitchen becoz they are not getting clear pics now 2nd wrong order delivered from mcdonald they are very careless and didn't check order id and name now asking…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=in.swiggy.android&reviewId=fe321c06-e3a6-4e35-ad33-425c5457cf56",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "7 of 400 Play Store reviews mined (Dec 2026)",
+      "whoSuffers": [
+        "Students ordering late-night groceries and meals",
+        "Working professionals with no time to chase email support",
+        "Families ordering essentials and medicines on 10-minute apps",
+        "Small D2C brands whose products get swapped with cheap local substitutes"
+      ],
+      "whyNow": "10-minute delivery is now the default for urban India, but after-sale support is bot-first and email-only. RBI's new refund rules from Jan 1, 2027 put fresh scrutiny on how fast digital platforms return money — creating room for a neutral refund assistant.",
+      "problem": "Quick-commerce platforms optimise for checkout and delivery speed, not resolution. When an order arrives damaged, expired, missing or substituted, the complaint journey is buried: email-only forms, photo evidence judged in the platform's favour, partial refunds offered as promo codes that expire, and bot support that closes chats. Most claims are under ₹500, so customers give up — which is exactly why the problem persists.",
+      "gap": "No independent layer logs the complaint the moment it happens with timestamped photos, tells the user what the platform's own policy and consumer law entitle them to, and escalates to a chargeback or consumer forum if the platform stalls. Platforms won't build it; a neutral third party can.",
+      "build": {
+        "what": "RefundRakshak: snap a photo of the problem order, auto-file a timed complaint pack against the platform's escalation email, track refund deadlines and escalate to bank chargeback / National Consumer Helpline if ignored. Add a community 'worst offenders' board.",
+        "features": [
+          "Photo + order screenshot → auto-drafted complaint with order ID, amount and policy clause",
+          "One-tap reminders and deadline tracker for refund SLA",
+          "Escalation templates: platform grievance officer, bank chargeback, National Consumer Helpline, consumer forum",
+          "Shared complaint log per user; export as PDF evidence pack",
+          "Optional ₹49 done-for-you escalation tier"
+        ],
+        "stack": [
+          "WhatsApp bot / PWA",
+          "LLM for drafting & policy lookup",
+          "Supabase/Firebase",
+          "Razorpay",
+          "Image OCR + EXIF timestamp"
+        ],
+        "monetization": [
+          "Success fee — flat ₹49–99 per escalated refund",
+          "Subscription — ₹99/month family plan for refund tracking",
+          "White-label — refund-assist widget for consumer-rights brands & fintechs",
+          "Data reports — quarterly dark-pattern report licensed to journalists/regulators"
+        ],
+        "validation": [
+          "Post 5 real refund-complaint workflows on X/Reddit and count DM requests for help",
+          "Manually run 20 complaints end-to-end; track recovery rate and hours saved",
+          "Ask 10 users who complained publicly on X/Play Store what they would pay"
+        ]
+      },
+      "personas": [
+        "student",
+        "professional",
+        "founder",
+        "anyone"
+      ],
+      "skills": [
+        "code",
+        "ai",
+        "ops",
+        "growth"
+      ],
+      "tags": [
+        "Quick commerce",
+        "Refunds",
+        "Consumer rights",
+        "WhatsApp bot"
+      ],
+      "professions": [
+        "Working professionals",
+        "Students",
+        "Families",
+        "Small D2C brands"
+      ],
+      "interests": [
+        "consumer-apps",
+        "refunds",
+        "quick-commerce",
+        "ai"
+      ],
+      "searchTerms": [
+        "zepto refund",
+        "blinkit expired product",
+        "swiggy refund not received",
+        "zomato missing item",
+        "promo code refund"
+      ],
+      "quote": {
+        "text": "Terrible experience with Zepto. I ordered a branded Cosco racket, but they delivered a cheap local brand instead. When I reached out to customer support, they promised a return pickup within 30 minutes.…",
+        "source": "Zepto",
+        "meta": "1★ · Dec 2026"
+      }
+    },
+    {
+      "id": "cab-fare-cancellation-roulette",
+      "title": "Cab fare roulette: fake cancellations, cash demands and ghost support",
+      "pitch": "Ola and Rapido drivers quote one fare in the app and demand another in person — or cancel late at night and leave riders stranded while support ghosts them. Riders even pay cancellation fees for rides that never arrive.",
+      "sourceType": "online",
+      "category": "Consumer apps & refunds",
+      "scope": "India (metros & Tier-1)",
+      "difficulty": "Medium",
+      "buildTime": "3–4 weeks",
+      "heat": "hot",
+      "statLine": "75 one-star reviews across 200 Ola & Rapido reviews sampled",
+      "evidenceCount": 200,
+      "stats": [
+        {
+          "value": "58%",
+          "label": "of Ola's 100 newest Play reviews are 1★"
+        },
+        {
+          "value": "2.58★",
+          "label": "Ola's average across its 100 newest reviews"
+        },
+        {
+          "value": "17%",
+          "label": "of Rapido's 100 newest reviews are 1★"
+        },
+        {
+          "value": "6–8 cabs",
+          "label": "cancelled in a row on one family at a railway station at 10:30 PM, per a Rapido review"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Ola Cabs",
+          "quote": "Writing Extremely Disappointing Experience with Ola Cabs in Mysuru The fares displayed by Ola at the time of booking are completely different from the amounts demanded by the drivers. Almost every driver asks for nearly double the quoted fare, giving various excuses such as having to return without a passenger, paying commission to Ola, and other reasons.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.olacabs.customer&reviewId=1e8184f3-872f-4d2b-940a-6a911db7bd83",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Ola Cabs",
+          "quote": "worst customer care service waited for cab for more than 15 minutes, called driver but his phone is switched off there i canceled it and was charged woth cancellation fees better to use other cab apps instead of ola",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.olacabs.customer&reviewId=0f3c4579-7ce6-4455-8cbb-65535fca520f",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Ola Cabs",
+          "quote": "I had an extremely poor experience with Ola. On multiple occasions, drivers accepted my booking but then never responded to calls or chats, and did not arrive for pickup. I booked during an emergency situation. If a driver is not willing to complete the trip, they should not accept the request in the first place.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.olacabs.customer&reviewId=be65be4f-c48b-4d53-84fd-f7f42996c031",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Ola Cabs",
+          "quote": "the customer service is absolute trash the complaint gets generated and a number is given they take our email id \"to update\" then nothing happens no further updates about the complaint ,they just ghost you.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.olacabs.customer&reviewId=2ec43556-9ec0-4969-acc6-3ebffb42c8d6",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Rapido",
+          "quote": "very worst app i had ever seen....I booked 7 seater in Howrah railway station to Baruipur puraton bazar and they accept it...then they canceled in the very last moment of arrival...simultaneity 6-8 people did this to us and also hold us on the platform 10:30pm to 12pm so we booked yatri sathi which is far better than this app...my worst experience ever!",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.rapido.passenger&reviewId=c8625d81-7997-42dc-91ee-196f454b478f",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Rapido",
+          "quote": "Trying to hail an auto for 50 rupees is an absolute nightmare—it’s like all hell breaks loose—but the moment I book one for 100 rupees, everything suddenly goes perfectly fine. Why is it such a living hell just to get an auto for 50 rupees?",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.rapido.passenger&reviewId=cd87eeb8-cc2e-462f-a078-07d53d013895",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Rapido",
+          "quote": "3 day ago I was book a parcel but captain didn't deleverd my parcel either he is gone his home and threating me that first make an online payment of rupees 2000 then he give me my parcel then I go to his nearest police station then I get my parcel and I also paid the fair of rupees 152 and got my parcel from police station.I waste my time and money for no re…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.rapido.passenger&reviewId=27e1c0d7-d343-4583-b29b-434662bc23a4",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "7 of 200 Play Store reviews mined (Dec 2026)",
+      "whoSuffers": [
+        "Late-night commuters, especially women",
+        "Daily wage workers and students dependent on autos/bikes",
+        "Airport and railway passengers on tight schedules",
+        "Riders charged cancellation fees for driver-side failures"
+      ],
+      "whyNow": "Ola's app rating has slid to 2.58★ territory while Rapido's honeymoon phase is ending with safety and cancellation complaints. Aggregators keep adding fare types (postpaid, passes) but support remains bot-first — leaving rider trust up for grabs.",
+      "problem": "Ride-hailing apps show an upfront fare, then drivers demand extra cash (return fare, commission, 'AC charges') or cancel at the last moment; when riders complain there is no human, no fare lock, and cancellation fees are auto-charged. Some riders report unverified drivers and parcels held hostage for extra money.",
+      "gap": "No neutral fare receipt + grievance layer records what the app quoted vs what was demanded, auto-generates a cancellation-fee dispute, warns riders about cancellation-prone routes/times, and gives daily commuters a fixed-fare regular-driver alternative.",
+      "build": {
+        "what": "FareLock: records the booking screen, verifies the vehicle number at pickup, and if the driver demands extra cash or cancels, one-tap files a dispute for the cancellation fee and posts an anonymised route report. Add a regular-driver 'monthly pass' mini-app for daily commuters.",
+        "features": [
+          "One-tap 'driver asked extra cash' evidence logger (trip ID, quoted fare, demanded amount)",
+          "Auto-draft complaint to Ola/Rapido support + consumer forum template",
+          "SOS + live share at pickup; vehicle-number mismatch alert",
+          "Community cancellation heat-map by route and time",
+          "Monthly commute passes with vetted drivers at fixed fares (optional B2B)"
+        ],
+        "stack": [
+          "PWA / native wrapper",
+          "WhatsApp escalation",
+          "Mapbox/Google Maps",
+          "Firebase + LLM templates",
+          "Razorpay UPI autopay"
+        ],
+        "monetization": [
+          "Success fee — ₹49 per dispute pack when the cancellation fee is refunded",
+          "Commute pass take rate — 10–15% on monthly fixed-fare passes",
+          "B2B — night-shift transport safety dashboard for companies",
+          "Insurance partnerships — ride-safety cover"
+        ],
+        "validation": [
+          "Manually file 10 cancellation-fee disputes and measure success rate",
+          "Run a WhatsApp group of 30 night-shift workers for 2 weeks to test the fare logger",
+          "Interview 5 Rapido/Ola drivers about what would make them accept fixed-fare monthly trips"
+        ]
+      },
+      "personas": [
+        "student",
+        "professional",
+        "founder",
+        "anyone"
+      ],
+      "skills": [
+        "code",
+        "ai",
+        "ops",
+        "growth"
+      ],
+      "tags": [
+        "Ride-hailing",
+        "Fare disputes",
+        "Safety",
+        "Consumer rights"
+      ],
+      "professions": [
+        "Commuting professionals",
+        "Students",
+        "Night-shift workers",
+        "Women riders"
+      ],
+      "interests": [
+        "ride-hailing",
+        "consumer-apps",
+        "safety",
+        "grievance"
+      ],
+      "searchTerms": [
+        "ola extra fare",
+        "rapido driver refused",
+        "ola cancellation fee refund",
+        "ola postpaid problem"
+      ],
+      "quote": {
+        "text": "Writing Extremely Disappointing Experience with Ola Cabs in Mysuru The fares displayed by Ola at the time of booking are completely different from the amounts demanded by the drivers. Almost every driver asks for nearly double the quoted fare, giving various excuses such as having to return without a passenger, paying commission to Ola, and other reasons.…",
+        "source": "Ola Cabs",
+        "meta": "1★ · Dec 2026"
+      }
+    },
+    {
+      "id": "irctc-tatkal-race",
+      "title": "Tatkal is a lottery rigged for agents — and honest passengers lose every morning",
+      "pitch": "At 10:00 and 11:00 AM, IRCTC's servers freeze with 'high load' while agents and scripts grab Tatkal seats. Normal passengers refresh for 30 minutes — and some lose money after failed payments.",
+      "sourceType": "online",
+      "category": "Travel & tickets",
+      "scope": "India (all-India rail)",
+      "difficulty": "Easy",
+      "buildTime": "2–3 weeks",
+      "heat": "hot",
+      "statLine": "37 of 100 newest IRCTC reviews are 1★ — almost all about Tatkal",
+      "evidenceCount": 100,
+      "stats": [
+        {
+          "value": "37%",
+          "label": "of IRCTC's 100 newest Play reviews are 1★"
+        },
+        {
+          "value": "3.30★",
+          "label": "average across the 100 newest IRCTC reviews (Dec 2026)"
+        },
+        {
+          "value": "10:00 AM",
+          "label": "'Heavy Load', freezes and logouts reported daily at Tatkal time"
+        },
+        {
+          "value": "10 days",
+          "label": "one reviewer's losing streak trying to book a Tatkal ticket"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "IRCTC Rail Connect",
+          "quote": "edit: tatkal booking for vande bharat is next to impossible. the server can't even handle little bit of traffic and mostly tatkal tickets are hoarded by agents with the help of irctc. horrible experience lately",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=bf0ad047-c14c-4c93-8b81-beead5620fc0",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "IRCTC Rail Connect",
+          "quote": "The App as well as The so called IRCTC server sucks. Exactly when tatkal booking time comes the server goes into maintenance may be to serve for t there agents privately. It only helps in advance booking. When it says tickets are available and after successfully paid it says server not available and don't know where the amount is.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=295e34ae-2fdb-4504-9c88-81ae18116c52",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "IRCTC Rail Connect",
+          "quote": "1 Star – Very Poor Service. IRCTC's website is extremely unreliable during Tatkal booking. Repeated \"Heavy Load\" errors, slow loading and server failures waste passengers' valuable time. By the time the website responds, tickets are already unavailable. Please improve your server infrastructure. Very disappointing experience!",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=dba69259-81d1-4684-a0d6-36c246a6c0d8",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "IRCTC Rail Connect",
+          "quote": "still very bad experience. whenever I try to buy tatkal tickets the app freezes or says high load. What the heck. You should have enough capacity to handle takal bookings if you want to run the monetary side of Railways. Very sloppy in execution.",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=31b57f12-d87f-4111-8e78-ab513498c74d",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "IRCTC Rail Connect",
+          "quote": "Stop fooling the people. This application is meant only for agencies and not for the general public. If the government cannot even provide a single ticket to an ordinary citizen, then it has no right to remain in power.\" (-1000000000)",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&reviewId=96c7e5bc-183a-4793-95ac-29037acde040",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "5 of 100 Play Store reviews mined (Dec 2026)",
+      "whoSuffers": [
+        "Migrant workers and families travelling home for festivals",
+        "Students returning from college",
+        "Patients and attendants needing last-minute travel",
+        "Small-business owners on day trips"
+      ],
+      "whyNow": "Tatkal demand spikes every festival season while IRCTC keeps adding convenience fees and its server still crashes at peak minutes. Reviews openly allege agents corner inventory with scripts — yet there is no fair, transparent preparation tool for individuals.",
+      "problem": "Tatkal booking is a fixed-time, high-contention race. Ordinary users face OTP delays, repeated logouts, 'heavy load' errors and payment failures on one overloaded portal, while organised agents with scripts and multiple identities corner inventory. There is no way for a normal traveller to pre-fill every detail, systematically try alternate stations/classes, or know whether a 'failed' payment will be refunded.",
+      "gap": "A legal 'Tatkal coach' that removes every second of human latency before 10:00 AM — master passenger data, availability intel, alternate trains/boards, exact time-synced reminders, and an instant fallback plan (split tickets, cancellation queue, bus/flight compare). The gap is preparation and decision speed, not another booking bot.",
+      "build": {
+        "what": "Tatkal War Room: save passenger profiles and travel plans once; at 09:58 it walks you to the booking page with every detail ready, shows a live alternate plan (next trains, split tickets, boarding-station swaps) and tracks refunds for failed payments.",
+        "features": [
+          "Pre-filled passenger & journey master copied to clipboard (no credential storage)",
+          "Tatkal countdown + checklist that opens the booking flow at the right moment",
+          "Alternate-train, alternate-class and split-ticket plan generator",
+          "Failed-payment refund tracker with complaint templates",
+          "Community win/loss log showing which trains and classes are actually gettable"
+        ],
+        "stack": [
+          "PWA",
+          "Firebase",
+          "Serverless cron for alerts",
+          "Rail data APIs",
+          "WhatsApp notifications"
+        ],
+        "monetization": [
+          "Freemium — free core, ₹49/month Tatkal Pro for unlimited plans & alerts",
+          "Per-plan fee — ₹29 per festival travel plan",
+          "Affiliates — hotels, buses and cabs for fallback journeys",
+          "B2B — white-label for travel agencies"
+        ],
+        "validation": [
+          "Run a free WhatsApp 'Tatkal plan' service for 50 users across two booking windows and measure engagement",
+          "Survey 30 rail travellers on what they'd pay for a prep tool",
+          "Check IRCTC API/ToS limits with a lawyer or forum before shipping any auto-fill"
+        ]
+      },
+      "personas": [
+        "student",
+        "jobseeker",
+        "professional",
+        "freelancer"
+      ],
+      "skills": [
+        "code",
+        "ops",
+        "content",
+        "growth"
+      ],
+      "tags": [
+        "IRCTC",
+        "Tatkal",
+        "Travel",
+        "Railway"
+      ],
+      "professions": [
+        "Migrant workers",
+        "Students",
+        "Families",
+        "Small-business owners"
+      ],
+      "interests": [
+        "travel",
+        "railways",
+        "ticketing",
+        "consumer-apps"
+      ],
+      "searchTerms": [
+        "irctc tatkal",
+        "tatkal booking failed",
+        "irctc server down",
+        "tatkal agent",
+        "irctc refund failed payment"
+      ],
+      "quote": {
+        "text": "edit: tatkal booking for vande bharat is next to impossible. the server can't even handle little bit of traffic and mostly tatkal tickets are hoarded by agents with the help of irctc. horrible experience lately",
+        "source": "IRCTC Rail Connect",
+        "meta": "1★ · Dec 2026"
+      }
+    },
+    {
+      "id": "healthcare-appointment-ghosting",
+      "title": "Booked a doctor, met an empty clinic: healthcare appointment ghosting",
+      "pitch": "Patients book Practo appointments and arrive to find the doctor unavailable, the address wrong, or money deducted three times with no refund. Chat support doesn't respond and a clinic visit becomes a wasted day.",
+      "sourceType": "online",
+      "category": "Health & care",
+      "scope": "India (metros & Tier-1)",
+      "difficulty": "Medium",
+      "buildTime": "3–4 weeks",
+      "heat": "rising",
+      "statLine": "51 of 100 newest Practo reviews are 1★",
+      "evidenceCount": 100,
+      "stats": [
+        {
+          "value": "51%",
+          "label": "of Practo's 100 newest Play reviews are 1★"
+        },
+        {
+          "value": "2.78★",
+          "label": "Practo's average across its 100 newest reviews"
+        },
+        {
+          "value": "3×",
+          "label": "money deducted in one review with no consultation ever happening"
+        },
+        {
+          "value": "4 of 4",
+          "label": "appointments had some issue, per one reviewer's streak"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Practo",
+          "quote": "chat support is wastage of time and does not respond. I booked in person consultation and went to clinic and found that doctor was not available at clinic at all. When tried to discuss issue with practo chat support, they didn't respond on time and they didn't call me as well. So customer care team is not responsive.",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=b75fa083-cd17-42f8-bbae-f3a682e5070f",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Practo",
+          "quote": "booked 4 appointments so far. All came with some issues or the other- incorrect map, wrong address, different Dr, no value for patient time, payment issues... would have given 1 star but added another cz atleast Practo refunded the payment upon complaint.. such a disappointment every single time. pathetic App and the team behind its business model",
+          "meta": "1★ · Nov 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=28c16d6f-ac7a-4b13-9654-fff79b237e5c",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Practo",
+          "quote": "Thyrocare and Practo are a match made in hell. I am booking tests a full day in advance and when it is time for pickup I see that my order has not been confirmed. When people's lives depend on this service for timely test results and the service can't even confirm an appointment in due time then what is the point of this idiotic service.…",
+          "meta": "1★ · Nov 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=66c507ad-9ad8-490f-b3b5-a06ec6845e2e",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Practo",
+          "quote": "\"Very disappointed with the service. My money was deducted three times, yet my doctor consultation never happened. The support team has not resolved my issue, and there is no proper response regarding my refund. Please look into this urgently and refund my deducted amount.\"",
+          "meta": "1★ · Nov 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=5e542e2e-97fe-40cf-bdf7-2723163b6b8e",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Practo",
+          "quote": "worst.. many place service is not available. if I call customer care executive they telling to go another location.. if health checkup they wil come and collect sample our door step . but they are telling to go another location and visit and take service like that. my suggestion is do not take any service from this app",
+          "meta": "1★ · Nov 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=33f7f4bd-e8c4-42f3-b3eb-2e1467102652",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "5 of 100 Play Store reviews mined (Nov–Dec 2026)",
+      "whoSuffers": [
+        "Patients travelling across cities for specialists",
+        "Parents managing children's doctor visits",
+        "Elderly patients relying on clinic addresses",
+        "Diagnostic test patients awaiting home collection"
+      ],
+      "whyNow": "Online doctor discovery moved to apps, but clinic timings, doctor availability and test-collection slots still run on phone calls and WhatsApp. AI voice agents are now cheap enough to confirm appointments in real time — and patients are angry enough to switch.",
+      "problem": "Aggregators list doctors and labs but don't own the last mile: whether the doctor is actually sitting in the clinic, whether the test-collection slot is confirmed, whether a refund has been initiated. When things go wrong, support is a chatbot on the same app that failed.",
+      "gap": "A neutral appointment verification and recovery layer: automated confirmation calls to the clinic 2 hours before the visit, live status on the patient's WhatsApp, and an instant refund/rebook flow if the clinic is closed. Clinics also lose money on no-shows — they will co-operate.",
+      "build": {
+        "what": "Appointment Guard: an AI appointment-confirmer for patients and clinics — WhatsApp reminders, voice-call confirmation to the clinic, live queue status, and auto-refund complaint drafts to Practo or the lab when a confirmed booking fails.",
+        "features": [
+          "Upload booking screenshot → auto-confirm by phone/WhatsApp with the clinic",
+          "Reminder with clinic location, doctor's actual timings and an 'is doctor available?' check",
+          "No-show recovery: one-tap refund request + rebooking with nearby verified slots",
+          "Patient record vault: prescriptions, reports and receipts in one timeline",
+          "Clinic-side dashboard to confirm or reschedule appointments in one tap"
+        ],
+        "stack": [
+          "WhatsApp Business API",
+          "AI voice agent (Twilio/Exotel + LLM)",
+          "Firebase",
+          "Practo/lab booking links",
+          "Razorpay"
+        ],
+        "monetization": [
+          "Per verified appointment — ₹29–49 patient-side",
+          "Clinic SaaS — ₹999/month to cut no-shows",
+          "Diagnostics referral commission",
+          "Corporate health-plan bundles"
+        ],
+        "validation": [
+          "Call 20 Mumbai clinics listed on Practo to see if they'd pay for a confirmation agent",
+          "Run a WhatsApp concierge for 15 patients and track no-shows avoided",
+          "Count how many Practo listings still have wrong numbers or timings"
+        ]
+      },
+      "personas": [
+        "anyone",
+        "student",
+        "professional",
+        "founder"
+      ],
+      "skills": [
+        "ops",
+        "ai",
+        "code",
+        "growth"
+      ],
+      "tags": [
+        "Healthcare",
+        "Appointments",
+        "Practo",
+        "Voice AI"
+      ],
+      "professions": [
+        "Patients",
+        "Working professionals",
+        "Parents",
+        "Senior citizens"
+      ],
+      "interests": [
+        "health",
+        "appointments",
+        "ai",
+        "consumer-apps"
+      ],
+      "searchTerms": [
+        "practo appointment doctor not available",
+        "practo refund",
+        "doctor not available clinic",
+        "practo lab test pickup"
+      ],
+      "quote": {
+        "text": "chat support is wastage of time and does not respond. I booked in person consultation and went to clinic and found that doctor was not available at clinic at all. When tried to discuss issue with practo chat support, they didn't respond on time and they didn't call me as well. So customer care team is not responsive.",
+        "source": "Practo",
+        "meta": "1★ · Dec 2026"
+      }
+    },
+    {
+      "id": "prepaid-hotel-refund-trap",
+      "title": "Prepaid hotels that vanish and refunds stuck behind bots",
+      "pitch": "MakeMyTrip confirms a prepaid hotel booking, then the hotel is closed, overbooked or denies check-in. Refunds take weeks, customer care drops calls, and the AI bot just repeats old dates.",
+      "sourceType": "online",
+      "category": "Travel & tickets",
+      "scope": "India (domestic travel)",
+      "difficulty": "Medium",
+      "buildTime": "3–4 weeks",
+      "heat": "rising",
+      "statLine": "52 of 100 newest MakeMyTrip reviews are 1★",
+      "evidenceCount": 100,
+      "stats": [
+        {
+          "value": "52%",
+          "label": "of MakeMyTrip's 100 newest Play reviews are 1★"
+        },
+        {
+          "value": "2.70★",
+          "label": "average across the 100 newest MakeMyTrip reviews"
+        },
+        {
+          "value": "2 hrs",
+          "label": "wasted at a closed Haridwar hotel that had a 'confirmed' booking"
+        },
+        {
+          "value": "3 tickets",
+          "label": "also left stranded at pickup in another review"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "MakeMyTrip",
+          "quote": "Terrible and scam app and worst Customer service providers. We booked a hotel in Ayodhya and paid in advance, got booking confirmation but later the day when we were suppose to arrive they cancelled our booking without informing us and hotel denied check in.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=f13920e1-a8aa-409a-9e12-f832bd1a53a6",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "MakeMyTrip",
+          "quote": "very very bad experience. as I booked through this app for Haridwar based hotel SHIV IN for 1 night paying 850/- through this app. and I got confirmation that your booking is successful, but when we reached there in evening about 6 p.m. Hotel was closed then I contact the owner and they only waste my time for 2 hrs. Then we decide to stay in another hotel.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=e22f9b5c-9ed1-4c94-9636-00064804b7ff",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "MakeMyTrip",
+          "quote": "STAY AWAY ! ONE OF THE WORST BOOKING WEBISYE SCAMS EVER MakeMyTrip takes your money instantly but makes getting refunds an absolute nightmare. multiple pending refunds, endless delays fake promises and silly AI CUSTOMER SERVICE that keeps give you dates of the reunds without solving the problem. im still chasing my money, absolutely disgraceful.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=4cfefd17-f4f0-4833-b03a-3bf4f3fbe31f",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "MakeMyTrip",
+          "quote": "Disgusting behaviour from both travel staff and make my trip agents, customer service is an absolute scam and call goes straight to Myra who acts exactly like her name, The AI bot wouldn't take the call to an agent and she repeats the same thing again and again . I took 3 tickets worth 5000 rs. we arrived at the pickup one hour early!…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=0db7956f-c49c-41e3-9c87-16afe07cc094",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "MakeMyTrip",
+          "quote": "I've tried calling back your toll free number several times with with regard to the waiving/refund of platform fee as advised/promised by your team, after receiving my refund from the airline ticket that was booked one way accidentally, but it is just too strange that the call keeps dropping off now after selecting the option of \"Talk to our Specialist\".…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.makemytrip&reviewId=5d9348f9-119d-4397-ac18-4f5c84127dbf",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "5 of 100 Play Store reviews mined (Dec 2026)",
+      "whoSuffers": [
+        "Pilgrims and families on budget trips to Ayodhya, Haridwar, Shirdi",
+        "Travellers with non-refundable prepaid bookings",
+        "First-time flyers chasing refunds of platform fees",
+        "Small travel agents"
+      ],
+      "whyNow": "Domestic travel is booming and prepaid OTA bookings dominate, yet OTA support has been cut to AI bots. A single bad check-in at a religious-tourism destination can cost a family an entire trip — and platforms face growing consumer-court heat.",
+      "problem": "OTAs collect money instantly and issue a 'confirmation', but don't verify the property actually accepts the guest. Refund flows are opaque, platform fees are hard to claim back, and AI support stalls by quoting new dates.",
+      "gap": "A pre-check-in verification and refund recovery service: automated call to the hotel 24–48 hours before arrival, a rebooking guarantee if denied, and a structured refund evidence pack (confirmation, denial proof, calls, amounts) sent to the OTA grievance officer, bank chargeback and consumer forum.",
+      "build": {
+        "what": "'CheckIn Guarantee' — trip protection that verifies your hotel a day before arrival, auto-rebooks you nearby at the OTA's cost if denied, and runs refund escalation on autopilot with a shareable evidence pack.",
+        "features": [
+          "Forward booking confirmation → we call/WhatsApp the hotel to confirm check-in",
+          "Risk score for each property from recent denial reports",
+          "Instant nearby rebooking + complaint pack if denial happens",
+          "Refund deadline tracker with automated escalation to OTA grievance officer / chargeback / consumer forum",
+          "Trip journal of all evidence for consumer court"
+        ],
+        "stack": [
+          "WhatsApp + AI voice calls",
+          "Supabase/Firebase",
+          "Razorpay",
+          "Maps & hotel APIs",
+          "PDF evidence generator"
+        ],
+        "monetization": [
+          "Per protected booking — ₹99–199",
+          "Rebooking commission — 10–15%",
+          "Success fee on recovered refunds",
+          "Affiliate with hotels and homestays"
+        ],
+        "validation": [
+          "Manually verify 100 OTA hotel bookings across 3 cities and count denials",
+          "Offer free protection to 20 travellers in a pilgrimage group and measure conversion",
+          "Ask 10 public reviewers if they'd pay ₹149 upfront for a check-in guarantee"
+        ]
+      },
+      "personas": [
+        "anyone",
+        "professional",
+        "founder",
+        "student"
+      ],
+      "skills": [
+        "ops",
+        "ai",
+        "code",
+        "growth"
+      ],
+      "tags": [
+        "Travel",
+        "Hotels",
+        "Refunds",
+        "MakeMyTrip"
+      ],
+      "professions": [
+        "Families",
+        "Pilgrims",
+        "Travellers",
+        "Working professionals"
+      ],
+      "interests": [
+        "travel",
+        "refunds",
+        "consumer-apps",
+        "ai"
+      ],
+      "searchTerms": [
+        "makemytrip hotel booking cancelled",
+        "makemytrip refund not received",
+        "makemytrip hotel closed",
+        "booking denied hotel"
+      ],
+      "quote": {
+        "text": "Terrible and scam app and worst Customer service providers. We booked a hotel in Ayodhya and paid in advance, got booking confirmation but later the day when we were suppose to arrive they cancelled our booking without informing us and hotel denied check in.…",
+        "source": "MakeMyTrip",
+        "meta": "1★ · Dec 2026"
+      }
+    },
+    {
+      "id": "pg-deposit-fraud",
+      "title": "PG hunting is a trap: fake photos, stolen deposits and forced 5★ reviews",
+      "pitch": "Students and young workers booking a PG arrive to find a different room than the photos, are pushed to pay advances before visiting, and lose their deposit on exit. The same PG that forces 5★ reviews sits at 4.7★ on Google.",
+      "sourceType": "offline",
+      "category": "Housing & societies",
+      "scope": "Mumbai (also Pune, Bengaluru)",
+      "difficulty": "Medium",
+      "buildTime": "4–6 weeks",
+      "heat": "hot",
+      "statLine": "18 of 26 low-ranked PG reviews in Mumbai were 1–2★",
+      "evidenceCount": 26,
+      "stats": [
+        {
+          "value": "4.7★",
+          "label": "Google rating of Lucky Beds PG (218 reviews) — even as its lowest-ranked reviews allege deposit fraud and fake photos"
+        },
+        {
+          "value": "18 / 26",
+          "label": "low-ranked PG reviews we pulled for 3 Mumbai PGs were 1–2★"
+        },
+        {
+          "value": "5★",
+          "label": "reviews staff demanded from guests 'in front of them'"
+        },
+        {
+          "value": "₹0",
+          "label": "returned when one reviewer paid an advance without seeing the room"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Lucky Beds PG and Hostel",
+          "quote": "WARNING: Girls, please stay away from this PG! My experience here was extremely disturbing and unsafe. The location, photos and even the name shown online were completely different from the actual property. The people managing it were misleading and dishonest. The biggest concern was safety and privacy.…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21aR1pqaHRRemxLUVRrdFNuRlRkMnROU3pSelNFRRAB!2m1!1s0x0:0xca60b0f55bc67ffe!3m1!1s2@1:CAIQACodChtycF9oOmZGZjhtQzlKQTktSnFTd2tNSzRzSEE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Lucky Beds PG and Hostel",
+          "quote": "One of the worst PG experiences in Chandivali, Mumbai. If you want to risk losing your deposit, you can choose their Dormitory Lucky PG and Orchid Apartment in B and D block. * False promises: The owner and broker, Alam, use sweet words while collecting the deposit, promising to resolve any issues.…",
+          "meta": "1★ · Nov 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21veGNFSnpSSGRrVkdkVlNIQXpTM1JTUTNSaExVRRAB!2m1!1s0x0:0xca60b0f55bc67ffe!3m1!1s2@1:CAIQACodChtycF9oOmoxcEJzRHdkVGdVSHAzS3RSQ3RhLUE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Lucky Beds PG and Hostel",
+          "quote": "Worst expreince ever . The staff insisted on giving a 5-star review in front of them, which felt forced and uncomfortable. There was no proper bed allotment system—my bed was given to someone else as soon as I stepped out. The room conditions were also poor. There was no AC or fan, making it extremely suffocating.…",
+          "meta": "1★ · Apr 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsWFNGUmhjbWhVVjJKQlNrMDRZbkZyY0c0elYxRRAB!2m1!1s0x0:0xca60b0f55bc67ffe!3m1!1s2@1:CAIQACodChtycF9oOklXSFRhcmhUV2JBSk04YnFrcG4zV1E%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Lucky Beds PG and Hostel",
+          "quote": "It is not the place as Google map is showing. If you are taking ladies with you, please find something else other than this. I paid advance money and it was also not returned. Don't pay advance if they ask just go there directly and if you are fine with the room then pay If you are coming as a tour, try to book hotel in Bombay s…",
+          "meta": "1★ · Dec 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOSGJIZE1URXN3Ykdkd2NWaEtXSGd5VmxaM2RIYxAB!2m1!1s0x0:0xca60b0f55bc67ffe!3m1!1s2@1:CAIQACodChtycF9oOjNHbHdMTEswbGdwcVhKWHgyVlZ3dHc%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "SS PG house",
+          "quote": "Cannot understand people giving 5 star..very pathetic place,while booking the guy name Abbas will treat you very nicely,but at the time of leaving he will scammed you in your deposit amount, reluctant to pay back...plz think b4 booking,you can get nice places in same amount at Belapur or Kharghar...also electricity bill is not s…",
+          "meta": "1★ · Aug 2025",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25NdGRsWkJlRGh1T0hOeU9FTkVhRlZOTlhSWU4zYxAB!2m1!1s0x0:0x80d3940eae7e35cb!3m1!1s2@1:CAIQACodChtycF9oOnMtdlZBeDhuOHNyOENEaFVNNXRYN3c%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "SS PG house",
+          "quote": "Asking for booking money only for visiting which does not sound reasonable",
+          "meta": "1★ · Aug 2023",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURwc291R0dREAE!2m1!1s0x0:0x80d3940eae7e35cb!3m1!1s2@1:CIHM0ogKEICAgIDpsouGGQ%7C%7C?hl=en-US",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "Lowest-ranked Google Maps reviews for 3 PG/hostels in Mumbai",
+      "evidenceNote": "Lowest-ranked Google Maps reviews for 3 Mumbai PG/hostels (Maps API, Dec 2026). Quotes are real user posts, lightly trimmed. Click any link to verify.",
+      "whoSuffers": [
+        "Students moving to Mumbai, Pune or Bengaluru for college or first jobs",
+        "Women looking for safe PG accommodation",
+        "Parents paying deposits from another city",
+        "Fresh graduates taking up internships"
+      ],
+      "whyNow": "India's student-migration and IT-hub churn keeps PG demand high, and Google Maps ratings are gamed with forced 5★ reviews. PG aggregators remain classifieds with zero verification of who holds the deposit.",
+      "problem": "PG discovery runs on Google Maps, brokers and WhatsApp. Photos are stale or fake, owners demand booking money before a visit, deposits vanish at exit, and trust badges (Google stars) are inflated by reviews collected coercively at check-in. A student in a new city has no way to verify a room before paying.",
+      "gap": "A deposit-safe PG marketplace built on verified video walkthroughs, tenant-protected deposits (released only after move-in), standard rent agreements, and 'verified stay' reviews collected only from tenants who actually lived there. Nobody owns the trust layer for PG deposits.",
+      "build": {
+        "what": "PGVerify: verified PG listings with geo-tagged video tours and escrow-held deposits, plus a deposit-receipt agreement generator and an exit checklist that makes deductions transparent.",
+        "features": [
+          "Geo-tagged video walkthrough checked by a local verifier",
+          "Deposit held in escrow / paid per-month until move-in is confirmed",
+          "Standard 11-month rent agreement & inventory checklist (e-sign)",
+          "Reviews only from verified tenants after exit",
+          "Dispute pack with photos and agreement if the owner refuses the deposit"
+        ],
+        "stack": [
+          "Next.js PWA",
+          "Razorpay escrow / Cashfree",
+          "WhatsApp",
+          "Firebase",
+          "Local verifier ops network"
+        ],
+        "monetization": [
+          "Deposit protection fee — 10–15% or ₹299 per booking",
+          "Featured listings for verified PG owners",
+          "Rental agreement + e-stamp services",
+          "Partnerships with colleges and edtech relocation"
+        ],
+        "validation": [
+          "Do 20 in-person PG audits in Andheri/Kharghar and post video tours",
+          "List on student WhatsApp groups and measure deposit-safe bookings",
+          "Talk to 5 PG owners to check if they'll accept escrow or a verified badge"
+        ]
+      },
+      "personas": [
+        "student",
+        "jobseeker",
+        "professional",
+        "founder",
+        "anyone"
+      ],
+      "skills": [
+        "ops",
+        "growth",
+        "code",
+        "content"
+      ],
+      "tags": [
+        "PG",
+        "Hostel",
+        "Deposit fraud",
+        "Verification"
+      ],
+      "professions": [
+        "Students",
+        "Fresh graduates",
+        "Young professionals",
+        "Parents"
+      ],
+      "interests": [
+        "housing",
+        "pg",
+        "deposits",
+        "local-services"
+      ],
+      "searchTerms": [
+        "pg deposit not refunded",
+        "pg fraud mumbai",
+        "pg fake photos",
+        "pg advance not returned"
+      ],
+      "quote": {
+        "text": "WARNING: Girls, please stay away from this PG! My experience here was extremely disturbing and unsafe. The location, photos and even the name shown online were completely different from the actual property. The people managing it were misleading and dishonest. The biggest concern was safety and privacy.…",
+        "source": "Lucky Beds PG and Hostel",
+        "meta": "1★ · Dec 2026"
+      }
+    },
+    {
+      "id": "car-repair-overcharging",
+      "title": "Mechanic roulette: a ₹1,200 sensor billed at ₹5,200 — plus challans on your car",
+      "pitch": "Car and bike owners walk into a garage with a verbal quote and leave with a bill 3× higher, parts 'replaced' without proof, or challans the garage racked up on their vehicle. There's no price benchmark, no photo proof, no accountability.",
+      "sourceType": "offline",
+      "category": "Local services",
+      "scope": "Mumbai (and every Indian city)",
+      "difficulty": "Medium",
+      "buildTime": "3–5 weeks",
+      "heat": "rising",
+      "statLine": "14 of 24 low-ranked garage reviews we pulled were 1★",
+      "evidenceCount": 24,
+      "stats": [
+        {
+          "value": "₹5,200",
+          "label": "billed for a front brake sensor whose market price is ₹1,200–1,500"
+        },
+        {
+          "value": "₹8,000",
+          "label": "challans traced back to a car left with a garage"
+        },
+        {
+          "value": "₹10,000",
+          "label": "final bill for a service where the owner supplied oil and filters"
+        },
+        {
+          "value": "14 / 24",
+          "label": "low-ranked reviews across 2 Mumbai garages were 1★"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Sahara Motors",
+          "quote": "I Gave My BMW 320D For Service He Changed 1 Front Brake Sensor From his end ( Market Price 1200-1500 INR - Sahara Price 5200 INR ) ( Rest Other Item oil, and all Filter i Provided ) Car Delivered After 30 hours Labour Scanning Washing Total Cost Me : 10,000 INR ( If it is Worth Please Visit )",
+          "meta": "1★ · Sept 2021",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2N3JTMjJnRRAB!2m1!1s0x0:0x9d54bafa5b4a96c7!3m1!1s2@1:CIHM0ogKEICAgIC67rS22gE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Sahara Motors",
+          "quote": "August 2023 Update: Just found out that my car has Rs. 8,000 total challans on it! Turns out that this was from the time that the car was with Sahara motors! Initial review: I was looking for a garage for my E60 BMW 530d and found Sahara motors garage on the net.…",
+          "meta": "1★ · Sept 2023",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUN4XzYtTmF3EAE!2m1!1s0x0:0x9d54bafa5b4a96c7!3m1!1s2@1:CIHM0ogKEICAgICx_6-Naw%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Sahara Motors",
+          "quote": "Please don't go here, unless you want to spend more than what he quotes. Took my BMW there recently, it had problems with shock absorbers. He quoted a certain price. The next day, he diagnoses some other problem and then quotes an even more obscene price. Don't go here unless you want a hole in your wallet.",
+          "meta": "1★ · Aug 2022",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR1NlotR05REAE!2m1!1s0x0:0x9d54bafa5b4a96c7!3m1!1s2@1:CIHM0ogKEICAgIDu6Z-GNQ%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Matoshree Garage",
+          "quote": "Failed to Provide solution and diagnosed exact issue. He insisted to change parts which were not required to change. Charges are way high than other Garages.",
+          "meta": "1★ · Dec 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WdVNrOTNOVWxIVGs5V09VeFdVM1V3T0drM1VXYxAB!2m1!1s0x0:0x4df40036cfe8c484!3m1!1s2@1:CAIQACodChtycF9oOnVuSk93NUlHTk9WOUxWU3UwOGk3UWc%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Matoshree Garage",
+          "quote": "Came here for some work , overcharged me also took away the petrol from my vehicle , wouldn't recommend to visit...",
+          "meta": "1★ · Sept 2025",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkSlZrZEdZM281TkZkMk5IY3RVbTVzZVhaZmJGRRAB!2m1!1s0x0:0x4df40036cfe8c484!3m1!1s2@1:CAIQACodChtycF9oOkdJVkdGY3o5NFd2NHctUm5seXZfbFE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Sahara Motors",
+          "quote": "Bakwas Service hai I booked for comprehensive Servicing from Hoora but this guys just make oil change nothing else. As per photo many work to be done in servicing but not done anything",
+          "meta": "1★ · Oct 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sek5tWnVPSEZCYW1GalpVRTNNVUpwUmxCS1puYxAB!2m1!1s0x0:0x9d54bafa5b4a96c7!3m1!1s2@1:CAIQACodChtycF9oOnlzNmZuOHFBamFjZUE3MUJpRlBKZnc%7C%7C?hl=en-US",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "Lowest-ranked Google Maps reviews for 2 Mumbai garages",
+      "evidenceNote": "Lowest-ranked Google Maps reviews for 2 Mumbai garages (Maps API, Dec 2026). Quotes are real user posts, lightly trimmed. Click any link to verify.",
+      "whoSuffers": [
+        "Used-car owners outside warranty",
+        "Two-wheeler commuters and delivery riders",
+        "Women car owners who feel overcharged or talked down to",
+        "NRIs and senior citizens leaving cars at garages"
+      ],
+      "whyNow": "India's car population and average vehicle age are both rising, while authorised service centres stay expensive and trusted independent garages remain invisible. OBD scanners and parts-price catalogues are now cheap enough to put a quote sanity-check in every owner's pocket.",
+      "problem": "Independent garages operate on opaque verbal quotes. Owners can't benchmark part prices, can't prove what work was actually done, and often discover challans or joyrides later. Reviews surface horror stories (₹5,200 for a ₹1,200 sensor) only after the damage is done.",
+      "gap": "A quote-checking and service-recording layer: upload the garage's quote or bill, get a market price range for parts and labour, require before/after photos and return of old parts, and keep vehicle documents and challan alerts in one place. Independent garages can use it to stand out as transparent.",
+      "build": {
+        "what": "FixFair: an app that checks any repair quote against market prices, records a photo/video handover checklist, tracks challans on your car, and connects you to verified transparent garages that give digital invoices and return old parts.",
+        "features": [
+          "Upload quote/bill (photo or PDF) → itemised price benchmark",
+          "Handover checklist with odometer reading, fuel level and existing dents",
+          "Challan and insurance expiry alerts",
+          "Verified garage directory with transparent pricing and photo-proof jobs",
+          "Dispute pack for consumer forum with quote, bill and price comparison"
+        ],
+        "stack": [
+          "PWA",
+          "LLM document OCR",
+          "Parts catalogue/price APIs",
+          "Maps",
+          "WhatsApp"
+        ],
+        "monetization": [
+          "Freemium quote checks; ₹49 per detailed report",
+          "Lead fee from verified garages",
+          "Parts and insurance affiliate",
+          "Fleet subscription for delivery riders and small fleets"
+        ],
+        "validation": [
+          "Collect 25 real garage quotes in one city via friends/family and build a price index",
+          "Sign up 5 garages willing to give photo-proof jobs",
+          "Post price-overcharge comparisons on X/LinkedIn and measure shares"
+        ]
+      },
+      "personas": [
+        "anyone",
+        "professional",
+        "founder",
+        "smallbiz"
+      ],
+      "skills": [
+        "ops",
+        "ai",
+        "code",
+        "content"
+      ],
+      "tags": [
+        "Car repair",
+        "Local services",
+        "Pricing",
+        "Consumer rights"
+      ],
+      "professions": [
+        "Car owners",
+        "Two-wheeler riders",
+        "Delivery riders",
+        "NRIs"
+      ],
+      "interests": [
+        "local-services",
+        "vehicles",
+        "pricing",
+        "consumer-rights"
+      ],
+      "searchTerms": [
+        "garage overcharging",
+        "car service bill high",
+        "brake sensor price",
+        "garage challan",
+        "car repair price check"
+      ],
+      "quote": {
+        "text": "I Gave My BMW 320D For Service He Changed 1 Front Brake Sensor From his end ( Market Price 1200-1500 INR - Sahara Price 5200 INR ) ( Rest Other Item oil, and all Filter i Provided ) Car Delivered After 30 hours Labour Scanning Washing Total Cost Me : 10,000 INR ( If it is Worth Please Visit )",
+        "source": "Sahara Motors",
+        "meta": "1★ · Sept 2021"
+      }
+    },
+    {
+      "id": "diagnostic-lab-report-chaos",
+      "title": "Sample collected, report missing: diagnostics labs run on trust — and break it",
+      "pitch": "Patients book blood tests, get the wrong test or double billing, and wait weeks for reports. Google Maps says the lab is at one address; the centre says it's only a collection point.",
+      "sourceType": "offline",
+      "category": "Health & care",
+      "scope": "Mumbai (and Tier-1/2 cities)",
+      "difficulty": "Medium",
+      "buildTime": "3–4 weeks",
+      "heat": "rising",
+      "statLine": "13 of 36 low-ranked diagnostics-lab reviews were 1–2★",
+      "evidenceCount": 36,
+      "stats": [
+        {
+          "value": "13 / 36",
+          "label": "low-ranked reviews we read for 3 Mumbai diagnostic labs were 1★"
+        },
+        {
+          "value": "Wrong test",
+          "label": "billed and performed — refund refused, per a review of Agilus' online booking"
+        },
+        {
+          "value": "No report",
+          "label": "weeks after a histopathology sample submitted in July, per an August review"
+        },
+        {
+          "value": "4.9★",
+          "label": "Google rating of the Dadar lab (2,546 reviews) despite these complaints"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+          "quote": "**Very Bad Experience with Histopathology Report Service** I had a very bad experience with your service. I submitted the Histopathology sample/report request on **25/07/2026**, but I have still not received the report.…",
+          "meta": "1★ · Aug 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SRFIyNXRSV1pSYm0xNE1XbExWWGhxT1U5eE1VRRAB!2m1!1s0x0:0x64307f2eb631dfe2!3m1!1s2@1:CAIQACodChtycF9oOmRDR25tRWZRbm14MWlLVXhqOU9xMUE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+          "quote": "Online booking of test they are doing fraud with clients by not giving informations of tests properly and doing wrong test ! Moreover , they are not returning money or schedule repeat a test for wrong test ! Furthermore they are telling by default we are doing this test !…",
+          "meta": "1★ · Sept 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psMmFHUkZXRm80VEU5TVdWVktVMjkwZVdwSmVGRRAB!2m1!1s0x0:0x64307f2eb631dfe2!3m1!1s2@1:CAIQACodChtycF9oOjl2aGRFWFo4TE9MWVVKU290eWpJeFE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+          "quote": "Contacted multiple agilus staff on the given contact number from Google but no one gave us the right information..first we searched SRL in Santacruz east on Google it was showing it is there but it was not available..then we visited in Santacruz West over there they said it is only collection centre .later on we made approx made…",
+          "meta": "1★ · Dec 2023",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUMxbFBHOFpREAE!2m1!1s0x0:0x64307f2eb631dfe2!3m1!1s2@1:CIHM0ogKEICAgIC1lPG8ZQ%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Practo",
+          "quote": "Thyrocare and Practo are a match made in hell. I am booking tests a full day in advance and when it is time for pickup I see that my order has not been confirmed. When people's lives depend on this service for timely test results and the service can't even confirm an appointment in due time then what is the point of this idiotic service.…",
+          "meta": "1★ · Nov 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=66c507ad-9ad8-490f-b3b5-a06ec6845e2e",
+          "rating": 1
+        },
+        {
+          "kind": "review",
+          "type": "Play Store review",
+          "source": "Practo",
+          "quote": "worst.. many place service is not available. if I call customer care executive they telling to go another location.. if health checkup they wil come and collect sample our door step . but they are telling to go another location and visit and take service like that. my suggestion is do not take any service from this app",
+          "meta": "1★ · Nov 2026",
+          "url": "https://play.google.com/store/apps/details?id=com.practo.fabric&reviewId=33f7f4bd-e8c4-42f3-b3eb-2e1467102652",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "Low-ranked Google Maps reviews (3 Mumbai labs) + Practo lab-test reviews",
+      "evidenceNote": "Lowest-ranked Google Maps reviews for 3 Mumbai diagnostic labs plus Practo Play Store reviews mentioning lab tests (Dec 2026). Quotes are real user posts, lightly trimmed.",
+      "whoSuffers": [
+        "Patients needing urgent test results for treatment",
+        "Parents managing children's tests",
+        "Patients in Tier-2/3 towns with only collection centres",
+        "Doctors chasing reports for diagnosis"
+      ],
+      "whyNow": "Home-collection diagnostics are booming, but the last mile is people on phones. A new crop of lab chains has made patients more aware — and quick to complain about fake collection-centre addresses, wrong tests and missing reports.",
+      "problem": "Diagnostics chains list collection points as full labs, confirm bookings that aren't actually confirmed, perform wrong tests, and fail to send reports on time. Patients chase call centres with no escalation, and refunds for wrong tests are refused.",
+      "gap": "A patient-side test tracker: every booking gets a confirmation, a verified collection-centre location, a WhatsApp status flow (sample collected → received at lab → report ready) with a deadline, and auto-escalation when the lab misses it.",
+      "build": {
+        "what": "LabTrack: book or upload a lab booking, verify the lab's actual address and service capability, track the sample-to-report journey on WhatsApp, and automatically escalate missed reports or wrong tests with a refund demand pack.",
+        "features": [
+          "Verified lab/collection-centre registry with geo-photos",
+          "Booking confirmation check + reminder to the lab",
+          "Sample-to-report tracker with expected-time countdown",
+          "Auto complaint/refund pack if the report is late or the wrong test is billed",
+          "Vaccination and health-checkup reminders"
+        ],
+        "stack": [
+          "WhatsApp API",
+          "Supabase",
+          "Maps",
+          "LLM for report parsing",
+          "Razorpay"
+        ],
+        "monetization": [
+          "Per tracked booking — ₹19–49",
+          "Lead commission from partner labs",
+          "Family plan subscription — ₹99/month",
+          "B2B — hospital/employer health-checkup logistics"
+        ],
+        "validation": [
+          "Call 30 listed labs in Mumbai and check if address and test availability match listings",
+          "Offer free tracking to 20 people on health forums",
+          "Pitch to 3 local labs for partnership"
+        ]
+      },
+      "personas": [
+        "anyone",
+        "professional",
+        "student",
+        "founder"
+      ],
+      "skills": [
+        "ops",
+        "ai",
+        "code",
+        "growth"
+      ],
+      "tags": [
+        "Diagnostics",
+        "Labs",
+        "Health records",
+        "Refunds"
+      ],
+      "professions": [
+        "Patients",
+        "Parents",
+        "Senior citizens",
+        "Working professionals"
+      ],
+      "interests": [
+        "health",
+        "diagnostics",
+        "consumer-apps",
+        "ai"
+      ],
+      "searchTerms": [
+        "lab report not received",
+        "wrong blood test",
+        "agilus diagnostics complaint",
+        "practo lab test refund",
+        "home collection report delay"
+      ],
+      "quote": {
+        "text": "**Very Bad Experience with Histopathology Report Service** I had a very bad experience with your service. I submitted the Histopathology sample/report request on **25/07/2026**, but I have still not received the report.…",
+        "source": "Agilus Diagnostics Dr. Phadke Labs - Dadar West, Mumbai | Blood Test | Full Body Checkup | Pathology Lab",
+        "meta": "1★ · Aug 2026"
+      }
+    },
+    {
+      "id": "laundry-lost-damaged",
+      "title": "₹10,000 saree lost, clothes back in a month: your neighbourhood laundry has zero accountability",
+      "pitch": "A dry cleaner promises Sunday delivery, returns a shirt a month late or not at all, gives back a jacket with the same stains, and 'loses' a saree worth ₹10,000. No receipt, no insurance, no recourse.",
+      "sourceType": "offline",
+      "category": "Local services",
+      "scope": "Mumbai (and all metros)",
+      "difficulty": "Medium",
+      "buildTime": "4–6 weeks",
+      "heat": "steady",
+      "statLine": "12 of 36 low-ranked laundry reviews were 1–2★",
+      "evidenceCount": 36,
+      "stats": [
+        {
+          "value": "1 month",
+          "label": "late delivery reported in one review, with expensive clothes ruined"
+        },
+        {
+          "value": "₹10,000",
+          "label": "saree the reviewer says was lost by a Marol dry cleaner"
+        },
+        {
+          "value": "₹0",
+          "label": "compensation paid for ruined or missing clothes in these reviews"
+        },
+        {
+          "value": "36",
+          "label": "low-ranked reviews read across 3 Mumbai laundry/dry-clean shops"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+          "quote": "The service is very bad. They stole my saree worth Rs 10,000 and delivered it secretly so that I did not even get to know.",
+          "meta": "1★ · Dec 2024",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR2eFBQV1F3EAE!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CIHM0ogKEICAgIDvxPPWQw%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+          "quote": "First of all, they gave my clothes 1 month late and they ruined my expensive clothes and did not even pay me back. Please dont even think of giving your clothes to them.",
+          "meta": "1★ · Sept 2025",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SalMzcGlhRGRWWkd4RGRtSkhURkJvWWxCemRGRRAB!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CAIQACodChtycF9oOmRjS3piaDdVZGxDdmJHTFBoYlBzdFE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+          "quote": "LATE DELIVERY… MISSING SHIRT!!! Extremely disappointed! Gave clothes on Friday and they committed to deliver on Sunday Today is Monday! I went to their store in the evening and it still wasn’t ready Finally, they delivered at 10 PM! Not just that, one shirt is missing. They said it is sent for rewash!…",
+          "meta": "1★ · Aug 2024",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUM3eEotYlp3EAE!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CIHM0ogKEICAgIC7xJ-bZw%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+          "quote": "Would give zero stars if I could. After two attempts and an escalation, they returned my jacket with the exact same stains it started with. They eventually waived the fee because they admitted they couldn't handle basic stain removal. On top of that the cloth came back with unknown additional stains.…",
+          "meta": "1★ · Feb 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pBNVJ6bFVRbmcyTkhjMGNUZFlaREpXY0RaeWVuYxAB!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CAIQACodChtycF9oOjA5RzlUQng2NHc0cTdYZDJWcDZyenc%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+          "quote": "Pathetic service. Promised a date and didn’t deliver. Didn’t pick up phone even after promising a new date. Very unprofessional",
+          "meta": "1★ · Jan 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsSmEyVm5UMlp1UkhkQ2IzQk5MVGQzTTBZeE9XYxAB!2m1!1s0x0:0x81f328ee0d710124!3m1!1s2@1:CAIQACodChtycF9oOllJa2VnT2ZuRHdCb3BNLTd3M0YxOWc%7C%7C?hl=en-US",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "Lowest-ranked Google Maps reviews for 3 Mumbai laundry/dry-clean shops",
+      "evidenceNote": "Lowest-ranked Google Maps reviews for 3 Mumbai laundry and dry-clean shops (Maps API, Dec 2026). Quotes are real user posts, lightly trimmed.",
+      "whoSuffers": [
+        "Young professionals in rented flats without a washing machine",
+        "Families with expensive sarees, lehengas and suits",
+        "Hostel students and PG residents",
+        "Working couples with no time for ironing or dry-cleaning"
+      ],
+      "whyNow": "Quick-commerce habits — pickup and delivery at the tap of a button — have reached laundry, but neighbourhood dry cleaners still issue paper slips and lose accountability. A brand that adds photo-proof, insurance and a delivery SLA can charge a premium in every metro locality.",
+      "problem": "Laundry and dry-cleaning is a trust business run on paper slips. Missing items, late delivery, stains that don't come out, and damaged expensive garments are common; owners refuse compensation and customers have no proof of what was handed over.",
+      "gap": "A doorstep laundry aggregator (or SaaS for local laundries) with per-item photo tagging at pickup, item-level tracking, delivery SLAs, and a small insurance fund for lost or damaged clothes. Local laundries would buy the software to end 'where is my shirt?' calls.",
+      "build": {
+        "what": "WashWorth: a pickup-delivery laundry service with per-item photo tags, WhatsApp order tracking, on-time or 50% off SLA and a built-in garment protection fund — plus a white-label app for local dry cleaners.",
+        "features": [
+          "Pickup agent photographs and tags every item (count, stains, declared value)",
+          "WhatsApp status: picked up → in wash → ready → out for delivery",
+          "Late/missing/damaged claim flow with automatic compensation",
+          "Garment protection add-on (₹10–30 per high-value item)",
+          "Local laundry partner app with pickup/delivery route sheet"
+        ],
+        "stack": [
+          "PWA + WhatsApp",
+          "Supabase",
+          "Razorpay",
+          "Cloud image storage",
+          "Route logistics partner"
+        ],
+        "monetization": [
+          "Per-order convenience fee + delivery charge",
+          "20–30% commission on premium dry-cleaning",
+          "Garment protection add-on",
+          "SaaS subscription for local laundries"
+        ],
+        "validation": [
+          "Audit 15 laundries in one locality for pricing, turnover and pain points",
+          "Get 30 pre-booked customers via an apartment society or WhatsApp group",
+          "Run 20 orders manually and measure late/lost/damaged rate"
+        ]
+      },
+      "personas": [
+        "professional",
+        "student",
+        "founder",
+        "smallbiz"
+      ],
+      "skills": [
+        "ops",
+        "code",
+        "growth",
+        "content"
+      ],
+      "tags": [
+        "Laundry",
+        "Local services",
+        "Aggregator",
+        "SLA"
+      ],
+      "professions": [
+        "Working professionals",
+        "Students",
+        "Families",
+        "Hostel residents"
+      ],
+      "interests": [
+        "local-services",
+        "laundry",
+        "consumer-apps",
+        "delivery"
+      ],
+      "searchTerms": [
+        "laundry near me",
+        "dry cleaner lost saree",
+        "laundry late delivery",
+        "clothes missing laundry"
+      ],
+      "quote": {
+        "text": "The service is very bad. They stole my saree worth Rs 10,000 and delivered it secretly so that I did not even get to know.",
+        "source": "Ooasis Dry Cleaners -Marol-Dry Cleaning-laundry Service-Shoe Laundry-Curtain Dry Cleaner In Marol",
+        "meta": "1★ · Dec 2024"
+      }
+    },
+    {
+      "id": "gym-membership-gap",
+      "title": "Gyms sell annual memberships, then let the AC break for a month — and demand 5★ reviews",
+      "pitch": "Gyms collect full fees upfront, then neglect equipment, shut down the AC, and pack the floor so you wait for every set. Trainers tell members to post 5★ reviews on the spot, so the internet's rating can't be trusted.",
+      "sourceType": "offline",
+      "category": "Local services",
+      "scope": "Mumbai (and all metros)",
+      "difficulty": "Medium",
+      "buildTime": "4–6 weeks",
+      "heat": "rising",
+      "statLine": "26 of 36 low-ranked gym reviews were 1–2★ — one calls the 5★ reviews fake",
+      "evidenceCount": 36,
+      "stats": [
+        {
+          "value": "4.7★",
+          "label": "Google rating of one Khar gym whose own reviewers say trainers demand 5★ reviews"
+        },
+        {
+          "value": "1 month",
+          "label": "air conditioners not working, per one member"
+        },
+        {
+          "value": "26 / 36",
+          "label": "low-ranked reviews across 3 Mumbai gyms that were 1–2★"
+        },
+        {
+          "value": "₹0",
+          "label": "refund or pause offered when equipment is rusted or broken, per reviews"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "hardcore gym",
+          "quote": "RUDE BEHAVIOUR BY THE MAIN TRAINER SO CALLED \"SATISH SIR\" AND THE MAIN THING THE BELOW REVIEWS ARE TOTALLY FAKE THE TRAINER JUST PERSONALLY TELLS TO GIVE 5 STARS I WILL NOT SAY MUCH \"JUST VISIT BY YOURSELF U WILL GET VERY POSITIVE VIBES\"LOL",
+          "meta": "1★ · Sept 2022",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNlMzgySjFRRRAB!2m1!1s0x0:0x3126175f250dc290!3m1!1s2@1:CIHM0ogKEICAgICe382J1QE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Inch Pinch Fitness Gym",
+          "quote": "The management has been falling short in providing good service. The air conditioners haven't worked for a month, and it seems like they couldn't care less. The gym's weight bars and dumbbells are rusty, and the place isn't being cleaned properly. They take the money but fail to deliver quality service.…",
+          "meta": "1★ · Oct 2025",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21kbU0xVk5iREExZFVobE4xRldaMmszVlZGU05sRRAB!2m1!1s0x0:0x2eb300741110207f!3m1!1s2@1:CAIQACodChtycF9oOmdmM1VNbDA1dUhlN1FWZ2k3VVFSNlE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Inch Pinch Fitness Gym",
+          "quote": "Bad Infra, Rusted and Damaged Equipments and Rude, Egoistical, and Money Hungry Staff They will promise you this and that at the time of joining but after that it's all gone.",
+          "meta": "1★ · Jun 2026",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21vMlZ6UnFXbWw2ZFdkVWNraENXbFp6VVdGdmRVRRAB!2m1!1s0x0:0x2eb300741110207f!3m1!1s2@1:CAIQACodChtycF9oOmo2VzRqWml6dWdUckhCWlZzUWFvdUE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "hardcore gym",
+          "quote": "This So called Gym is made underground with poor ventilation plus sweat and metallic smell, not to mention overcrowded and does not meet Gym standards at all. Only people who cant afford too much money on this so called gym can join.",
+          "meta": "1★ · Jan 2024",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQxd2FfbU5BEAE!2m1!1s0x0:0x3126175f250dc290!3m1!1s2@1:CIHM0ogKEICAgID1wa_mNA%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "hardcore gym",
+          "quote": "Someone says it's the biggest gym in Khar lol Dont join guys Bad behaviour of staffs and lots of crowd u have to wait to for your every Set N Even so called Satish sir will come in between n say \"kya kar rha h 1 ghante se full time pass h tu\" in front to everyone which is really hurtfull Conclusion:\"GO WATCH THE GYM U WILL UNDER…",
+          "meta": "1★ · Sept 2022",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNlM19YZTR3RRAB!2m1!1s0x0:0x3126175f250dc290!3m1!1s2@1:CIHM0ogKEICAgICe3_Xe4wE%7C%7C?hl=en-US",
+          "rating": 1
+        },
+        {
+          "kind": "maps",
+          "type": "Google Maps review",
+          "source": "Inch Pinch Fitness Gym",
+          "quote": "This gym has given me great memories but, since new inch pinch has opened - the old gym is being neglected - airconditioner not in working condition - repairs & maintenance is done once in blue moon after complaints are being raised by users - cleaning staff is rude & lazy enough - once a machine is broken it will take 2 decades…",
+          "meta": "1★ · Oct 2025",
+          "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xObFFsWlpkMWRLYzNwblUyaHVWM1ZMVHpnMU1YYxAB!2m1!1s0x0:0x2eb300741110207f!3m1!1s2@1:CAIQACodChtycF9oOlNlQlZZd1dKc3pnU2huV3VLTzg1MXc%7C%7C?hl=en-US",
+          "rating": 1
+        }
+      ],
+      "evidenceLabel": "Lowest-ranked Google Maps reviews for 3 Mumbai gyms",
+      "evidenceNote": "Lowest-ranked Google Maps reviews for 3 Mumbai gyms (Maps API, Dec 2026). Quotes are real user posts, lightly trimmed.",
+      "whoSuffers": [
+        "First-time gym-goers",
+        "Working professionals paying annual fees",
+        "Budget gym members in dense Mumbai localities",
+        "People choosing a gym based on Google stars"
+      ],
+      "whyNow": "Gym memberships are prepaid year-long commitments, but Google/JustDial ratings are gamed by coaches collecting reviews on the floor. Flexible pay-per-class models are entering — a trusted 'verified-by-members' rating layer or a flexible membership passes can take the budget segment.",
+      "problem": "Fitness discovery depends on inflated ratings. Gyms lock members into annual prepaid plans, then underinvest in maintenance and space; members have no proof of promised amenities, and cancelling is nearly impossible.",
+      "gap": "Two options: (1) a member-verified gym review and audit platform (reviews with membership proof, amenity checklists, photo proof), or (2) a flexible pay-per-visit/monthly pass for budget gyms that fills their empty hours and lets people leave bad gyms.",
+      "build": {
+        "what": "GymTrust: verified reviews and amenity audits for local gyms, plus a flexible gym pass that lets people work out at verified gyms without an annual contract and pause/cancel with one tap.",
+        "features": [
+          "Reviews only from verified active members (proof via receipt or QR check-in)",
+          "Standard amenity audit: AC, ventilation, equipment age, crowd levels, women-friendly facilities",
+          "Flexible passes: day pass, monthly pass, pause/resume",
+          "Complaint flow with auto-refund or extension if amenities are down",
+          "For gyms: member retention dashboard + verified badge"
+        ],
+        "stack": [
+          "Next.js PWA",
+          "QR check-in",
+          "Supabase",
+          "Razorpay",
+          "WhatsApp"
+        ],
+        "monetization": [
+          "15–20% commission on flex passes",
+          "Verification fee from gyms",
+          "₹99/month GymTrust membership",
+          "Corporate wellness tie-ups"
+        ],
+        "validation": [
+          "Audit 10 gyms in one locality and seed 100 verified reviews",
+          "Sell 25 monthly flex passes from one apartment society",
+          "Ask 5 gym owners if they'll pay for a verified badge and retention dashboard"
+        ]
+      },
+      "personas": [
+        "student",
+        "professional",
+        "founder",
+        "smallbiz"
+      ],
+      "skills": [
+        "ops",
+        "content",
+        "code",
+        "growth"
+      ],
+      "tags": [
+        "Gyms",
+        "Fitness",
+        "Fake reviews",
+        "Local services"
+      ],
+      "professions": [
+        "Students",
+        "Working professionals",
+        "First-time gym-goers",
+        "Women"
+      ],
+      "interests": [
+        "local-services",
+        "fitness",
+        "reviews",
+        "consumer-apps"
+      ],
+      "searchTerms": [
+        "gym fake reviews",
+        "gym annual membership refund",
+        "gym near me",
+        "gym AC not working"
+      ],
+      "quote": {
+        "text": "RUDE BEHAVIOUR BY THE MAIN TRAINER SO CALLED \"SATISH SIR\" AND THE MAIN THING THE BELOW REVIEWS ARE TOTALLY FAKE THE TRAINER JUST PERSONALLY TELLS TO GIVE 5 STARS I WILL NOT SAY MUCH \"JUST VISIT BY YOURSELF U WILL GET VERY POSITIVE VIBES\"LOL",
+        "source": "hardcore gym",
+        "meta": "1★ · Sept 2022"
+      }
+    },
+    {
+      "id": "smb-backoffice-grind",
+      "title": "400 openings for ₹10k–20k back-office staff: Indian SMBs still run on copy-paste",
+      "pitch": "Small businesses across India are hiring data-entry operators, billing assistants and back-office executives at ₹10,000–₹25,000 a month to re-type invoices, update spreadsheets and fill the same fields all day. Expensive, error-prone and a dead end for workers.",
+      "sourceType": "work",
+      "category": "Small business ops",
+      "scope": "India (all states)",
+      "difficulty": "Medium",
+      "buildTime": "4–6 weeks",
+      "heat": "hot",
+      "statLine": "400 India job posts mined — 137 asked for back-office processing, 58 for Tally",
+      "evidenceCount": 400,
+      "stats": [
+        {
+          "value": "400",
+          "label": "India job posts mined across 16 back-office and ops keywords (Indeed)"
+        },
+        {
+          "value": "₹10k–25k",
+          "label": "monthly salary range for data-entry and back-office roles"
+        },
+        {
+          "value": "137",
+          "label": "of 400 job posts asked for 'back office processing' skills"
+        },
+        {
+          "value": "58",
+          "label": "job posts asked for Tally; 93 for spreadsheets"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "Lakshmi TVS",
+          "quote": "*Job Description – Back Office Executive* *Department:* Operations / Administration *Job Role:* Back Office Executive *Experience:* 0–2 Years (Freshers can apply) *Job Type:* Full-Time *Job Responsibilities:* * Handle daily office documentation and data entry work.…",
+          "meta": "Back Office Executive · Tamil Nadu · ₹10,000 - ₹32,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=4dfeeed8ce25fd81"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "KMC ISPAT PVT. LTD.",
+          "quote": "We are looking for a detailed oriented and responsible Data Entry Operator to join our team. The candidate should have good computer knowledge, good typing skills, and proficiency in MS office applications.…",
+          "meta": "Data Entry Operator/Computer Operator · West Bengal · ₹10,000 - ₹12,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=1b8fc20e4b346d1a"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "Bengal Distilleries Private Limited",
+          "quote": "* Enter daily data into company software, databases, and spreadsheets. * Maintain and update records, files, and documents. * Verify the accuracy of data before submission. * Prepare and maintain reports using MS Excel and MS Word. * Collect, organize, and process information from various sources.…",
+          "meta": "Data Entry Operator (DEO) · West Bengal · ₹11,000 - ₹25,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=8130760888076382"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "OTS LIMITED",
+          "quote": "* *Invoice Generation:* Prepare, verify, and issue accurate bills, sales invoices, or fee notes based on orders, contracts, and applicable tax or rate rules. * *Record & Data Management:* Log daily billing transactions, update client or pricing details, and maintain organized digital and physical bi…",
+          "meta": "Billing Assistant · West Bengal · ₹10,000 - ₹25,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=dc2ab8fecddc0494"
+        },
+        {
+          "kind": "job",
+          "type": "Upwork job post",
+          "source": "Upwork client",
+          "quote": "I need a clean, one-page dashboard built in Excel from Meta Ads data. WHAT YOU GET An Excel file (attached) with three tabs: - Data: about 6,500 rows of sample Meta Ads data, one row per day, ad and country.…",
+          "meta": "Excel Dashboard for Meta Ads Data (Spend, Revenue, ROAS by Country, Campaign and Ad) · $25 fixed",
+          "url": "https://www.upwork.com/jobs/~022136780281112553513"
+        },
+        {
+          "kind": "job",
+          "type": "Upwork job post",
+          "source": "Upwork client",
+          "quote": "I’m hiring someone to implement a Google sheet planner and a health tracker. I already have 2026 versions I used. but I need new ones for 2027. so you'll be just adapting the dates for new year This is not a “figure it out” project. I already know exactly what I want.…",
+          "meta": "Google Sheets Expert Needed to Build Planner + Health Tracker (ASAP) · $5 fixed",
+          "url": "https://www.upwork.com/jobs/~022137309916509830282"
+        },
+        {
+          "kind": "job",
+          "type": "Upwork job post",
+          "source": "Upwork client",
+          "quote": "We’re seeking a reliable virtual assistant to support our Shopify jewellery brand with customer service and order fulfillment. You’ll handle customer inquiries, respond to emails, manage order details, and help keep operations running smoothly.…",
+          "meta": "Shopify Virtual Assistant for Jewellery Brand · $10–15/hr",
+          "url": "https://www.upwork.com/jobs/~022137490116103175306"
+        }
+      ],
+      "evidenceLabel": "400 India job posts (Indeed) + 32 Upwork posts mined",
+      "evidenceNote": "Indeed job posts (India, Dec 2026) and Upwork job posts mined via Mindcase APIs. Quotes are real post text, lightly trimmed. Click through to verify.",
+      "whoSuffers": [
+        "Kirana distributors, wholesalers and manufacturers",
+        "CA/tax practices and travel agencies",
+        "Back-office workers stuck in repetitive data entry",
+        "Small e-commerce sellers drowning in order and invoice data"
+      ],
+      "whyNow": "LLMs + OCR can now read an invoice photo, a WhatsApp order or a bank statement and write it straight into Tally/Zoho/Excel. SMBs are already outsourcing this on Upwork for $5–50 per task — a WhatsApp-first vertical AI back-office for Indian SMBs can undercut both freelancers and headcount.",
+      "problem": "Indian SMBs run daily operations on WhatsApp messages, paper bills and supplier PDFs that get manually re-typed into Tally, Excel or e-commerce panels. They hire low-cost back-office staff to do it, but error rates, delays and attrition remain high.",
+      "gap": "A vertical AI back-office that reads invoices, purchase orders, bank statements and WhatsApp orders, extracts the data, and writes it into Tally/Zoho Books/Google Sheets with human review — sold on WhatsApp in Hindi/English. Existing tools are generic OCR or enterprise ERP; nobody owns the ₹2,000–5,000/month SMB tier.",
+      "build": {
+        "what": "BillBhai: forward a photo or PDF of any invoice, bill or order on WhatsApp → it extracts line items, validates GSTIN, and writes them to Tally/Excel/Sheets with one tap. Weekly sales and credit summary for the owner.",
+        "features": [
+          "WhatsApp bot: photo/PDF/voice → structured data",
+          "Templates for invoice, purchase bill, bank statement and e-way bill",
+          "One-click sync to Tally/Zoho Books/Google Sheets (or CSV export)",
+          "Duplicate and GSTIN mismatch alerts",
+          "Owner dashboard: payables, receivables, daily sales"
+        ],
+        "stack": [
+          "WhatsApp Cloud API",
+          "LLM vision + OCR",
+          "Node.js / Python",
+          "Tally/Zoho APIs",
+          "Supabase"
+        ],
+        "monetization": [
+          "₹1,999–4,999/month per business (tiered by documents)",
+          "Partner with CAs who manage 20–50 clients",
+          "Per-document pricing for heavy months",
+          "White-label for distributors' ERP resellers"
+        ],
+        "validation": [
+          "Onboard 5 local SMBs and process 200 real bills manually with an LLM pipeline",
+          "Compare time saved against a ₹15k data-entry operator; ask owners what they'd pay",
+          "Pitch a CA firm to resell to 30 of its clients"
+        ]
+      },
+      "personas": [
+        "founder",
+        "smallbiz",
+        "freelancer",
+        "jobseeker"
+      ],
+      "skills": [
+        "code",
+        "ai",
+        "ops",
+        "growth"
+      ],
+      "tags": [
+        "SMB",
+        "AI automation",
+        "Tally",
+        "WhatsApp"
+      ],
+      "professions": [
+        "Small business owners",
+        "Accountants",
+        "Back-office staff",
+        "Distributors"
+      ],
+      "interests": [
+        "smb",
+        "ai",
+        "automation",
+        "whatsapp"
+      ],
+      "searchTerms": [
+        "data entry jobs",
+        "back office executive",
+        "tally operator",
+        "invoice automation",
+        "excel dashboard freelance"
+      ],
+      "quote": {
+        "text": "*Job Description – Back Office Executive* *Department:* Operations / Administration *Job Role:* Back Office Executive *Experience:* 0–2 Years (Freshers can apply) *Job Type:* Full-Time *Job Responsibilities:* * Handle daily office documentation and data entry work.…",
+        "source": "Lakshmi TVS",
+        "meta": "Back Office Executive · Tamil Nadu · ₹10,000 - ₹32,000 a month"
+      }
+    },
+    {
+      "id": "telecalling-whatsapp-lead-leak",
+      "title": "Every SMB is running a call centre on a ₹15k telecaller — and leads still go cold",
+      "pitch": "Real estate offices, coaching institutes, clinics and immigration consultants are hiring telecallers at ₹5,000–₹35,000/month to chase WhatsApp, call and walk-in enquiries. Leads arrive at 9 PM; follow-up happens at 11 AM the next day — if at all.",
+      "sourceType": "work",
+      "category": "Small business ops",
+      "scope": "India (all cities)",
+      "difficulty": "Easy",
+      "buildTime": "2–3 weeks",
+      "heat": "rising",
+      "statLine": "83 India job posts + 8 Upwork posts on telecalling, WhatsApp & inbound sales",
+      "evidenceCount": 83,
+      "stats": [
+        {
+          "value": "25",
+          "label": "India telecalling job posts in a single Indeed query (Dec 2026)"
+        },
+        {
+          "value": "₹5k–35k",
+          "label": "monthly salary range across telecaller roles — from WFH admissions to real-estate sales"
+        },
+        {
+          "value": "₹15–20k",
+          "label": "offered to a real-estate telecaller in Gwalior to follow up enquiries and book site visits"
+        },
+        {
+          "value": "$20",
+          "label": "what a studio owner on Upwork offered for a WhatsApp keyword-reply automation fix"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "studwise international valanchery",
+          "quote": "*Job Summary:* We are looking for enthusiastic and confident Telecallers cum Admission Counselors to join our team. The candidate should have good communication skills and the ability to interact with students, explain study-abroad opportunities and generate potential student leads.…",
+          "meta": "Tellecaller{WFH} · Kerala · ₹5,000 - ₹6,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=80f4b0f877873e49"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "ACME SCHOOL",
+          "quote": "*Job Title:* Telecaller – Admissions *Languages Required:* English and Telugu (Fluency in both languages is mandatory) *1. Job Purpose* The Telecaller will be responsible for generating admission enquiries and converting prospective parents into school visits and admission applications through syste…",
+          "meta": "Tele Caller Executive · Andhra Pradesh · ₹8,700 - ₹1,40,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=1bf76a367e4a52d2"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "Option Rangers",
+          "quote": "Make outbound and inbound calls to prospective clients, introduce the company's stock market research and advisory services, understand their trading or investment goals, and convert qualified leads into subscribed plans through structured follow-ups.…",
+          "meta": "Tele Caller Executive · Madhya Pradesh · ₹8,700 - ₹32,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=02bc8456b5e0b75c"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "pablora solution pvt ltd",
+          "quote": "*Join an MNC – one of the fastest-growing international BPOs in Hyderabad. Immediate joining!* Pablora Solution Pvt Ltd, Madhapur, is hiring *Customer Service & Sales Executives* for our International Voice Process (U.S. customers).…",
+          "meta": "Customer Service & Sales Executive – International Voice Process (Night Shift) · Telangana · ₹2,00,000 - ₹5,00,000 a year",
+          "url": "https://in.indeed.com/viewjob?jk=8f78a947cd3ad27d"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "Business Junction",
+          "quote": "We are looking for a professional, experienced and confident Telecaller / Sales Coordinator for a RERA-approved real estate project in Gwalior. The candidate will be responsible for communicating with prospective clients, following up on enquiries, scheduling site visits and supporting the sales team with cli…",
+          "meta": "Real Estate Telecaller · Madhya Pradesh · ₹15,000 - ₹20,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=f6a297bfd5d026e0",
+          "date": "2026-10-08"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "MINUS Clinic",
+          "quote": "* Answer inbound & outbound calls, WhatsApp messages, and walk-in enquiries. * Explain slimming/weight-management packages and services. * Schedule and reschedule client appointments. * Follow up with leads and existing customers. * Maintain customer records and appointment details.…",
+          "meta": "Customer Care Executive (CCE) · Tamil Nadu · ₹18,000 - ₹23,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=a89637ed1677b313",
+          "date": "2026-10-06"
+        },
+        {
+          "kind": "job",
+          "type": "Upwork job post",
+          "source": "Upwork client",
+          "quote": "I run a pottery studio and currently have WhatsApp's built-in AI Agent enabled. However, I’m not satisfied with how it handles incoming messages, as it automatically responds to almost everyone who contacts us.…",
+          "meta": "WhatsApp Automation Specialist – Keyword-Based Customer Replies · $20 fixed",
+          "url": "https://www.upwork.com/jobs/~022137134525465070319",
+          "date": "2026-12-27"
+        }
+      ],
+      "evidenceLabel": "83 India job posts (Indeed) + 8 Upwork posts mined",
+      "evidenceNote": "Indeed India job posts across telecalling, customer-support and WhatsApp keywords, plus Upwork job posts (Dec 2026). Quotes are real post text, lightly trimmed.",
+      "whoSuffers": [
+        "Coaching institutes, real-estate offices, clinics and immigration consultants",
+        "Telecallers stuck in low-wage, high-turnover roles",
+        "Customers who message a business at night and hear back tomorrow — or never",
+        "Owners who lose paid leads to slow follow-up"
+      ],
+      "whyNow": "WhatsApp is where Indian SMB enquiries actually land, but most businesses reply manually from one person's phone. Meanwhile, even overseas SMB owners are on Upwork paying to fix WhatsApp's weak built-in auto-replies. A vertical AI receptionist for Indian SMBs — trained on admissions, site visits, clinic bookings — is now cheap to build.",
+      "problem": "High-intent leads come in as missed calls, WhatsApp messages and Instagram DMs at all hours. SMBs solve it by hiring telecallers who work fixed shifts, follow up inconsistently, and quit often. Owners can't see which leads are hot, and customers wait hours for basic answers about price, timings or location.",
+      "gap": "A WhatsApp-first AI receptionist trained on the business's own price list, location, services and FAQs that replies in seconds in the customer's language, asks 2–3 qualifying questions and books a slot or hands off to a human with a summary. Horizontal chatbots exist; verticalized for Indian SMB sales teams is the gap.",
+      "build": {
+        "what": "ReplyDost: connect a business's WhatsApp number, upload its services, prices, timings and location; ReplyDost answers every enquiry in seconds, qualifies the lead, books appointments and sends the owner a daily hot-lead list.",
+        "features": [
+          "WhatsApp + Instagram DM auto-reply trained on the business info",
+          "Lead qualification flow (budget, timeline, location) + hot/warm scoring",
+          "Appointment/visit booking with reminders",
+          "Owner daily digest: new leads, unanswered chats, follow-ups due",
+          "Human handoff with full chat summary; Hinglish and regional languages"
+        ],
+        "stack": [
+          "WhatsApp Cloud API",
+          "LLM + RAG on business docs",
+          "Node.js / Next.js",
+          "Supabase",
+          "Razorpay"
+        ],
+        "monetization": [
+          "₹1,499–3,999/month per business by message volume",
+          "Setup fee — ₹2,999 onboarding and content upload",
+          "White-label for local marketing agencies",
+          "Lead-booking commission for high-ticket verticals"
+        ],
+        "validation": [
+          "Install on WhatsApp for 3 local businesses (coaching, clinic, real-estate) for 2 weeks",
+          "Measure reply time, qualified leads and bookings vs manual telecalling",
+          "Interview 5 telecallers/owners to see what they would pay to replace the night shift"
+        ]
+      },
+      "personas": [
+        "founder",
+        "smallbiz",
+        "freelancer",
+        "jobseeker"
+      ],
+      "skills": [
+        "ai",
+        "code",
+        "growth",
+        "ops"
+      ],
+      "tags": [
+        "WhatsApp",
+        "AI receptionist",
+        "Small business",
+        "Sales"
+      ],
+      "professions": [
+        "Small business owners",
+        "Telecallers",
+        "Sales teams",
+        "Marketing agencies"
+      ],
+      "interests": [
+        "smb",
+        "whatsapp",
+        "ai",
+        "sales"
+      ],
+      "searchTerms": [
+        "telecaller jobs",
+        "whatsapp automation",
+        "admission counsellor",
+        "missed calls leads",
+        "whatsapp business api"
+      ],
+      "quote": {
+        "text": "*Job Summary:* We are looking for enthusiastic and confident Telecallers cum Admission Counselors to join our team. The candidate should have good communication skills and the ability to interact with students, explain study-abroad opportunities and generate potential student leads.…",
+        "source": "studwise international valanchery",
+        "meta": "Tellecaller{WFH} · Kerala · ₹5,000 - ₹6,000 a month"
+      }
+    },
+    {
+      "id": "gst-tally-micro-smb",
+      "title": "Micro-businesses need GST & Tally help — and a part-time accountant costs ₹3,000 just to start",
+      "pitch": "From a Chandigarh infra firm hiring a part-time accountant at ₹3,000–5,000/month to a CA firm hunting GST executives at ₹10,000–30,000, small businesses are desperate for compliance help. Owners do it themselves, late, and pay penalties.",
+      "sourceType": "work",
+      "category": "Small business ops",
+      "scope": "India (all states)",
+      "difficulty": "Medium",
+      "buildTime": "4–6 weeks",
+      "heat": "rising",
+      "statLine": "50 GST & Tally job posts among 400 India jobs mined",
+      "evidenceCount": 50,
+      "stats": [
+        {
+          "value": "₹3,000–5,000",
+          "label": "monthly pay for a part-time accountant at a Chandigarh infra firm"
+        },
+        {
+          "value": "25 + 25",
+          "label": "GST and Tally job posts in our 400-post India sample (Indeed)"
+        },
+        {
+          "value": "₹10k–30k",
+          "label": "what a CA firm pays a GST & Accounts Executive to handle multiple clients"
+        },
+        {
+          "value": "58",
+          "label": "job posts mentioning Tally in the 400-job sample"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "MAA SHAKTI INFRASTRUCTURE",
+          "quote": "*Job Overview* MAA SHAKTI INFRASTRUCTURE is looking for a responsible, detail-oriented and experienced Part-Time Accountant to manage the company's day-to-day accounting operations, financial records, GST compliance, taxation documentation and project-related financial transactions.…",
+          "meta": "Part Time Accountant · Chandigarh · ₹3,000 - ₹5,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=2b75e15b191f3a02"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "Shailesh G Jain & Co.",
+          "quote": "*About the Role* We are looking for a GST & Accounts Executive to handle accounting and GST return filing for multiple clients. You should be comfortable working in Tally and Excel and able to meet filing due dates.…",
+          "meta": "GST & Accounts Executive · Rajasthan · ₹10,000 - ₹30,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=c6d475118137e1de"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "Society Edge",
+          "quote": "Job Opportunity – Society Accountant *Position:* Society Accountant *Company:* SocietyPulse *Location:* Thane / Mumbai / Kalyan/ Navi Mumbai *Experience:* 2–5 years in Housing Society Accounting *Employment Type:* Full-time About the Role We are looking for an experienced *Society Accountant* who is…",
+          "meta": "Society Accountant · Maharashtra · ₹8,500 - ₹42,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=18b3b317ab8d3d37"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "SLAR SAFETY GLASS & INDUSTRIES",
+          "quote": "*SLAR Safety Glass & Industries* is hiring an Accountant to handle day-to-day data entry, billing, accounting records, and payment follow-ups for our toughened safety glass manufacturing plant in Sivasagar.…",
+          "meta": "Accountant (Tally Prime) · Assam · ₹14,000 - ₹21,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=735cadebf5067071"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "North East Bulding Construction Company",
+          "quote": "*Job Vacancy: Tally Operator* We are looking for a responsible and punctual Tally Operator to handle day-to-day accounting and billing activities. *Job Location:* Hatigaon, Sankar Path, Guwahati, Assam.…",
+          "meta": "Tally Operator · Assam · ₹9,100 - ₹30,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=47e1ce9ebf60c7c4"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "Universal Cargo & Equipments",
+          "quote": "*Accountant – Universal Cargo & Equipments* Universal Cargo & Equipments (UCE) is looking for a responsible and detail-oriented Accountant to manage day-to-day accounting operations, financial records, and documentation at our Deoghar office.…",
+          "meta": "Accountant · Jharkhand · ₹15,000 - ₹21,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=242e41cc1c495fa6"
+        }
+      ],
+      "evidenceLabel": "6 of 400 India job posts mined (Indeed, Dec 2026)",
+      "whoSuffers": [
+        "Kirana shops, traders and proprietors under GST",
+        "Freelancers and small agencies filing GST returns",
+        "Micro-manufacturers and contractors",
+        "Junior accountants juggling many clients manually"
+      ],
+      "whyNow": "GST filing deadlines, e-invoicing and TDS rules keep getting stricter; India has millions of micro-SMBs but only a fraction can afford a full-time accountant. WhatsApp + LLM can turn a photo of a bill into a filing-ready ledger at a price point (₹299–999/month) micro-businesses can afford.",
+      "problem": "GST compliance for micro-businesses is still a shoebox of paper bills handed to a part-time accountant who shows up once a week. Errors and late filings trigger penalties; small firms can't afford a ₹15,000/month full-time accountant, and CA firms are overloaded.",
+      "gap": "A WhatsApp-first GST assistant for micro-SMBs: snap bills → auto-extract purchase and sales data → GSTR-1/3B preparation summary → share with the CA or file directly. Focus on the 5–40 invoice/month business for which Zoho or Tally is too heavy.",
+      "build": {
+        "what": "GSTGuru: send purchase and sale bills on WhatsApp, get a clean ledger and a filing-ready GSTR summary every month, reminders for due dates, and a one-click export your accountant will love.",
+        "features": [
+          "Bill photo/PDF → GSTIN, HSN/SAC and tax split extraction",
+          "Monthly GSTR-1/3B summary + input credit tracker",
+          "Due-date reminders and late-fee estimator",
+          "Accountant sharing link/export (Tally, Excel, JSON)",
+          "Freelancer plan: invoice generator with GST and payment link"
+        ],
+        "stack": [
+          "WhatsApp Cloud API",
+          "LLM extraction",
+          "GSTN/IRP sandbox APIs",
+          "Razorpay",
+          "Supabase"
+        ],
+        "monetization": [
+          "₹499–999/month subscription by invoice count",
+          "₹199 per quarter plan for freelancers",
+          "CA practice dashboard licence — ₹2,999/month for 25 clients",
+          "Lending and tax-saving affiliate products"
+        ],
+        "validation": [
+          "Do GST roster work manually for 5 local shops for a month; record time and errors",
+          "Ask 10 CA firms if they'd use a client-facing bill collection tool",
+          "Pre-sell to 10 freelancers on LinkedIn"
+        ]
+      },
+      "personas": [
+        "smallbiz",
+        "founder",
+        "freelancer",
+        "jobseeker"
+      ],
+      "skills": [
+        "ai",
+        "code",
+        "ops",
+        "growth"
+      ],
+      "tags": [
+        "GST",
+        "Tally",
+        "SMB",
+        "WhatsApp"
+      ],
+      "professions": [
+        "Shop owners",
+        "Freelancers",
+        "Accountants",
+        "Contractors"
+      ],
+      "interests": [
+        "smb",
+        "gst",
+        "finance",
+        "automation"
+      ],
+      "searchTerms": [
+        "gst filing small business",
+        "part time accountant",
+        "tally operator",
+        "gst accountant",
+        "gstr-1"
+      ],
+      "quote": {
+        "text": "*Job Overview* MAA SHAKTI INFRASTRUCTURE is looking for a responsible, detail-oriented and experienced Part-Time Accountant to manage the company's day-to-day accounting operations, financial records, GST compliance, taxation documentation and project-related financial transactions.…",
+        "source": "MAA SHAKTI INFRASTRUCTURE",
+        "meta": "Part Time Accountant · Chandigarh · ₹3,000 - ₹5,000 a month"
+      }
+    },
+    {
+      "id": "reels-sweatshop-local-brands",
+      "title": "Local brands want daily reels, so they post ₹3,000/month video-editing internships",
+      "pitch": "A studio wants a video editor intern for ₹3,000–5,000/month; a study-abroad channel offers ₹1,500–2,300/week; social-media interns get ₹5,000/month to run 3 platforms. Local businesses need content but can't afford agencies — students pay the price.",
+      "sourceType": "work",
+      "category": "Careers & internships",
+      "scope": "India (metros & remote)",
+      "difficulty": "Easy",
+      "buildTime": "2–4 weeks",
+      "heat": "rising",
+      "statLine": "70 media & creative job posts mined; stipends start at ₹3,000/month",
+      "evidenceCount": 70,
+      "stats": [
+        {
+          "value": "₹3,000–5,000",
+          "label": "monthly stipend offered by a WFH video-editing internship (Internshala)"
+        },
+        {
+          "value": "₹5,000",
+          "label": "monthly stipend for a social-media manager intern in Delhi (Internshala)"
+        },
+        {
+          "value": "50",
+          "label": "India video-editing and social-media job posts in our Indeed sample (25 each)"
+        },
+        {
+          "value": "₹1,500–2,300",
+          "label": "weekly pay for a freelance video editor role — for a full YouTube channel"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "job",
+          "type": "Internshala listing",
+          "source": "Creatosaurus",
+          "quote": "1. Editing long and short form videos 2. Work on video editing with Adobe Premiere Pro, Adobe",
+          "meta": "Video Editing/Making · Work from home · ₹ 3,000 - 5,000 /month · 3 Months",
+          "url": "https://internshala.com/internship/detail/work-from-home-video-editing-making-internship-at-creatosaurus1798438535"
+        },
+        {
+          "kind": "job",
+          "type": "Internshala listing",
+          "source": "Yourchitt",
+          "quote": "Yourchitt is seeking a social media manager intern to help plan, create, and evaluate engaging",
+          "meta": "Social Media Manager · Delhi · ₹ 5,000 /month · 3 Months",
+          "url": "https://internshala.com/internship/detail/social-media-manager-internship-in-delhi-at-yourchitt1796378929"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "YMGrad Associates",
+          "quote": "*Freelance Video Editor (Study Abroad Niche)* We are looking for a creative, independent *Freelance Video Editor* to help us scale our YouTube presence. You will be responsible for transforming raw footage into high-retention, polished videos that help students navigate their global education journe…",
+          "meta": "Freelance Video Editor · Remote · ₹1,500 - ₹2,300 a week",
+          "url": "https://in.indeed.com/viewjob?jk=5ce4ee2e1dea6c5d"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "The CreatorEdits",
+          "quote": "About The CreatorEdits The CreatorEdits is a fast-growing talent management and influencer marketing agency that connects brands with creators across Instagram, YouTube, and emerging digital platforms.…",
+          "meta": "Social Media Executive · Delhi · ₹10,000 - ₹30,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=6c6e199c3f6d6a57"
+        },
+        {
+          "kind": "job",
+          "type": "Indeed job post",
+          "source": "SANJAY ELECTRICALS (JIVAH)",
+          "quote": "1.Create engaging social media creatives, reels, and digital marketing content. 2.Use AI tools to generate creative designs, images, videos, and visual concepts. 3.Work on CorelDRAW for designing and editing marketing materials.…",
+          "meta": "Graphic Designer · West Bengal · ₹20,000 - ₹35,000 a month",
+          "url": "https://in.indeed.com/viewjob?jk=33d6f58cb4b30e7c"
+        },
+        {
+          "kind": "job",
+          "type": "Internshala listing",
+          "source": "AlignedLabs",
+          "quote": "As a Video Editing/Making Intern at AlignedLabs, you’ll help turn raw footage and creative bri",
+          "meta": "Video Editing/Making · Mumbai · ₹ 4,000 - 15,000 /month · 3 Months",
+          "url": "https://internshala.com/internship/detail/video-editing-making-internship-in-mumbai-at-alignedlabs1797935351"
+        }
+      ],
+      "evidenceLabel": "20 Internshala listings + 50 Indeed job posts mined (Dec 2026)",
+      "whoSuffers": [
+        "College students and freshers taking low-paid internships",
+        "Local businesses that need reels but can't afford ₹30k agency retainers",
+        "Freelance editors competing with ₹3k/month interns",
+        "Small D2C brands"
+      ],
+      "whyNow": "Reels are the main discovery channel for Indian SMBs and D2C brands, but agency retainers cost ₹25k–1L/month. AI editing, templated scripts and creator routing let a small team produce localised reels at ₹3k–5k/month per client — while paying editors fairly per output.",
+      "problem": "There's a structural mismatch: local businesses need a steady stream of short-form video but only have budgets of ₹3,000–10,000/month; students and freelancers supply cheap labour because they need 'experience'. Neither side gets real value: businesses get inconsistent content, interns get exploited and churn.",
+      "gap": "A productised reel engine for local businesses: standardised shoot kit, script templates, AI-assisted editing and batch production, sold as a flat monthly subscription (₹2,999–4,999 for 12–16 reels). Editors are paid per reel with clear credits — not \"unpaid internships\".",
+      "build": {
+        "what": "LocalReel: a monthly reels subscription for cafes, gyms, salons, coaching centres and boutiques — customers send raw clips on WhatsApp and get 12–16 branded reels with captions, hooks and a posting calendar.",
+        "features": [
+          "WhatsApp clip intake with shoot checklist and shot prompts",
+          "AI script/hook generator localised to the business",
+          "Template-based editing with brand kit (fonts, colours, offers)",
+          "Monthly content calendar + best-time posting reminders",
+          "Editor marketplace: pay-per-reel with quality scoring, no unpaid work"
+        ],
+        "stack": [
+          "WhatsApp API",
+          "FFmpeg/CapCut templates + AI voiceovers",
+          "Canva/Figma templates",
+          "Node.js dashboard",
+          "Razorpay subscriptions"
+        ],
+        "monetization": [
+          "₹2,999–4,999/month per business (12–16 reels)",
+          "Add-ons: ad creatives and influencer collab sourcing",
+          "Franchise/multi-outlet plans",
+          "Editor marketplace commission"
+        ],
+        "validation": [
+          "Sign up 3 local businesses in one locality for a paid 2-week pilot at ₹999",
+          "Test a WhatsApp intake flow for 20 clips and measure turnaround time",
+          "Recruit 5 editors at ₹200–300/reel and track quality"
+        ]
+      },
+      "personas": [
+        "student",
+        "freelancer",
+        "founder",
+        "smallbiz"
+      ],
+      "skills": [
+        "content",
+        "growth",
+        "ops",
+        "ai"
+      ],
+      "tags": [
+        "Reels",
+        "Content",
+        "Local business",
+        "Internships"
+      ],
+      "professions": [
+        "Students",
+        "Freelance editors",
+        "Local business owners",
+        "D2C brands"
+      ],
+      "interests": [
+        "creator-economy",
+        "content",
+        "smb",
+        "marketing"
+      ],
+      "searchTerms": [
+        "video editing internship",
+        "social media internship",
+        "reels editor",
+        "local business marketing"
+      ],
+      "quote": {
+        "text": "1. Editing long and short form videos 2. Work on video editing with Adobe Premiere Pro, Adobe",
+        "source": "Creatosaurus",
+        "meta": "Video Editing/Making · Work from home · ₹ 3,000 - 5,000 /month · 3 Months"
+      }
+    },
+    {
+      "id": "unpaid-internship-trap",
+      "title": "Unpaid internships are free labour — and students can't verify the 'learning'",
+      "pitch": "From law firms to embassies, India's internship market runs on 'experience' instead of stipends. One unpaid intern was fired for refusing to do three jobs; a video-editing intern gets ₹3,000–5,000/month. Students can't tell real mentorship from exploitation.",
+      "sourceType": "work",
+      "category": "Careers & internships",
+      "scope": "India",
+      "difficulty": "Easy",
+      "buildTime": "2–4 weeks",
+      "heat": "hot",
+      "statLine": "6 news stories + 20 listings; Trends breakout: 'ISRO unpaid internship debate'",
+      "evidenceCount": 26,
+      "stats": [
+        {
+          "value": "Breakout",
+          "label": "Google Trends rise for 'isro unpaid internship debate' in India over 12 months"
+        },
+        {
+          "value": "₹3,000–5,000",
+          "label": "stipend on a work-from-home video-editing internship"
+        },
+        {
+          "value": "6 months",
+          "label": "unpaid term sought by one embassy internship that went viral (Hindustan Times)"
+        },
+        {
+          "value": "3 jobs",
+          "label": "what one unpaid intern said they were asked to do before being fired"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Education Times",
+          "quote": "Unpaid internships turn work experience into a financial burden for students",
+          "meta": "Education Times · Oct 2026",
+          "url": "https://www.educationtimes.com/news/unpaid-internships-turn-work-experience-into-a-financial-burden-for-students/articleshow/134964782.cms"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "ET Education",
+          "quote": "The internship paradox: Learning opportunity or low-cost labour?",
+          "meta": "ET Education · Jun 2026",
+          "url": "https://education.economictimes.indiatimes.com/news/higher-education/the-dark-side-of-internships-exploitation-or-opportunity-in-bengalurus-startup-scene/131926670"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "The Economic Times",
+          "quote": "Unpaid intern says company fired them for refusing to do ‘three jobs’; netizens react",
+          "meta": "The Economic Times · Oct 2026",
+          "url": "https://m.economictimes.com/news/new-updates/unpaid-intern-says-company-fired-them-for-refusing-to-do-three-jobs-netizens-react/articleshow/135071175.cms"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Hindustan Times",
+          "quote": "Israel Embassy seeks unpaid interns in India for six months, internet reacts | Trending",
+          "meta": "Hindustan Times · Jul 2026",
+          "url": "https://www.hindustantimes.com/trending/israel-embassy-seeks-unpaid-interns-in-india-for-six-months-internet-reacts-101782972666445.html"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "LawBeat",
+          "quote": "Question From A Law Student: Have Legal Internships Become An Unregulated System Of Free Labour?",
+          "meta": "LawBeat · Jun 2026",
+          "url": "https://lawbeat.in/event-corner/question-from-a-law-student-have-legal-internships-become-an-unregulated-system-of-free-labour-1605441"
+        },
+        {
+          "kind": "job",
+          "type": "Internshala listing",
+          "source": "Creatosaurus",
+          "quote": "1. Editing long and short form videos 2. Work on video editing with Adobe Premiere Pro, Adobe",
+          "meta": "Video Editing/Making · Work from home · ₹ 3,000 - 5,000 /month · 3 Months",
+          "url": "https://internshala.com/internship/detail/work-from-home-video-editing-making-internship-at-creatosaurus1798438535"
+        },
+        {
+          "kind": "news",
+          "type": "Google Trends (India)",
+          "source": "Google Trends",
+          "quote": "Related searches for \"unpaid internship\" in India over 12 months: isro unpaid internship debate (100), unpaid internship meaning (59).",
+          "meta": "Top & rising queries · IN · today 12-m",
+          "url": "https://trends.google.com/trends/explore?q=unpaid%20internship&date=today%2012-m&geo=IN"
+        }
+      ],
+      "evidenceLabel": "News, Internshala listing & Google Trends (India)",
+      "evidenceNote": "News headlines (2026), an Internshala listing and Google Trends related queries for India. Headlines link to the original articles; listing links to Internshala.",
+      "whoSuffers": [
+        "Tier-2/3 college students who can't afford to work for free",
+        "Law, media and design students",
+        "Freshers tricked by 'learning opportunity' listings",
+        "Parents funding their child's 'internship' commute and rent"
+      ],
+      "whyNow": "The ISRO unpaid-internship debate went breakout on Google Trends in India and viral stories keep landing (an embassy seeking unpaid interns for 6 months; an intern fired for refusing three jobs). Students are angry, and colleges are under pressure to show placement outcomes.",
+      "problem": "Internship listings don't disclose whether a role is paid, how many hours are expected, or what the work actually is. Students accept unpaid or near-unpaid roles for 'experience', then do full-time work with no mentorship, and have no structured way to report exploitation or compare offers.",
+      "gap": "A verified internship review layer: stipend and hours disclosed upfront, verified reviews from past interns (with proof), and a paid micro-project marketplace for students who need income. Complement it with a browser extension that flags unpaid listings and estimates a fair stipend by role and city.",
+      "build": {
+        "what": "InternTruth: an extension + community where students see verified stipends, hours and reviews for any internship, auto-flag unpaid listings, and get matched to paid micro-internships from SMBs (₹2,000–10,000, 1–2 weeks).",
+        "features": [
+          "Browser extension showing stipend, hours and review data on Internshala/LinkedIn job pages",
+          "Anonymous verified reviews (proof via offer letter or email)",
+          "Stipend fairness estimator by role and city",
+          "Paid micro-internship board with escrow payments",
+          "Exploitation report pack: templates for college placement cells and authorities"
+        ],
+        "stack": [
+          "Chrome extension",
+          "Next.js",
+          "Supabase",
+          "Razorpay escrow",
+          "LLM for JD parsing"
+        ],
+        "monetization": [
+          "Free reviews; paid micro-internship fee (10–15%)",
+          "Employer verified badge (paid)",
+          "College placement-cell dashboard licence",
+          "Sponsored paid internships"
+        ],
+        "validation": [
+          "Collect 100 internship reviews from college WhatsApp groups in 2 weeks",
+          "Launch the extension to one campus and measure installs and reviews",
+          "Post 5 micro-gigs and see if students complete them for ₹2,000–5,000"
+        ]
+      },
+      "personas": [
+        "student",
+        "jobseeker",
+        "freelancer",
+        "founder"
+      ],
+      "skills": [
+        "content",
+        "growth",
+        "code",
+        "ops"
+      ],
+      "tags": [
+        "Internships",
+        "Students",
+        "Stipends",
+        "Transparency"
+      ],
+      "professions": [
+        "College students",
+        "Freshers",
+        "Career switchers",
+        "Parents"
+      ],
+      "interests": [
+        "careers",
+        "internships",
+        "education",
+        "transparency"
+      ],
+      "searchTerms": [
+        "unpaid internship",
+        "internship stipend",
+        "isro unpaid internship",
+        "video editing internship",
+        "internship review"
+      ],
+      "quote": {
+        "text": "Unpaid internships turn work experience into a financial burden for students",
+        "source": "Education Times",
+        "meta": "Education Times · Oct 2026"
+      }
+    },
+    {
+      "id": "upi-fraud-recovery",
+      "title": "UPI fraud victims lose twice: once to scammers, once to the recovery maze",
+      "pitch": "₹1,701 crore was lost to UPI fraud in April–November 2026 across 19.45 lakh cases, per NDTV Profit/Sequretek. Victims report to 1930 and freeze the beneficiary account — then wait months, get contradictory bank responses, or hire a lawyer to recover ₹14,600.",
+      "sourceType": "world",
+      "category": "Money, fraud & insurance",
+      "scope": "India (all states)",
+      "difficulty": "Medium",
+      "buildTime": "3–4 weeks",
+      "heat": "hot",
+      "statLine": "28 evidence points: Indian Reddit threads, 6 news reports, X posts & Google Trends",
+      "evidenceCount": 28,
+      "stats": [
+        {
+          "value": "₹1,701 cr",
+          "label": "UPI fraud in Apr–Nov 2026 across 19.45 lakh cases, as quoted on X by Sequretek citing NDTV Profit"
+        },
+        {
+          "value": "First 3 days",
+          "label": "the window that decides how much of a UPI scam you can recover (Economic Times)"
+        },
+        {
+          "value": "₹25,000",
+          "label": "small-fraud cover under RBI's new rules from 1 Jan 2027, per posts on X"
+        },
+        {
+          "value": "₹14.6k–34.5k",
+          "label": "amounts victims are trying to recover in the Reddit threads we mined"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "forum",
+          "type": "Reddit",
+          "source": "r/LegalAdviceIndia",
+          "quote": "UPI fraud of ₹14,600 reported to cybercrime cell. Beneficiary is asking me to remove the account hold before refunding",
+          "meta": "61 upvotes · 17 comments · Oct 2026",
+          "url": "https://www.reddit.com/r/LegalAdviceIndia/comments/1xi7muf/upi_fraud_of_14600_reported_to_cybercrime_cell/"
+        },
+        {
+          "kind": "forum",
+          "type": "Reddit",
+          "source": "r/IndianCyberHub",
+          "quote": "Lost ₹34,500 in a UPI scam today. Reported it to 1930 — what legal steps should I take next?",
+          "meta": "8 upvotes · 17 comments · Nov 2026",
+          "url": "https://www.reddit.com/r/IndianCyberHub/comments/1xsmdpj/lost_34500_in_a_upi_scam_today_reported_it_to/"
+        },
+        {
+          "kind": "forum",
+          "type": "Reddit",
+          "source": "r/IndianCyberHub",
+          "quote": "₹25,000 Lost in UPI Fraud – Beneficiary Account Reportedly Frozen. How Can I Get My Money Back?",
+          "meta": "3 upvotes · 17 comments · Dec 2026",
+          "url": "https://www.reddit.com/r/IndianCyberHub/comments/1yn2ytp/25000_lost_in_upi_fraud_beneficiary_account/"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "The Economic Times",
+          "quote": "Lost money to a UPI scam? The first 3 days could decide how much you can recover",
+          "meta": "The Economic Times · Nov 2026",
+          "url": "https://m.economictimes.com/wealth/save/lost-money-to-a-upi-scam-the-first-3-days-could-decide-how-much-you-can-recover/articleshow/135537164.cms"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "The Financial Express",
+          "quote": "Man loses over Rs 99,000 in UPI fraud; bank told to refund Rs 1.5 lakh after 5 years",
+          "meta": "The Financial Express · Nov 2026",
+          "url": "https://www.financialexpress.com/legal/man-loses-over-rs-99000-in-upi-fraud-bank-told-to-refund-rs-1-5-lakh-after-five-years-legal-fight/4374339/"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Livemint",
+          "quote": "UPI PIN alone doesn't prove transaction consent: Telangana consumer commission orders SBI to pay ₹85,000- key details",
+          "meta": "Livemint · Nov 2026",
+          "url": "https://www.livemint.com/money/upi-pin-alone-doesnt-prove-transaction-consent-telangana-consumer-commission-orders-sbi-to-pay-85-000-key-details-11795023315198.html"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "NDTV Profit",
+          "quote": "Lost Money To Cyber Fraud? Here’s What RBI’s New Jan 1 Rules Mean For Your Refund: Check UPI, ATM Norms",
+          "meta": "NDTV Profit · Dec 2026",
+          "url": "https://www.ndtvprofit.com/business/lost-money-to-cyber-fraud-here-s-what-rbi-s-new-jan-1-rules-mean-for-your-refund-check-upi-atm-norms-12512204"
+        },
+        {
+          "kind": "social",
+          "type": "Post on X",
+          "source": "@sequretek_sqtk",
+          "quote": "Live at 12:30 PM today: Sequretek Co-Founder & CEO Pankit Desai on @NDTVProfit Are banks' systems really safe? Can safeguards keep up with UPI fraud (Rs 1,701 crore, 19.45 lakh cases, Apr to Nov)? #BankingSecurity #CyberSecurity #UPIFraud",
+          "meta": "Dec 2026 · 1 likes",
+          "url": "https://x.com/sequretek_sqtk/status/2137438507702567137",
+          "date": "2026-12-28"
+        },
+        {
+          "kind": "social",
+          "type": "Post on X",
+          "source": "@deebakece",
+          "quote": "From 1 Jan, RBI fraud cover up to ₹25,000 is welcome. But why make SMS alerts optional for payments ≤₹500? Small frauds hit poor people hardest. Protect them fully, @RBI. #DC_Finance #RBI #UPI #BankFraud #India https://t.co/LOBMFwyJzJ",
+          "meta": "Dec 2026 · 0 likes",
+          "url": "https://x.com/deebakece/status/2137451048851685712",
+          "date": "2026-12-28"
+        },
+        {
+          "kind": "social",
+          "type": "Post on X",
+          "source": "@click2tips",
+          "quote": "@KotakCares @KotakBankLtd Repeated fraud complaints, yet no satisfactory resolution. Unauthorized UPI transactions have compromised my account security. I demand immediate action, a formal investigation and a written response. Stop delaying!",
+          "meta": "Dec 2026 · 0 likes",
+          "url": "https://x.com/click2tips/status/2137430330906992992",
+          "date": "2026-12-28"
+        }
+      ],
+      "evidenceLabel": "Indian Reddit posts, news, X posts and Google Trends (2026)",
+      "evidenceNote": "Reddit posts from r/LegalAdviceIndia and r/IndianCyberHub, news headlines, X posts and Google Trends related queries (Dec 2026). Quotes are real public posts, lightly trimmed.",
+      "whoSuffers": [
+        "Students and gig workers who lose a month's income",
+        "Small traders and shopkeepers hit by QR/collect-request scams",
+        "Senior citizens targeted by screen-sharing scams",
+        "Anyone who reported to 1930 and is stuck waiting for the bank"
+      ],
+      "whyNow": "RBI's new rules from 1 January 2027 expand small-fraud compensation (up to ₹25,000) and change SMS-alert norms, but victims still have to file and follow up themselves. Consumer commissions are ordering banks to pay (₹85,000 in Telangana), giving a growing body of precedent an AI copilot can cite.",
+      "problem": "When a UPI fraud happens, a victim must act within minutes (call 1930, file NCRP, inform the bank, freeze the beneficiary account) and then chase the bank, cyber cell and Ombudsman for months. Most people don't know the deadlines, evidence needed, or escalation ladder; many give up or pay lawyers more than the lost amount.",
+      "gap": "A guided recovery copilot that works in the first 3 days and after: interactive checklist for 1930/NCRP/bank, auto-generated complaint and account-hold letters, deadline tracker, RBI Ombudsman escalation, and precedent search. Revenue from flat packs/success fees and legal-aid partnerships.",
+      "build": {
+        "what": "UPIRecover: a WhatsApp/app copilot that walks a victim through 1930, the cybercrime portal and the bank hold request in under 10 minutes, generates every letter, tracks the bank's clock, and escalates to the RBI Ombudsman with precedents.",
+        "features": [
+          "First-10-minutes emergency flow: 1930 call, NCRP complaint, bank hotline and written intimation",
+          "Auto-drafted account-hold and transaction-dispute letters",
+          "Case dashboard with deadlines (bank response, Ombudsman eligibility)",
+          "Precedent library of consumer commission orders (₹85k Telangana, ₹1.5L Chandigarh)",
+          "Optional ₹49–99 escalation pack or success fee"
+        ],
+        "stack": [
+          "WhatsApp Cloud API",
+          "Next.js",
+          "LLM for drafting",
+          "Supabase",
+          "Razorpay"
+        ],
+        "monetization": [
+          "Flat ₹99–199 per case for the document pack",
+          "Success fee (10–15%) on the recovered amount",
+          "Partnerships with cyber-lawyers and consumer NGOs",
+          "B2B employee financial-safety benefit"
+        ],
+        "validation": [
+          "Post a free 'UPI fraud recovery checklist' on Reddit/X and track how many people DM for help",
+          "Hand-hold 10 real cases and measure recovery rate and time",
+          "Interview 2 cyber lawyers to price escalation support"
+        ]
+      },
+      "personas": [
+        "anyone",
+        "student",
+        "professional",
+        "founder",
+        "smallbiz"
+      ],
+      "skills": [
+        "ai",
+        "code",
+        "content",
+        "growth"
+      ],
+      "tags": [
+        "UPI fraud",
+        "Cybercrime",
+        "Recovery",
+        "Consumer rights"
+      ],
+      "professions": [
+        "Students",
+        "Small traders",
+        "Senior citizens",
+        "Working professionals"
+      ],
+      "interests": [
+        "fraud",
+        "payments",
+        "legal",
+        "ai"
+      ],
+      "searchTerms": [
+        "upi fraud refund",
+        "1930 complaint",
+        "money deducted upi",
+        "cyber crime complaint",
+        "upi fraud recovery"
+      ],
+      "quote": {
+        "text": "UPI fraud of ₹14,600 reported to cybercrime cell. Beneficiary is asking me to remove the account hold before refunding",
+        "source": "r/LegalAdviceIndia",
+        "meta": "61 upvotes · 17 comments · Oct 2026"
+      }
+    },
+    {
+      "id": "health-claim-rejection-appeal",
+      "title": "Health insurance claims rejected in 20 minutes — then patients fight for years",
+      "pitch": "A 10-year Star Health customer's cataract claim rejected over a 'limit'; Care Health and Aditya Birla claimants chasing money after submitting every document; a 75-year-old told to fight Max Bupa in court over a ₹10 lakh cardiac claim. Claim rejection is now a middle-class crisis.",
+      "sourceType": "world",
+      "category": "Money, fraud & insurance",
+      "scope": "India (all states)",
+      "difficulty": "Medium",
+      "buildTime": "4–6 weeks",
+      "heat": "hot",
+      "statLine": "22 evidence points: 15 X posts, 6 news reports & Trends 'health insurance claim'",
+      "evidenceCount": 22,
+      "stats": [
+        {
+          "value": "28 / 100",
+          "label": "average Google Trends interest in 'health insurance claim' in India over 12 months (peak 100)"
+        },
+        {
+          "value": "20 minutes",
+          "label": "time in which one cashless claim was rejected, per a post on X"
+        },
+        {
+          "value": "₹10 lakh",
+          "label": "cardiac claim a consumer court ordered Max Bupa to pay a 75-year-old, plus interest (per X)"
+        },
+        {
+          "value": "5+ years",
+          "label": "continuous policy renewal that didn't stop one insurer from rejecting a claim"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "social",
+          "type": "Post on X",
+          "source": "@BeshakIN",
+          "quote": "A health insurance claim rejected within just 20 minutes! The insured suffered a fracture after falling at home. However, Star Health rejected the cashless claim because the medical records mentioned social consumption of alcohol. But was there any evidence linking alcohol consumption to the injury?…",
+          "meta": "Dec 2026 · 11 likes",
+          "url": "https://x.com/BeshakIN/status/2136801812707713496",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "social",
+          "type": "Post on X",
+          "source": "@DurgaPrasannaM1",
+          "quote": "@StarHealthIns Star Health insurance is the way you deal with long standing customers. We are customers of star health for more than 10 years. My mother’s claim for cashless cataract surgery is rejected saying annual limit is exhausted when we have spent only Rs 25000 this year and sum insured is Rs 20 lakhs.…",
+          "meta": "Dec 2026 · 1 likes",
+          "url": "https://x.com/DurgaPrasannaM1/status/2137486606961610954",
+          "date": "2026-12-28"
+        },
+        {
+          "kind": "social",
+          "type": "Post on X",
+          "source": "@saketh_i",
+          "quote": "@careinsuranceIN @policybazaar @CareHealthIndia Absolutely pathetic service from Care Health Insurance! How long are customers supposed to beg for THEIR OWN CLAIM MONEY? I raised a reimbursement claim on October 15, and for the last 3 MONTHS, I've been running behind your team with ZERO proper communication or resolution.…",
+          "meta": "Dec 2026 · 0 likes",
+          "url": "https://x.com/saketh_i/status/2137440938087821751",
+          "date": "2026-12-28"
+        },
+        {
+          "kind": "social",
+          "type": "Post on X",
+          "source": "@AdityaD_Shah",
+          "quote": "🚨 The health insurance policy had been renewed continuously for over 5 years. Yet, the Manipal Cigna rejected the claim. Can an insurer still do that? A Kakinada Consumer Court ruling that every policyholder must know 👇 https://t.co/vkVrpEwBQw",
+          "meta": "Dec 2026 · 106 likes",
+          "url": "https://x.com/AdityaD_Shah/status/2136655665297084621",
+          "date": "2026-12-26"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "The Ken",
+          "quote": "Your health insurer rejected your claim. The cash-strapped hospital may have nudged it",
+          "meta": "The Ken · Feb 2026",
+          "url": "https://the-ken.com/newsletter/make-india-competitive-again/your-health-insurer-rejected-your-claim-the-cash-strapped-hospital-may-have-nudged-it/"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Value Research",
+          "quote": "Does this fix India’s claim-rejection mess?",
+          "meta": "Value Research · Jun 2026",
+          "url": "https://www.valueresearchonline.com/stories/228817/health-insurance-cashless-claim-rejection-managed-care-model/"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "ET HealthWorld",
+          "quote": "IRDAI Moves to Make Health Claims More Transparent, Enable Real-time Tracking",
+          "meta": "ET HealthWorld · Nov 2026",
+          "url": "https://health.economictimes.indiatimes.com/news/insurance/irdai-moves-to-make-health-claims-more-transparent-enable-real-time-tracking/136152017"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Business Standard",
+          "quote": "Health insurance claim rejections: Check coverage, exclusions first",
+          "meta": "Business Standard · Apr 2026",
+          "url": "https://www.business-standard.com/finance/personal-finance/health-insurance-claim-rejections-check-coverage-exclusions-first-126040600675_1.html"
+        },
+        {
+          "kind": "news",
+          "type": "Google Trends (India)",
+          "source": "Google Trends",
+          "quote": "Related searches for \"health insurance claim\" in India over 12 months: health insurance claim ratio (100), claim settlement ratio health insurance (86), care health insurance claim (60), star health insurance claim (52).",
+          "meta": "Top & rising queries · IN · today 12-m",
+          "url": "https://trends.google.com/trends/explore?q=health%20insurance%20claim&date=today%2012-m&geo=IN"
+        }
+      ],
+      "evidenceLabel": "15 X posts, 6 news reports and Google Trends (India)",
+      "evidenceNote": "Posts on X (Dec 2026), news headlines (2026) and Google Trends related queries for India. Quotes are real public posts, lightly trimmed.",
+      "whoSuffers": [
+        "Middle-class families facing ₹5–10 lakh hospital bills",
+        "Senior citizens with chronic conditions",
+        "Policyholders who bought through agents without understanding exclusions",
+        "Patients in Tier-2/3 cities with cashless network gaps"
+      ],
+      "whyNow": "IRDAI is pushing real-time claim tracking and transparency (Nov 2026), and consumer courts are awarding interest and damages. People now post rejections on X within hours — yet most policyholders still don't know how to match their policy T&C against the rejection reason. An AI appeal copilot has never been more timely.",
+      "problem": "Health insurers reject or part-pay claims citing exclusions, room-rent caps, 'congenital' or 'pre-existing' clauses and non-disclosure. Patients don't get a clause-level explanation, don't know the insurer's own grievance and Ombudsman timelines, and lawyers cost more than many claims.",
+      "gap": "An AI claim-appeal copilot: upload policy PDF, rejection letter and hospital docs; it finds the exact clause the insurer used, checks it against IRDAI rules and the policy wording, drafts the insurer grievance and IRDAI Bima Bharosa/Ombudsman complaint, and tracks deadlines. Consumer-commission precedents can be cited automatically.",
+      "build": {
+        "what": "ClaimSaathi: a document-in, appeal-out copilot for rejected or underpaid health claims — clause analysis, appeal letter, Ombudsman filing pack and deadline tracker, with optional expert review.",
+        "features": [
+          "Policy + rejection letter upload → clause vs reason mismatch analysis",
+          "Auto-drafted insurer grievance and Ombudsman complaint",
+          "Deadline tracker (insurer 15/30 days, Ombudsman timelines)",
+          "Precedent and IRDAI circular library with citations",
+          "Human expert add-on (tie-up with consumer lawyers)"
+        ],
+        "stack": [
+          "Next.js",
+          "LLM + OCR + RAG on policy docs",
+          "Supabase",
+          "Razorpay",
+          "WhatsApp"
+        ],
+        "monetization": [
+          "Flat ₹299–499 per appeal pack",
+          "15–20% success fee on recovered amount",
+          "Employee benefit plan via HR/insurtech partnerships",
+          "Expert review upsell"
+        ],
+        "validation": [
+          "Run 5 real rejection letters from X/Reddit through a manual AI pipeline and check clause accuracy",
+          "Offer free appeals to 10 people posting rejections on X",
+          "Talk to 2 consumer lawyers and 1 IRDAI Ombudsman practitioner"
+        ]
+      },
+      "personas": [
+        "anyone",
+        "professional",
+        "founder",
+        "student"
+      ],
+      "skills": [
+        "ai",
+        "content",
+        "code",
+        "growth"
+      ],
+      "tags": [
+        "Health insurance",
+        "Claims",
+        "Appeals",
+        "IRDAI"
+      ],
+      "professions": [
+        "Patients",
+        "Senior citizens",
+        "Working professionals",
+        "Policyholders"
+      ],
+      "interests": [
+        "insurance",
+        "health",
+        "legal",
+        "ai"
+      ],
+      "searchTerms": [
+        "health insurance claim rejected",
+        "cashless claim rejected",
+        "insurance claim appeal",
+        "ombudsman insurance",
+        "claim settlement ratio"
+      ],
+      "quote": {
+        "text": "A health insurance claim rejected within just 20 minutes! The insured suffered a fracture after falling at home. However, Star Health rejected the cashless claim because the medical records mentioned social consumption of alcohol. But was there any evidence linking alcohol consumption to the injury?…",
+        "source": "@BeshakIN",
+        "meta": "Dec 2026 · 11 likes"
+      }
+    },
+    {
+      "id": "elderly-care-india",
+      "title": "150 million seniors, no coordinated care — and their children manage from another time zone",
+      "pitch": "India's elderly population is heading to nearly 150 million with no coordinated care system. 'Old age home near me' hits 100/100 on Google Trends; news calls out care gaps and a booming organised market. NRI children manage doctor visits, medicines and emergencies over 2 AM calls.",
+      "sourceType": "world",
+      "category": "Health & care",
+      "scope": "India (metros + Tier-2/NRI families)",
+      "difficulty": "Hard",
+      "buildTime": "6–8 weeks",
+      "heat": "rising",
+      "statLine": "13 evidence points: 6 news reports, caregiver forums & Trends 'old age home near me'",
+      "evidenceCount": 13,
+      "stats": [
+        {
+          "value": "~150 million",
+          "label": "elderly people in India with no coordinated care plan (TheWire, Dec 2026)"
+        },
+        {
+          "value": "100 / 100",
+          "label": "Google Trends peak for 'old age home near me'; also top searches for Chennai, Delhi, Pune & Bengaluru"
+        },
+        {
+          "value": "28 / 100",
+          "label": "average 12-month Google Trends interest for 'old age home' in India (peak 35)"
+        },
+        {
+          "value": "46 / 100",
+          "label": "relative search interest for 'free old age home' — affordability is a top worry"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "TheWire.in",
+          "quote": "With an Elderly Population of Nearly 150 Million, India Has No Coordinated Plan to Care For Them",
+          "meta": "TheWire.in · Dec 2026",
+          "url": "https://m.thewire.in/article/government/with-an-elderly-population-of-nearly-150-million-india-has-no-coordinated-plan-to-care-for-them"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Business Standard",
+          "quote": "India's ageing population fuels demand for organised elder care ecosystem",
+          "meta": "Business Standard · Jul 2026",
+          "url": "https://www.business-standard.com/industry/news/india-ageing-population-demand-organised-elder-care-ecosystem-126071400785_1.html"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Frontline Magazine",
+          "quote": "India’s Elderly Boom: Care Gaps and Policy Failures",
+          "meta": "Frontline Magazine · Apr 2026",
+          "url": "https://frontline.thehindu.com/the-nation/india-ageing-crisis-elderly-care/article70775306.ece"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "IBEF",
+          "quote": "India’s Growing Senior Care Needs: New Businesses and Services",
+          "meta": "IBEF · Oct 2026",
+          "url": "https://www.ibef.org/research/case-study/india-s-growing-senior-care-needs-new-businesses-and-services"
+        },
+        {
+          "kind": "forum",
+          "type": "Reddit",
+          "source": "r/AgingParents",
+          "quote": "So tired of elderly parents",
+          "meta": "131 upvotes · 40 comments · Dec 2026",
+          "url": "https://www.reddit.com/r/AgingParents/comments/1ys8oh8/so_tired_of_elderly_parents/"
+        },
+        {
+          "kind": "forum",
+          "type": "Reddit",
+          "source": "r/eldercare",
+          "quote": "Caring for elderly parents has completely changed my life… anyone else feel like they’re drowning sometimes?",
+          "meta": "187 upvotes · 145 comments · May 2025",
+          "url": "https://www.reddit.com/r/eldercare/comments/1kvn2c8/caring_for_elderly_parents_has_completely_changed/"
+        },
+        {
+          "kind": "news",
+          "type": "Google Trends (India)",
+          "source": "Google Trends",
+          "quote": "Related searches for \"old age home\" in India over 12 months: old age home near me (100), free old age home (46), old age home chennai (31), old age home delhi (31).",
+          "meta": "Top & rising queries · IN · today 12-m",
+          "url": "https://trends.google.com/trends/explore?q=old%20age%20home&date=today%2012-m&geo=IN"
+        }
+      ],
+      "evidenceLabel": "News (2026), global caregiver forums & Google Trends (India)",
+      "evidenceNote": "News headlines about India's elder-care gap, two high-engagement caregiver threads from global Reddit communities, and Google Trends related queries for India.",
+      "whoSuffers": [
+        "NRI children managing parents in India",
+        "Working children living in another Indian city",
+        "Bed-bound or single seniors with no full-time caregiver",
+        "Senior couples in Tier-2/3 towns"
+      ],
+      "whyNow": "India's senior population is growing faster than any care infrastructure; Business Standard and IBEF flag an 'organised elder care ecosystem' opportunity, and searches like 'old age home near me' and 'free old age home' keep rising. Remote-work and NRI wealth make families willing to pay for trustworthy managed care.",
+      "problem": "Elder care in India is informal: a neighbour, a reluctant relative, or an unvetted attendant. Adult children living far away have no visibility into medicines, doctor visits, food, safety or emergencies. Old-age homes are feared and hard to compare; home-nursing agencies are opaque and unreliable.",
+      "gap": "A managed elder-care layer with verified local partners: tele-verification of the parent's wellbeing, medicine home delivery, doctor and vaccine visits, bill payments, and a weekly WhatsApp care report. Trust is the product, not the staffing. NRI families are the highest willingness-to-pay segment.",
+      "build": {
+        "what": "CareBridge: a care concierge and dashboard for families caring for parents in India — vetted attendant visits with check-ins, medicine delivery reminders, teleconsults, emergency escalation and a monthly health report for NRI children.",
+        "features": [
+          "Verified local care partners (attendants, nurses, labs, pharmacies)",
+          "Weekly visit + photo check-in shared on WhatsApp",
+          "Medicine reminders, lab tests and doctor appointments",
+          "24×7 emergency escalation and hospital admission support",
+          "Family dashboard with bills, reports and care plan"
+        ],
+        "stack": [
+          "WhatsApp Business API",
+          "Next.js dashboard",
+          "Razorpay / payment links",
+          "Partner ops CRM (Airtable)",
+          "LLM summariser for care reports"
+        ],
+        "monetization": [
+          "Monthly care plans — ₹2,999–9,999 depending on level",
+          "One-time services — doctor visit, lab pickup, emergency",
+          "Annual NRI family plan",
+          "Assisted-living and old-age-home discovery commissions"
+        ],
+        "validation": [
+          "Interview 15 NRI families (Reddit/LinkedIn/WhatsApp) about current parent-care arrangements and budget",
+          "Run a white-glove pilot with 5 families in one city using partner attendants",
+          "Partner with 2 home-nursing agencies on per-visit commission"
+        ]
+      },
+      "personas": [
+        "anyone",
+        "professional",
+        "founder",
+        "freelancer"
+      ],
+      "skills": [
+        "ops",
+        "growth",
+        "code",
+        "content"
+      ],
+      "tags": [
+        "Elder care",
+        "NRI",
+        "Ageing",
+        "Care concierge"
+      ],
+      "professions": [
+        "NRI children",
+        "Working professionals",
+        "Senior citizens",
+        "Caregivers"
+      ],
+      "interests": [
+        "health",
+        "ageing",
+        "care",
+        "nri"
+      ],
+      "searchTerms": [
+        "old age home near me",
+        "elder care india",
+        "caretaker for parents",
+        "nri parents care",
+        "home nursing"
+      ],
+      "quote": {
+        "text": "With an Elderly Population of Nearly 150 Million, India Has No Coordinated Plan to Care For Them",
+        "source": "TheWire.in",
+        "meta": "TheWire.in · Dec 2026"
+      }
+    },
+    {
+      "id": "ev-charging-apartments",
+      "title": "EV owners can't charge at home: basements banned, RWAs blocking, no 'right to charge'",
+      "pitch": "EV buyers in Indian apartments are being told they can't install a charger in their own parking slot — bans in basements, cautious RWAs, wiring and cost disputes. News calls for a statutory 'Right to Charge'; apartments are stalling the EV revolution.",
+      "sourceType": "world",
+      "category": "Housing & societies",
+      "scope": "India (metros & Tier-1)",
+      "difficulty": "Medium",
+      "buildTime": "4–6 weeks",
+      "heat": "rising",
+      "statLine": "6 major 2026 India reports on apartment EV charging bottlenecks",
+      "evidenceCount": 6,
+      "stats": [
+        {
+          "value": "6",
+          "label": "major India reports in 2026 on apartment EV charging bottlenecks we mined"
+        },
+        {
+          "value": "Banned",
+          "label": "private EV chargers being blocked in basements by housing societies (CarAndBike, Jun 2026)"
+        },
+        {
+          "value": "Mandatory",
+          "label": "EV charging in apartments moving towards a mandate (Metro India, Apr 2026)"
+        },
+        {
+          "value": "No law yet",
+          "label": "India has no statutory 'right to charge' — experts say it needs one (Down To Earth)"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "CarAndBike",
+          "quote": "Banned in the Basement? Why Indian Housing Societies Are Blocking Private EV Home Chargers",
+          "meta": "CarAndBike · Jun 2026",
+          "url": "https://www.carandbike.com/articles/banned-in-the-basement-why-indian-housing-societies-are-blocking-private-ev-home-chargers-3220723"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "The Hindu",
+          "quote": "EV charging in apartment communities: shared infrastructure or individual charging points?",
+          "meta": "The Hindu · Jul 2026",
+          "url": "https://www.thehindu.com/news/cities/chennai/ev-charging-in-apartment-communities-shared-infrastructure-or-individual-charging-points/article71209363.ece"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Down To Earth",
+          "quote": "Beyond the Courts: Why India needs a statutory “Right to Charge” to fuel its EV revolution",
+          "meta": "Down To Earth · Jun 2026",
+          "url": "https://www.downtoearth.org.in/air/beyond-the-courts-why-india-needs-a-statutory-right-to-charge-to-fuel-its-ev-revolution"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Deccan Herald",
+          "quote": "Bengaluru apartments, RWAs tread with caution on EV charging",
+          "meta": "Deccan Herald · May 2026",
+          "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-apartments-rwas-tread-with-caution-on-ev-charging-4002297"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Team-BHP",
+          "quote": "Living with an EV in apartments: Real charging experiences from owners",
+          "meta": "Team-BHP · Apr 2026",
+          "url": "https://www.team-bhp.com/news/living-ev-apartments-real-charging-experiences-owners"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "https://www.metroindia.net/",
+          "quote": "EV charging to go mandatory in apartments",
+          "meta": "https://www.metroindia.net/ · Apr 2026",
+          "url": "https://www.metroindia.net/news/articlenews/ev-charging-to-go-mandatory-in-apartments-38343"
+        }
+      ],
+      "evidenceLabel": "6 India news reports mined (Apr–Jul 2026)",
+      "whoSuffers": [
+        "Apartment EV owners in metros",
+        "Housing societies and RWAs unsure about safety and load",
+        "EV buyers in Tier-2 cities where public charging is sparse",
+        "Landlords and tenants splitting charger costs"
+      ],
+      "whyNow": "EV sales are growing, but home charging — the cheapest and most convenient option — is stuck in RWA approvals and old buildings' electrical infrastructure. States are pushing mandates, and 2026 coverage shows societies still blocking chargers; a neutral installer/approval platform can standardise the process.",
+      "problem": "Installing an EV charger in an apartment needs RWA approval, load assessment, wiring from the meter to the parking slot, safety compliance and cost-sharing. Owners face arbitrary refusals, no standard process, and no trusted vendor — so some buy petrol cars despite wanting an EV.",
+      "gap": "A 'Right to Charge' toolkit and installation marketplace: an RWA-ready proposal pack (safety, load, metering, cost), empanelled electricians, load audit, shared-charger billing software for societies, and a community map of EV-friendly buildings.",
+      "build": {
+        "what": "ChargeNest: get society approval in two weeks with a ready RWA proposal pack and safety certificate, then book a vetted installer and split/share charging costs via an app — and find EV-ready apartments when house-hunting.",
+        "features": [
+          "Flat-specific proposal generator for RWAs (load, safety, billing)",
+          "Empanelled installer marketplace with standardised pricing",
+          "Shared charging billing (per-unit split) for societies",
+          "EV-friendly society certification and map",
+          "Subsidy and state policy tracker"
+        ],
+        "stack": [
+          "Next.js PWA",
+          "Partner CRM",
+          "Maps",
+          "Razorpay",
+          "WhatsApp"
+        ],
+        "monetization": [
+          "Installation lead fee/commission — ₹1,000–3,000 per install",
+          "Society billing SaaS — ₹999/month",
+          "EV-friendly society certification",
+          "Tie-ups with EV OEMs and charging companies"
+        ],
+        "validation": [
+          "Survey 30 apartment EV owners and 10 RWA secretaries on blockers",
+          "Close 3 charger installs with a local electrician partner as a pilot",
+          "Publish a free 'RWA EV charger proposal template' and measure downloads and leads"
+        ]
+      },
+      "personas": [
+        "founder",
+        "professional",
+        "smallbiz",
+        "anyone"
+      ],
+      "skills": [
+        "ops",
+        "growth",
+        "code",
+        "content"
+      ],
+      "tags": [
+        "EV charging",
+        "Housing societies",
+        "Clean energy",
+        "RWA"
+      ],
+      "professions": [
+        "EV owners",
+        "RWA members",
+        "Apartment buyers",
+        "Electricians"
+      ],
+      "interests": [
+        "energy",
+        "ev",
+        "housing",
+        "policy"
+      ],
+      "searchTerms": [
+        "ev charging apartment",
+        "ev charger society",
+        "rwa ev charging",
+        "home ev charging india"
+      ],
+      "quote": {
+        "text": "Banned in the Basement? Why Indian Housing Societies Are Blocking Private EV Home Chargers",
+        "source": "CarAndBike",
+        "meta": "CarAndBike · Jun 2026"
+      }
+    },
+    {
+      "id": "rent-deposit-dispute",
+      "title": "Landlords keep deposits: ₹52,000 deducted for 'lift usage' and 'AC service'",
+      "pitch": "A Bengaluru tenant had ₹52,000 cut from the deposit for 'lift usage' and 'AC service'; experts say deposit disputes are widespread. Most tenants don't know what landlords can legally deduct — or how to fight back without a lawyer.",
+      "sourceType": "world",
+      "category": "Housing & societies",
+      "scope": "India (metros & Tier-1)",
+      "difficulty": "Easy",
+      "buildTime": "2–4 weeks",
+      "heat": "rising",
+      "statLine": "6 India deposit-dispute reports mined; one ₹52,000 deduction went viral",
+      "evidenceCount": 6,
+      "stats": [
+        {
+          "value": "₹52,000",
+          "label": "deducted by a Bengaluru landlord for 'lift usage' and 'AC service' (Indian Express)"
+        },
+        {
+          "value": "11 months",
+          "label": "why most Indian rental agreements are 11 months — and why deposits become leverage (Swarajya)"
+        },
+        {
+          "value": "6",
+          "label": "India deposit-dispute explainers and reports we mined (Business Standard, Moneycontrol, Indian Express...)"
+        },
+        {
+          "value": "Model Tenancy Act",
+          "label": "framework states are slowly adopting, with deposit caps and dispute mechanisms"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "The Indian Express",
+          "quote": "Bengaluru landlord deducts Rs 52,000 from deposit citing ‘lift usage’ and ‘AC service’; tenant’s viral ordeal sparks debate",
+          "meta": "The Indian Express · Mar 2026",
+          "url": "https://indianexpress.com/article/trending/trending-in-india/bengaluru-tenant-landlord-security-52000-deposit-dispute-viral-video-10592578/"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Business Standard",
+          "quote": "Security deposit not refunded by landlord? Experts explain tenants' options",
+          "meta": "Business Standard · May 2026",
+          "url": "https://www.business-standard.com/finance/personal-finance/security-deposit-not-refunded-by-landlord-experts-explain-tenants-options-126051100815_1.html"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Moneycontrol.com",
+          "quote": "Security deposit disputes: What landlords can legally deduct and when tenants can take action",
+          "meta": "Moneycontrol.com · May 2026",
+          "url": "https://www.moneycontrol.com/news/business/personal-finance/security-deposit-disputes-what-landlords-can-legally-deduct-and-when-tenants-can-take-action-13915105.html"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Swarajya",
+          "quote": "Why India's Rental Market Runs On An Eleven-Month Hack",
+          "meta": "Swarajya · Apr 2026",
+          "url": "https://swarajyamag.com/legal/why-every-rental-agreement-in-india-is-eleven-months-long"
+        },
+        {
+          "kind": "news",
+          "type": "News",
+          "source": "Legal 500",
+          "quote": "From Informal Tenancies To Digital Compliance: How India’s Model Tenancy Framework Is Reshaping Rental Housing And Commercial Leasing",
+          "meta": "Legal 500 · Jan 1970",
+          "url": "https://www.legal500.com/intelligence/india/real-estate-and-construction/from-informal-tenancies-to-digital-compliance-how-indias-model-tenancy-framework-is-reshaping-rental-housing-and-commercial-leasing"
+        }
+      ],
+      "evidenceLabel": "6 India news reports and explainers mined (2026)",
+      "whoSuffers": [
+        "IT and startup workers relocating between cities",
+        "Students and bachelors renting flats",
+        "Tenants in informal 11-month agreements",
+        "Landlords who also face bad tenants (two-sided trust gap)"
+      ],
+      "whyNow": "Rents are rising and deposit disputes are going viral (₹52,000 for 'lift usage'). The Model Tenancy Act pushes formal agreements and deposit limits, and states are gradually adopting it. A move-in/move-out audit plus demand-notice tool rides this wave.",
+      "problem": "Rental deposits are often 2–6 months' rent, held informally. When a tenant leaves, landlords deduct arbitrary amounts with no proof of damage; tenants lack move-in photos, an inventory, legal knowledge of 'normal wear and tear', and the cost or time to sue. Most quietly forfeit the deposit.",
+      "gap": "A deposit-protection toolkit: a move-in condition audit (time-stamped photos and inventory report signed by both parties), a plain-English calculator of legal deductions in your state, and an auto-generated demand notice or consumer forum complaint if the deposit is withheld. Landlords can use the same audit as independent proof.",
+      "build": {
+        "what": "DepositDost: a mobile app that creates a signed move-in inventory with timestamped photos, stores your agreement and payment proof, and — if your landlord keeps the deposit — generates a legal demand notice and consumer forum complaint in minutes.",
+        "features": [
+          "Move-in photo/video audit + inventory PDF (signed via OTP)",
+          "State-wise deposit deduction rules and 'normal wear and tear' explainer",
+          "Demand notice + consumer forum complaint generator",
+          "Notice timeline tracker (14/30 days)",
+          "Optional escrow deposit product with partner banks/NBFCs"
+        ],
+        "stack": [
+          "PWA",
+          "Supabase storage",
+          "LLM drafting",
+          "Razorpay",
+          "WhatsApp"
+        ],
+        "monetization": [
+          "Free audit; ₹199 per demand-notice pack",
+          "Success fee (10%) on recovered deposit",
+          "Escrow partnership revenue share",
+          "Premium subscription for frequent movers and companies"
+        ],
+        "validation": [
+          "Build a free 'deposit deduction rights' checklist PDF and collect emails from relocation communities",
+          "Help 5 tenants draft demand notices and track outcomes",
+          "Interview 5 landlords to ensure the inspection report feels fair to both sides"
+        ]
+      },
+      "personas": [
+        "student",
+        "professional",
+        "freelancer",
+        "founder"
+      ],
+      "skills": [
+        "code",
+        "content",
+        "ai",
+        "growth"
+      ],
+      "tags": [
+        "Rent deposit",
+        "Tenants",
+        "Legal tech",
+        "Housing"
+      ],
+      "professions": [
+        "IT professionals",
+        "Students",
+        "Bachelors",
+        "Landlords"
+      ],
+      "interests": [
+        "housing",
+        "renting",
+        "legal",
+        "consumer-rights"
+      ],
+      "searchTerms": [
+        "security deposit not refunded",
+        "landlord deposit deduction",
+        "rent agreement 11 months",
+        "deposit dispute india"
+      ],
+      "quote": {
+        "text": "Bengaluru landlord deducts Rs 52,000 from deposit citing ‘lift usage’ and ‘AC service’; tenant’s viral ordeal sparks debate",
+        "source": "The Indian Express",
+        "meta": "The Indian Express · Mar 2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "mywebsite-3f8b1"
+  },
+  "targets": {
+    "mywebsite-3f8b1": {
+      "hosting": {
+        "problemhunt-in": ["problemhunt-in"]
+      }
+    }
+  }
+}

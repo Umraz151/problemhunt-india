@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Share ProblemHunt — help more builders find real problems</title>
+  <meta name="description" content="Share ProblemHunt: copy a ready-made post, send the link on WhatsApp or X, and help more builders discover 20 real India-first problems with real evidence.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#FFD43B">
+  <link rel="canonical" href="https://problemhunt-in.web.app/share">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ProblemHunt">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Share ProblemHunt — 20 real India-first problems worth building">
+  <meta property="og:description" content="Copy a post, share the link, and help more builders find real problems backed by real evidence.">
+  <meta property="og:url" content="https://problemhunt-in.web.app/share">
+  <meta property="og:image" content="https://problemhunt-in.web.app/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ProblemHunt — real problems in India with real evidence and what to build">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Share ProblemHunt — 20 real India-first problems worth building">
+  <meta name="twitter:description" content="Copy a post, share the link, and help more builders find real problems.">
+  <meta name="twitter:image" content="https://problemhunt-in.web.app/og.png">
+  <meta name="twitter:image:alt" content="ProblemHunt — real problems in India with real evidence and what to build">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,500..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Share ProblemHunt — help more builders find real problems",
+    "url": "https://problemhunt-in.web.app/share",
+    "description": "Share ProblemHunt: copy a ready-made post, send the link on WhatsApp or X, and help more builders discover 20 real India-first problems with real evidence.",
+    "inLanguage": "en-IN",
+    "isPartOf": { "@type": "WebSite", "name": "ProblemHunt", "url": "https://problemhunt-in.web.app/" }
+  }
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NT3G9YZ8KY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NT3G9YZ8KY');
+  </script>
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3316820370145386" crossorigin="anonymous"></script>
+
+  <!-- Mindcase "Built with Mindcase" badge (Break the Feed hackathon, official snippet) -->
+  <script src="https://api.mindcase.co/badge.js" data-key="a8982ebbcc564c0fa6ae04630d8f5c9f" defer></script>
+
+  <style>
+    .share-wrap { padding: 34px 0 10px; }
+    .share-hero { text-align: center; margin-bottom: 26px; }
+    .share-hero .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; background: var(--white); border: var(--line); border-radius: 999px; padding: 6px 14px; box-shadow: var(--sh-sm); margin-bottom: 16px; }
+    .share-hero .eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--pink); border: 2px solid var(--ink); }
+    .share-hero h1 { font-family: var(--display); font-weight: 400; font-size: clamp(38px, 6.4vw, 78px); line-height: .95; letter-spacing: -.025em; text-transform: uppercase; margin: 0 0 16px; }
+    .share-hero h1 .hl { display: inline-block; background: var(--yel); border: var(--line); padding: 0 14px 4px; box-shadow: var(--sh); transform: rotate(-1.2deg); }
+    .share-hero p { max-width: 640px; margin: 0 auto; font-size: 18px; font-weight: 600; color: var(--muted); }
+
+    .link-row { display: flex; gap: 10px; align-items: stretch; max-width: 760px; margin: 22px auto 0; }
+    .link-box { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; background: var(--white); border: var(--line); border-radius: 14px; box-shadow: var(--sh); padding: 0 14px; }
+    .link-box svg { flex: none; }
+    .link-box input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: 800 16px var(--body); color: var(--ink); padding: 16px 0; }
+    .link-row .btn { white-space: nowrap; }
+
+    .share-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 22px; margin-top: 30px; align-items: start; }
+    .share-card { background: var(--white); border: var(--line); border-radius: 18px; box-shadow: var(--sh-lg); padding: 22px; }
+    .share-card h2 { font-family: var(--display); font-weight: 400; font-size: 22px; text-transform: uppercase; letter-spacing: -.01em; margin: 0 0 6px; display: flex; align-items: center; gap: 8px; }
+    .share-card .mini { font-size: 13.5px; color: var(--muted); font-weight: 600; margin: 0 0 14px; }
+    .post-preview { position: relative; background: var(--bg); border: var(--line); border-radius: 14px; padding: 18px 18px 16px; font-size: 15.5px; line-height: 1.55; font-weight: 600; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .post-preview .url { color: var(--blue); font-weight: 800; }
+    .post-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; font-size: 12.5px; font-weight: 700; color: var(--muted); }
+    .post-meta .ok { color: #1c7a1c; }
+    .post-tabs { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+    .post-tab { border: 2px solid var(--ink); background: var(--white); border-radius: 999px; padding: 6px 12px; font-weight: 800; font-size: 12.5px; box-shadow: 2px 2px 0 var(--ink); }
+    .post-tab.on { background: var(--yel); }
+    .share-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+    .share-btns .btn { width: 100%; justify-content: center; }
+    .share-btns .btn-x { background: #121212; color: #fff; }
+    .share-btns .btn-wa { background: #25D366; color: #121212; }
+    .share-btns .btn-li { background: #0A66C2; color: #fff; }
+    .share-btns .btn-yel { background: var(--yel); }
+    .share-btns .btn-pink { background: var(--pink); }
+    .share-btns .btn-white { background: var(--white); }
+
+    .why-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+    .why-list li { display: flex; gap: 10px; align-items: flex-start; font-weight: 600; font-size: 14.5px; line-height: 1.45; }
+    .why-list .n { flex: none; width: 28px; height: 28px; border-radius: 9px; border: 2px solid var(--ink); background: var(--yel); display: grid; place-items: center; font-family: var(--display); font-size: 13px; box-shadow: 2px 2px 0 var(--ink); }
+    .why-list li:nth-child(2) .n { background: var(--pink); }
+    .why-list li:nth-child(3) .n { background: var(--blue); color: #fff; }
+    .why-list li:nth-child(4) .n { background: var(--green); }
+    .og-preview { margin-top: 16px; border: var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--sh); transform: rotate(-.8deg); }
+    .og-preview img { width: 100%; height: auto; display: block; }
+    .back-row { display: flex; justify-content: center; margin: 30px 0 6px; }
+    @media (max-width: 900px) {
+      .share-grid { grid-template-columns: 1fr; }
+      .link-row { flex-direction: column; }
+      .share-btns { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .share-hero p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="sr-only" href="#share-main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/" aria-label="ProblemHunt home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FFD43B" stroke-width="3.2" stroke-linecap="round">
+            <circle cx="10.5" cy="10.5" r="6.2"></circle>
+            <path d="M15.4 15.4 21 21"></path>
+            <path d="M10.5 7.6v5.8M7.6 10.5h5.8" stroke="#fff"></path>
+          </svg>
+        </span>
+        <span>PROBLEM<b>HUNT</b></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link" href="/">Hunt</a>
+        <a class="nav-link" href="/#/match">Match Me</a>
+        <a class="nav-link" href="/#/saved">Ideas</a>
+        <a class="nav-cta" href="/#/match">⚡ Find my problems</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="share-main" class="wrap share-wrap">
+    <section class="share-hero">
+      <span class="eyebrow"><span class="dot"></span> Launch kit · Break the Feed</span>
+      <h1>Share <span class="hl">ProblemHunt.</span></h1>
+      <p>Every real person who opens a problem, searches, or takes the matcher gets a result. Copy a post below, share your link, and help more builders stop guessing.</p>
+      <div class="link-row">
+        <div class="link-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l2.12-2.12a5 5 0 0 0-7.07-7.07L10 5.93"/><path d="M14 11a5 5 0 0 0-7.07 0L4.81 13.12a5 5 0 0 0 7.07 7.07L14 18.07"/></svg>
+          <input id="share-url" type="text" readonly value="https://problemhunt-in.web.app/" aria-label="ProblemHunt link">
+        </div>
+        <button class="btn btn-yel" type="button" id="copy-link">🔗 Copy link</button>
+      </div>
+    </section>
+
+    <div class="share-grid">
+      <section class="share-card">
+        <h2>📣 Ready-to-post</h2>
+        <p class="mini">Pick a post, copy it, and share it where builders hang out. No bots, no spam — just your honest recommendation.</p>
+        <div class="post-tabs" role="tablist" aria-label="Post options">
+          <button class="post-tab on" type="button" data-post="0" aria-pressed="true">🚀 Launch post</button>
+          <button class="post-tab" type="button" data-post="1" aria-pressed="false">⚡ Short post</button>
+          <button class="post-tab" type="button" data-post="2" aria-pressed="false">💬 WhatsApp / DM</button>
+        </div>
+        <div class="post-preview" id="post-preview"></div>
+        <div class="post-meta"><span id="post-count"></span><span class="ok" id="post-fit">Fits one X post ✓</span></div>
+        <div class="share-btns">
+          <a class="btn btn-x" id="share-x" href="#" target="_blank" rel="noopener noreferrer">𝕏 Post on X</a>
+          <a class="btn btn-wa" id="share-wa" href="#" target="_blank" rel="noopener noreferrer">💬 Send on WhatsApp</a>
+          <a class="btn btn-li" id="share-li" href="#" target="_blank" rel="noopener noreferrer">in Share on LinkedIn</a>
+          <button class="btn btn-pink" type="button" id="copy-post">📋 Copy post text</button>
+        </div>
+      </section>
+
+      <aside class="share-card">
+        <h2>🎯 Get real users</h2>
+        <p class="mini">The hackathon is ranked by real people who start and finish the main action — not page views.</p>
+        <ul class="why-list">
+          <li><span class="n">1</span><span><b>Send it to 5 builder friends</b> on WhatsApp with the DM message. Ask them to search or open a problem — that's what counts.</span></li>
+          <li><span class="n">2</span><span><b>Post on X</b> with the launch post and tag <b>@mindcase_co</b>. Reply to builders asking for startup ideas with your link.</span></li>
+          <li><span class="n">3</span><span><b>Drop it in real communities</b> where it fits: college coding clubs, startup groups, r/indianstartups, r/developersIndia, Discord servers — follow each community's rules.</span></li>
+          <li><span class="n">4</span><span><b>Share your favourite problem</b> — open any problem page and hit “Share on X” so the link points straight to it.</span></li>
+        </ul>
+        <div class="og-preview"><img src="/og.png" alt="ProblemHunt — Stop guessing. Start hunting real problems." loading="lazy"></div>
+      </aside>
+    </div>
+
+    <div class="back-row">
+      <a class="btn btn-blue" href="/">🔎 Back to hunting problems</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
+        <span>© 2026 ProblemHunt · Built with <a href="https://mindcase.co/?ref=badge" target="_blank" rel="noopener noreferrer" style="color:var(--yel);font-weight:800">Mindcase</a> for <b>“Break the Feed”</b></span>
+        <span>Real problems. Real evidence. <span class="pill-dark">No login needed</span></span>
+      </div>
+      <p style="font-size:12px;color:#9c9482;margin:14px 0 0;line-height:1.6;max-width:760px">Privacy: no accounts, and saved ideas stay on your device. The Mindcase badge stores a scrambled IP address and which button you used, only to count unique users. Read our <a href="/privacy" style="color:var(--yel);font-weight:700">Privacy Policy</a>.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var URL = 'https://problemhunt-in.web.app/';
+      var posts = [
+        "Stop guessing what to build.\n\nI built ProblemHunt for @mindcase_co's #BreakTheFeed: 20 deep India-first problems backed by real reviews, job posts, news & Reddit threads — plus exactly what to build.\n\nFree, no login 👇\n" + URL,
+        "I built ProblemHunt for @mindcase_co's #BreakTheFeed 🏆\n\n20 deep India-first problems with real evidence — Play Store, Maps, Reddit, news, X & job posts — plus what to build.\n\nFree, no login. Find yours 👇\n" + URL,
+        "Hey! I built ProblemHunt for Mindcase's Break the Feed hackathon — it digs up 20 real India-first problems (UPI fraud, PG deposits, health-insurance claim rejections, unpaid internships, SMB back-office) with actual evidence + what to build.\n\nIt's free and needs no login. Open a problem or take the 10-second matcher — it would really help me if you tried it 🙏\n" + URL
+      ];
+      var idx = 0;
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.post-tab'));
+      var preview = document.getElementById('post-preview');
+      var count = document.getElementById('post-count');
+      var fit = document.getElementById('post-fit');
+      var xBtn = document.getElementById('share-x');
+      var waBtn = document.getElementById('share-wa');
+      var liBtn = document.getElementById('share-li');
+      var toast = document.getElementById('toast');
+      var toastTimer = null;
+      function showToast(msg) {
+        toast.textContent = msg; toast.classList.add('show');
+        clearTimeout(toastTimer); toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+      }
+      function render() {
+        var text = posts[idx];
+        preview.innerHTML = '';
+        var parts = text.split(URL);
+        parts.forEach(function (p, i) {
+          preview.appendChild(document.createTextNode(p));
+          if (i < parts.length - 1) {
+            var s = document.createElement('span'); s.className = 'url'; s.textContent = URL; preview.appendChild(s);
+          }
+        });
+        var len = text.replace(URL, 'x'.repeat(23)).length;
+        count.textContent = idx === 2 ? 'WhatsApp / DM message' : len + ' / 280 characters on X';
+        fit.textContent = idx === 2 ? 'Send to a friend 💬' : (len <= 280 ? 'Fits one X post ✓' : 'Thread it on X');
+        fit.style.color = idx === 2 || len <= 280 ? '#1c7a1c' : '#b45309';
+        var enc = encodeURIComponent(text);
+        xBtn.href = 'https://twitter.com/intent/tweet?text=' + enc;
+        waBtn.href = 'https://wa.me/?text=' + enc;
+        liBtn.href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(URL);
+        tabs.forEach(function (t) { var on = Number(t.getAttribute('data-post')) === idx; t.classList.toggle('on', on); t.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      }
+      tabs.forEach(function (t) { t.addEventListener('click', function () { idx = Number(t.getAttribute('data-post')); render(); }); });
+      function copy(text, okMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { showToast(okMsg); }, function () { window.prompt('Copy this:', text); });
+        } else { window.prompt('Copy this:', text); }
+      }
+      document.getElementById('copy-link').addEventListener('click', function () { copy(URL, 'Link copied — go share it!'); });
+      document.getElementById('copy-post').addEventListener('click', function () { copy(posts[idx], 'Post copied — paste it anywhere!'); });
+      render();
+    })();
+  </script>
+</body>
+</html>

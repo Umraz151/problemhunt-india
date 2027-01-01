@@ -1,0 +1,155 @@
+﻿
+===== google-maps/places | $0.004 per places | billing:per_record | from:$false
+DESC: Search Google Maps places for address, rating, reviews, contact info, opening hours, and images
+INPUTS: Two ways to find places: pass Search Terms + Location to discover, or pass Place URLs / IDs to look up specific ones. Pick whichever fits; the rest below are optional filters.
+  - keywords (string) Search Term: What to search for (e.g. 'italian restaurants'). Use this together with Location to discover places. OR leave blank and pass specific URLs in the Place URLs field below.
+  - location (string) Location: Where to search (e.g. 'New York, USA'). One location per run. To search several, run them one at a time. Required for keyword search.
+  - urls (array) Place URLs or IDs: Specific Google Maps place URLs or Place IDs (e.g. ChIJreV9aqYWdkgROM_boL6YbwA). Use this when you already know the places, as an alternative to Search Terms + Location.
+  - maxResults (integer) Max Results: Number of places to return. Use 0 for all. [default: null] [limit:results]
+  - minimumRating (string) Minimum Rating: Skip places rated below this. Leave empty for no filter. OPTS=two|twoAndHalf|three|threeAndHalf|four|fourAndHalf
+  - websiteFilter (string) Website Filter: Filter by website presence. Useful for lead generation (find places without a website). [default: "allPlaces"] OPTS=allPlaces|withWebsite|withoutWebsite
+  - maxImages (integer) Max Images: Number of images to fetch per place. 0 = none, 999 = all. More images cost more and slow the run. [default: 0] [limit:per_item]
+SAMPLE_INPUT: {"keywords":"dental clinic","location":"Austin, Texas","maxResults":10}
+MODES: [{"id":"search","label":"Search","fields":["keywords","location"],"optional":["maxResults","minimumRating","websiteFilter"]},{"id":"lookup","label":"Place ID/URL","fields":["urls"]}]
+OUT_FIELDS: placeUrl, businessName, placeId, category, allCategories, categoryId, placeTags, rating, reviews, reviewBreakdown, reviewKeywords, reviewsUrl, priceRange, phone, website, emails, additionalPhones, socials, directoryProfiles, address, neighborhood, city, state, postalCode, country, street, latitude, longitude, entranceLocation, plusCode, locatedIn, floor, permanentlyClosed, temporarilyClosed, unclaimed, owner, description, attributes, openingHours, specialHours, popularTimes, liveOccupancyPercent
+
+===== google-maps/reviews | $0.00025 per reviews | billing:per_record | from:$false
+DESC: Extract reviews from Google Maps places (reviewer info, ratings, text, responses) using start URLs and max reviews
+  - urls (string, REQUIRED) Place URL: Google Maps place URL to scrape reviews from.
+  - maxReviews (integer) Max Results: Number of reviews to return. Use 0 for all. [default: null] [limit:results]
+  - sortBy (string) Sort Reviews By: Sort order for reviews. [default: "newest"] OPTS=newest|mostRelevant|highestRanking|lowestRanking
+SAMPLE_INPUT: {"urls":"https://www.google.com/maps?cid=12441467956046586299","maxReviews":10,"sortBy":"mostRelevant"}
+OUT_FIELDS: placeUrl, reviewUrl, reviewText, stars, postedAt, reviewer, reviewerUrl, reviewerPhoto, reviewerTotalReviews, localGuide, reviewLikes, originalLanguage, translatedLanguage, translatedText, ownerResponse, ownerResponseDate, reviewContext, businessName, category, allCategories, businessRating, businessReviews, businessPhoto, latitude, longitude, businessAddress, country, language, permanentlyClosed, temporarilyClosed, placeId, scrapedAt, kgmid, reviewerId, reviewId, isAdvertisement, fid, cid, revi
+
+===== google-play/apps | $0.0025 per apps | billing:per_record | from:$false
+DESC: Get Google Play apps with title, app url, developer, developer id, rating, ratings count, by inputs or search query.
+  - inputs (array) Inputs: One or more inputs. One request reads them all.
+  - query (string) Search Query: Search Query.
+  - maxResults (integer) Max Results: How many apps to return in total. Defaults to 100; use 0 for all. [default: 100] [limit:results]
+  - country (string) Country: Google Play country to read the store as, e.g. United States. Defaults to United States. [default: "US"] OPTS=250 total
+  - language (string) Language: Language. [default: "en"]
+SAMPLE_INPUT: {"inputs":["com.whatsapp","com.ticktick.task","com.spotify.music","com.duolingo","org.mozilla.firefox","com.instagram.android","com.google.android.apps.maps","com.netflix.mediaclient","com.microsoft.teams","com.zhiliaoapp.musically"],"country":"US","language":"en"}
+MODES: [{"id":"input","label":"Inputs","fields":["inputs"],"optional":["maxResults","country","language"],"require_input":true,"default":true},{"id":"search","label":"Search Query","fields":["query"],"optional":["maxResults","country","language"],"require_input":true}]
+OUT_FIELDS: appId, title, appUrl, developer, developerId, rating, ratingsCount, reviewsCount, ratingHistogram, installs, minInstalls, maxInstalls, price, currency, free, offersIAP, iapRange, adSupported, category, categoryId, categories, contentRating, summary, description, recentChanges, version, androidVersionText, released, lastUpdated, available, preregister, earlyAccess, inPlayPass, icon, headerImage, screenshots, video, developerEmail, developerWebsite, developerLegalName, developerLegalAddress, devel
+
+===== google-trends/trends | $0.0045 per trends | billing:per_record | from:$false
+DESC: Google Trends search interest for a keyword, with interest over time and interest by region for the geography and time range you choose.
+  - queries (array, REQUIRED) Search Keywords: One or more search keywords. One request reads them all.
+  - country (string) Country: Country to use. OPTS=241 total
+  - timeRange (string) Time Range: Time Range to use. Past 12 months by default. [default: "today 12-m"] OPTS=now 1-H|now 4-H|now 1-d|now 7-d|today 1-m|today 3-m|today 12-m|today 5-y|all
+  - startDateEndDate (string) Start Date End Date: Start Date End Date.
+SAMPLE_INPUT: {"queries":["super bowl"],"country":"US","timeRange":"today 12-m"}
+OUT_FIELDS: queryId, keyword, geo, timeRange, trendsUrl, interestOverTime, interestByRegion, relatedQueries
+
+===== google/news | $0.002 per news | billing:per_record | from:$false
+DESC: Get Google News articles for any search query (headline, publisher, published date, link, and thumbnail) with region/language and date-range filters
+  - query (string, REQUIRED) Search Query: What to search for in Google News.
+  - maxResults (integer) Max Results: Number of news articles to return. Use 0 for all. [default: null] [limit:results]
+  - timeframe (string) Time Range: How far back to look. Leave blank for no limit. [default: "7d"] OPTS=1h|1d|7d|1y|all
+  - region_language (string) Region & Language: Country market and article language. The two go together (Google News only supports these specific combinations). Defaults to US English. [default: "US:en"] OPTS=84 total
+SAMPLE_INPUT: {"maxResults":100,"query":"artificial intelligence","timeframe":"7d","region_language":"US:en"}
+OUT_FIELDS: title, source, articleUrl, publishedAt, publishedTimestamp, imageUrl
+
+===== google/play/reviews | $0.0001 per reviews | billing:per_record | from:$false
+DESC: Extract Google Play reviews, including reviewer name, rating, publish date, and full text
+  - inputs (string, REQUIRED) App: A Google Play app URL or package ID (e.g. org.telegram.messenger) to scrape reviews from.
+  - maxResults (integer) Max Results: Number of reviews to return. Use 0 for all. [default: 100] [limit:results]
+  - country (string) Country: Country's Google Play store to pull reviews from. [default: "US"] OPTS=53 total
+  - language (string) Language: Language to pull reviews in. [default: "en"] OPTS=54 total
+  - sortBy (string) Sort: Sort order for reviews. [default: "NEWEST"] OPTS=NEWEST|RATING|HELPFULNESS
+SAMPLE_INPUT: {"inputs":"https://play.google.com/store/apps/details?id=com.instagram.android","maxResults":10}
+OUT_FIELDS: reviewer, rating, reviewText, posted, appVersion, helpfulVotes, appUrl, reviewUrl, developerReply, replyDate, reviewerPhoto, subratings, id, inputsource, scoretext, title
+
+===== google/search | $0.001 per results | billing:per_record | from:$false
+DESC: Scrape Google Search results (organic links, snippets, titles) with country/language filters and search operators
+  - queries (string, REQUIRED) Search Query: A Google search query or full search URL. Supports operators like site:, OR, intitle:, etc.
+  - maxPages (integer) Max Pages: Number of Google result pages to scrape (~10 organic results per page). Use 0 for all. Google itself returns at most ~10 pages (~100 results) per query, so higher values  [default: null] [limit:results]
+  - startDate (date) Start Date: Earliest result date. Leave blank for no lower bound.
+  - endDate (date) End Date: Latest result date. Leave blank for no upper bound.
+  - country (string) Country: Country to search from (uses google.<tld> domain). Defaults to US (google.com). OPTS=240 total
+  - searchLanguage (string) Result Language: Language of search results (e.g. only German pages). [default: ""] OPTS=35 total
+  - site (string) Site Filter: Limit to a specific site (e.g. example.com).
+  - relatedToSite (string) Related To Site: Find pages related to a specific site (e.g. example.com). Ignored if Site Filter is set.
+  - fileTypes (array) File Types: Filter to specific file types (e.g. pdf, doc).
+SAMPLE_INPUT: {"queries":"best CRM tools 2026"}
+OUT_FIELDS: rank, title, link, domain, source, snippet, publishedDate, aiAnswer, aiAnswerSources, relatedSearches, relatedQuestions, organicResultType, organicProductInfo, displayedUrl, emphasizedKeywords, views, commentsAmount, likes, reactions, channelName, followersAmount, lastUpdated, siteLinks, personalInfo, hasNextPage, resultsTotal, paidResults, paidProducts, suggestedResults, customData, htmlSnapshotUrl, serpProviderCode, googleUrl, error, searchQueryUrl, searchQueryDomain, searchQueryDevice, search
+
+===== indeed/jobs | $0.00005 per jobs | billing:per_record | from:$false
+DESC: Indeed job listings: title, company, salary, location, skills, hiring-demand signals and apply links. By keyword and location, or by job ID.
+INPUTS: Search Indeed by keyword + location, or look up specific Indeed job IDs directly.
+  - keyword (string) Job Title: Job title or search keywords (e.g. "warehouse associate").
+  - location (string) Location: City, state, or region (e.g. "Houston, TX").
+  - country (string) Country: Indeed country domain to search. (United Kingdom may be unreliable upstream.) [default: "US"] OPTS=54 total
+  - remote (string) Remote: Only return remote or hybrid roles. OPTS=remote|hybrid
+  - jobType (string) Job Type: Filter by employment type. OPTS=fulltime|parttime|contract|temporary|internship
+  - fromDays (integer) Posted Within (days): Only return jobs posted within this many days. One of 1, 3, 7 or 14; Indeed offers no other windows. OPTS=1|3|7|14
+  - sort (string) Sort: Result ordering: "relevance" (default) or "date" (most recent first). OPTS=relevance|date
+  - jobKeys (array) Job IDs: Specific Indeed job IDs to look up directly.
+  - maxItems (integer) Max Results: Number of job listings to return. Use 0 for all. [default: null] [limit:results]
+SAMPLE_INPUT: {"keyword":"warehouse associate","location":"Houston, TX","country":"US","maxItems":10}
+MODES: [{"id":"search","label":"Keyword + Location","fields":["keyword"],"optional":["location","country","remote","jobType","fromDays","sort","maxItems"]},{"id":"jobkeys","label":"Job ID","fields":["jobKeys"],"optional":["country"]}]
+OUT_FIELDS: jobId, jobUrl, applyUrl, jobTitle, normalizedTitle, companyName, companyKey, company, city, state, country, postalCode, streetAddress, fullAddress, latitude, longitude, salaryMin, salaryMax, salaryCurrency, salaryPeriod, workplaceType, employmentType, workSetting, educationLevel, experienceLevel, certifications, physicalRequirements, skills, occupation, occupationCategories, applyStarts, numberOfHires, employerResponsive, employerResponseRate, employerAvgResponseTimeDays, urgentHire, highVolumeH
+
+===== internshala/jobs | $0.003 per jobs | billing:per_record | from:$false
+DESC: Internshala internships and jobs together in one search, with title, listing type (Internship or Job), company, location and pay. Search by keyword.
+  - query (string, REQUIRED) Search Query: Search Query.
+  - city (string) City: City.
+  - workFromHome (boolean) Work From Home: Work From Home. [default: false]
+  - maxResults (integer) Max Results: How many jobs to return in total. Defaults to 100; use 0 for all. [default: 100] [limit:results]
+SAMPLE_INPUT: {"query":"python","city":"bangalore","maxResults":10}
+OUT_FIELDS: jobId, jobUrl, jobTitle, listingType, company, companyLogo, location, workFromHome, salaryText, salaryMin, salaryMax, salaryCurrency, salaryPeriod, isUnpaid, duration, durationMonths, minExperienceYrs, maxExperienceYrs, skills, description, posted, postedDaysAgo, activelyHiring
+
+===== reddit/posts | $0.005 per results | billing:per_record | from:$false
+DESC: Extract Reddit posts from any subreddit, post, user, or feed, with an optional keyword search on top. Posts only (no comment tree).
+  - urls (string) URL: Reddit URL to scrape posts from. Accepts a subreddit (r/technology or the full URL), a single post link, a user profile (returns that user's posts), or a listing feed. Le
+  - keyword (string) Search Keyword: Optional. A keyword to search Reddit posts for (e.g. 'gpt5'). Use on its own, or add it alongside the URLs above; both run together.
+  - maxResults (integer) Max Posts: Number of posts to return. Use 0 for all. [default: null] [limit:results]
+  - sortBy (string) Sort By: Sort order for posts. [default: "top"] OPTS=top|new|hot|relevance|comments
+  - timeRange (string) Time Filter: Time window for posts. Only applies when Sort By is "Top" (Reddit ignores it for the other sorts). (Preset windows only; no custom date ranges.) [default: "all"] OPTS=all|year|month|week|day|hour
+SAMPLE_INPUT: {"urls":"https://www.reddit.com/r/technology/","sortBy":"top","maxResults":25,"timeRange":"week"}
+MODES: [{"id":"default","fields":[],"optional":["urls","keyword","maxResults","sortBy","timeRange"],"default":true,"require_input":true,"price_per_page":0.0005,"page_unit":"search","page_size":100,"flat":true}]
+OUT_FIELDS: type, redditUrl, redditId, title, body, subreddit, flair, author, authorFlair, upvotes, upvoteRatio, commentCount, gallery, externalLink, over18, posted, edited
+
+===== trustpilot/reviews | $0.00075 per reviews | billing:per_record | from:$false
+DESC: Extract Trustpilot reviews for any company: rating, text, dates, reviewer details and the company's reply, newest first
+  - companies (array, REQUIRED) Companies: Company domains (nordvpn.com) or Trustpilot review URLs. One per line.
+  - maxResults (integer) Max Results: Stop after this many reviews in total. Each review costs one row, so this caps the bill as well as the output. 0 or omitted means every review available. [default: null] [limit:results]
+  - stars (array) Stars: Only reviews with these star ratings. Leave empty for all. OPTS=1|2|3|4|5
+  - languages (array) Languages: Only reviews in these languages, as ISO codes (en, de, fr). Leave empty for all.
+  - verifiedOnly (boolean) Verified Only: Only reviews Trustpilot has verified. [default: false]
+  - withRepliesOnly (boolean) With Replies Only: Only reviews the company has replied to. [default: false]
+  - sortBy (string) Sort By: Newest first, or Trustpilot's relevance order (which only covers the first 200 reviews per company). [default: "recency"] OPTS=recency|relevance
+  - reviewsNewerThan (date) Published Since: Only reviews published on or after this date (YYYY-MM-DD).
+SAMPLE_INPUT: {"companies":["nordvpn.com"],"maxResults":10}
+MODES: [{"id":"companies","label":"Companies","fields":["companies"],"default":true,"require_input":true,"optional":["maxResults","stars","languages","verifiedOnly","withRepliesOnly","sortBy","reviewsNewerThan"]}]
+OUT_FIELDS: reviewId, reviewUrl, rating, reviewTitle, reviewText, language, publishedDate, experiencedDate, updatedDate, likes, isVerified, verificationLevel, reviewSource, reviewerName, reviewerId, reviewerProfileUrl, reviewerCountry, reviewerReviewCount, reviewerAvatar, companyReply, companyReplyDate, companyName, companyDomain
+
+===== twitter/tweets | $0.0004 per tweets | billing:per_record | from:$false
+DESC: Extract tweets from Twitter (X) by handle, search keyword, or tweet URL, with full text, date, media, quoted/retweeted content, and all engagement metrics
+  - inputs (string) Handle or Tweet URL: A Twitter/X handle (e.g. 'elonmusk' for their timeline including retweets) or a single tweet URL to fetch.
+  - maxResults (integer) Max Results: Maximum number of tweets to return. Use 0 for all. [default: null] [limit:results]
+  - query (string) Search Query: Optional advanced-search query string (Twitter search operators supported, e.g. 'from:nasa min_retweets:50 since:2026-01-01').
+  - dateFrom (date) Date From: Only tweets posted on or after this day (YYYY-MM-DD, UTC). Applies to a handle or a search, not to a tweet URL.
+  - dateTo (date) Date To: Only tweets posted on or before this day (YYYY-MM-DD, UTC, the whole day included). Applies to a handle or a search, not to a tweet URL.
+SAMPLE_INPUT: {"maxResults":10,"inputs":"elonmusk"}
+MODES: [{"id":"inputs","label":"Handle / Tweet URL","fields":["inputs"],"optional":["maxResults","dateFrom","dateTo"]},{"id":"search","label":"Search","fields":["query"],"optional":["maxResults","dateFrom","dateTo"],"price_per_page":0.003,"page_unit":"search","page_size":20,"flat":true}]
+OUT_FIELDS: tweetUrl, tweetId, tweetText, postedDate, language, conversationId, views, likes, retweets, replies, quotes, bookmarks, isReply, isQuote, isPinned, repliesRestricted, replyToHandle, replyToTweetUrl, retweetedTweetUrl, retweetedTweetText, originalPostDate, quotedTweetUrl, quotedTweetText, hashtags, mentions, outboundLinks, cashtags, linkCardTitle, linkCardDescription, linkCardDomain, tweetMedia, taggedPlace, taggedPlaceCountry, authorId, author
+
+===== upwork/jobs | $0.003 per jobs | billing:per_record | from:$false
+DESC: Extract Upwork job postings with their title, description, budget, required skills, and client details
+  - inputs (string, REQUIRED) Search Query: Search keyword or phrase to find Upwork job postings (e.g. 'python developer').
+  - limit (integer) Max Results: Number of jobs to return (5ΓÇô500). Use 0 for all. [default: null] [limit:results]
+  - sortBy (string) Sort By: Sort order for results. [default: "relevance"] OPTS=relevance|newest
+  - isHourly (boolean) Include Hourly Jobs: Include jobs with hourly pricing. [default: true]
+  - hourlyMinPrice (integer) Hourly Rate Min ($/hr): Lowest hourly rate. Only applies when "Include Hourly Jobs" is on.
+  - hourlyMaxPrice (integer) Hourly Rate Max ($/hr): Highest hourly rate. Only applies when "Include Hourly Jobs" is on.
+  - isFixed (boolean) Include Fixed-Price Jobs: Include jobs with a fixed total budget. [default: true]
+  - fixedMinPrice (integer) Fixed Budget Min ($): Lowest fixed budget. Only applies when "Include Fixed-Price Jobs" is on.
+  - fixedMaxPrice (integer) Fixed Budget Max ($): Highest fixed budget. Only applies when "Include Fixed-Price Jobs" is on.
+  - experienceLevel (array) Experience Level: Filter by required experience level. OPTS=EntryLevel|IntermediateLevel|ExpertLevel
+  - clientHistory (array) Client Hire History: Filter by the client's hiring history on Upwork. OPTS=0|1-9|10-
+  - projectLength (array) Project Length: Filter by project duration. OPTS=week|month|semester|ongoing
+  - hoursPerWeek (array) Hours Per Week: Filter by required commitment. OPTS=part_time|full_time
+  - location (array) Client Locations: Filter results by the client's country (e.g. 'United States').
+SAMPLE_INPUT: {"inputs":"python developer","limit":10}
+OUT_FIELDS: jobTitle, jobUrl, jobId, jobDescription, jobAccess, jobStatus, posted, jobType, fixedBudget, hourlyRateMin, hourlyRateMax, experienceLevel, projectLength, weeklyWorkload, category, categoryGroup, occupation, skills, skillGroups, projectType, featuredJob, contractToHire, positionsToHire, applicants, interviewing, invitesSent, unansweredInvites, hired, client, clientOtherOpenPostings, similarJobs, minJobSuccessScore, englishLevel, risingTalentOk, freelancerType, localMarketJob, locationCheckRequir
